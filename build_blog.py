@@ -13,7 +13,7 @@ POSTS = [
 "slug": "best-ai-tools-small-business-2026",
 "title": "Best AI Tools for Small Business in 2026",
 "meta": "The best AI tools for small business in 2026: ChatGPT Plus, Jasper AI and Midjourney compared on price, features and real use cases.",
-"category": "AI Tools", "image": "images/openai.svg", "read": "8 min read",
+"category": "AI Tools", "image": "/images/openai.svg", "read": "8 min read",
 "excerpt": "ChatGPT, Jasper and Midjourney compared — what each one actually does for a small team, and what it costs.",
 "body": """
 <p>AI tools stopped being a novelty in 2026. For a small business, the right AI tool can do the work of a part-time hire: drafting emails, writing product descriptions, creating social media images, answering customer questions and summarising long documents. The wrong one is a monthly subscription you forget to cancel.</p>
@@ -59,7 +59,7 @@ POSTS = [
 "slug": "best-crm-software-small-business",
 "title": "Best CRM Software for Small Business",
 "meta": "The best CRM software for small business in 2026: HubSpot, Systeme.io and more compared on price, features and ease of use.",
-"category": "Business & CRM", "image": "images/hubspot.svg", "read": "7 min read",
+"category": "Business & CRM", "image": "/images/hubspot.svg", "read": "7 min read",
 "excerpt": "HubSpot, Systeme.io and more — how to pick a CRM that grows with you without paying for features you never use.",
 "body": """
 <p>A CRM — customer relationship management software — is where your business keeps track of who its customers are, what they bought, what they asked for and when to follow up. Without one, that information lives in inboxes, notebooks and memory, and it leaks. With one, a small team can look organised, follow up on time and stop losing leads.</p>
@@ -104,7 +104,7 @@ POSTS += [
 "slug": "best-project-management-tools-compared",
 "title": "Best Project Management Tools Compared",
 "meta": "Best project management tools compared: Notion, Todoist and Slack — which one fits your team, your workflow and your budget?",
-"category": "Productivity", "image": "images/notion.svg", "read": "7 min read",
+"category": "Productivity", "image": "/images/notion.svg", "read": "7 min read",
 "excerpt": "Notion, Todoist and Slack compared — which one fits your team, your workflow and your budget?",
 "body": """
 <p>Project management tools promise the same thing — less chaos, more done — and yet teams keep switching between them. The reason is simple: the best tool is not the one with the most features, it is the one that matches how your team actually works. A solo freelancer, a five-person agency and a remote team of twenty need different things.</p>
@@ -149,7 +149,7 @@ POSTS += [
 "slug": "best-seo-tools-beginners",
 "title": "Best SEO Tools for Beginners",
 "meta": "Best SEO tools for beginners in 2026: Semrush and affordable alternatives explained — keyword research, site audits and rank tracking without the jargon.",
-"category": "Marketing & SEO", "image": "images/semrush.svg", "read": "8 min read",
+"category": "Marketing & SEO", "image": "/images/semrush.svg", "read": "8 min read",
 "excerpt": "Semrush and affordable alternatives explained — keyword research, site audits and rank tracking without the jargon.",
 "body": """
 <p>SEO — search engine optimisation — is how a website gets found on Google without paying for every click. For a beginner it can feel like a maze: keywords, backlinks, technical audits, content gaps. The good news is that a beginner does not need to master all of it. You need one good tool, a short list of keywords, and the habit of publishing helpful content regularly.</p>
@@ -195,7 +195,7 @@ POSTS += [
 "slug": "best-design-tools-non-designers",
 "title": "Best Design Tools for Non-Designers",
 "meta": "Best design tools for non-designers in 2026: Canva Pro, Adobe Creative Cloud and Figma compared — make professional graphics without a design degree.",
-"category": "Design", "image": "images/canva.svg", "read": "7 min read",
+"category": "Design", "image": "/images/canva.svg", "read": "7 min read",
 "excerpt": "Canva, Adobe and Figma compared — make professional graphics without a design degree.",
 "body": """
 <p>Every small business needs design: social media posts, a logo, a presentation, a flyer, a YouTube thumbnail. Hiring a designer for every small job is slow and expensive, and doing it badly yourself looks worse than doing nothing. The middle path is a good design tool — one that makes a non-designer look competent and a designer look fast.</p>
@@ -239,7 +239,7 @@ POSTS += [
 "slug": "chatgpt-vs-jasper-vs-midjourney",
 "title": "ChatGPT vs Jasper vs Midjourney — AI Tools Compared",
 "meta": "ChatGPT vs Jasper vs Midjourney compared: price, features, strengths and who each AI tool is really for — plus when to use all three.",
-"category": "AI Tools", "image": "images/jasper.svg", "read": "8 min read",
+"category": "AI Tools", "image": "/images/jasper.svg", "read": "8 min read",
 "excerpt": "Three very different AI tools, three different jobs. Here is how to choose the right one — or the right combination.",
 "body": """
 <p>ChatGPT, Jasper and Midjourney are the three AI tools people ask us about most — and they are constantly compared as if they were rivals. They are not. They do three different jobs: ChatGPT is a general-purpose assistant, Jasper is a marketing writer, and Midjourney is an image generator. Comparing them is like comparing a chef's knife, a bread knife and a peeler: the question is not which is best, it is which job you are doing.</p>
@@ -289,7 +289,7 @@ def post_page(p):
     others = [q for q in POSTS if q["slug"] != p["slug"]][:3]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}">{q["title"]}</a></li>' for q in others)
     body = f'''<main class="wrap prose post-body">
-<img class="post-hero-img" src="/{p["image"]}" alt="{p["title"]} featured image">
+<img class="post-hero-img" src="{p["image"]}" alt="{p["title"]} featured image">
 <p style="text-align:center"><span class="post-cat">{p["category"]}</span> • 10 December 2026 • {p["read"]} • By SaaSChoice Editors</p>
 <h1>{p["title"]}</h1>
 <p><em>{p["excerpt"]}</em></p>
@@ -302,7 +302,7 @@ def main():
     os.makedirs(os.path.join(OUT, "blog"), exist_ok=True)
     cards = ""
     for p in POSTS:
-        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="/{p["image"]}" alt="{p["title"]} featured image" loading="lazy"><div><span class="post-cat">{p["category"]}</span><h3>{p["title"]}</h3><p>{p["excerpt"]}</p><span class="post-meta">10 Dec 2026 • {p["read"]} • SaaSChoice Editors</span></div></a>'''
+        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="{p["image"]}" alt="{p["title"]} featured image" loading="lazy"><div><span class="post-cat">{p["category"]}</span><h3>{p["title"]}</h3><p>{p["excerpt"]}</p><span class="post-meta">10 Dec 2026 • {p["read"]} • SaaSChoice Editors</span></div></a>'''
     index_body = f'''<main class="wrap"><section class="blog-hero"><h1>The SaaSChoice Blog</h1><p class="sub">Practical guides to help you choose the right software — honest prices, real use cases, no fake reviews.</p></section><div class="blog-grid">{cards}</div></main>'''
     open(os.path.join(OUT, "blog.html"), "w").write(S.page("Blog — SaaS & AI Tool Guides", "The SaaSChoice blog: practical guides to the best SaaS, AI tools and software for small business.", index_body, "blog.html"))
     for p in POSTS:
