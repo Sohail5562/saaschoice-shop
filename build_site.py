@@ -50,25 +50,29 @@ def card(p):
     </article>'''
 
 def nav(active=""):
-    links = [("Home","index.html"),("About Us","about.html"),("Contact Us","contact.html"),("Affiliate Disclosure","affiliate-disclosure.html")]
+    links = [("Home","/"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
     items = "".join(f'<a href="{h}" class="{"on" if h==active else ""}">{t}</a>' for t,h in links)
-    return f'''<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
-    <nav>{items}</nav><a class="btn small" href="index.html#products">Shop SaaS →</a>
+    return f'''<header><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
 def footer():
     return '''<footer><div class="wrap foot">
-    <div><a class="brand" href="index.html"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    <div><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <p>Find the best SaaS, AI tools and digital products — compared honestly, with direct links to the official seller.</p></div>
-    <div><h4>Shop</h4><a href="index.html#categories">Categories</a><a href="index.html#featured">Featured</a><a href="index.html#popular">Popular</a><a href="index.html#products">All Products</a></div>
-    <div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="affiliate-disclosure.html">Affiliate Disclosure</a></div>
-    <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="sitemap.xml">Sitemap</a></div>
-    </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an Amazon / affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
+    <div><h4>Shop</h4><a href="/#categories">Categories</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
+    <div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+    <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
+    </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
 def page(title, desc, body, active=""):
+    canonical = "/" if active in ("", "index.html") else "/" + active[:-5]
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236d28d9'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial'>S</text></svg>">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://saaschoice.shop{canonical}">
+<meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css"></head><body>{nav(active)}{body}{footer()}
 <script>function filterCat(c){{document.querySelectorAll('.card').forEach(e=>{{e.style.display=(c==='All'||e.dataset.cat===c)?'':'none'}});document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));}}
 document.getElementById('contact-form')?.addEventListener('submit',e=>{{e.preventDefault();document.getElementById('form-ok').style.display='block';e.target.reset();}});</script>
@@ -97,7 +101,7 @@ def simple(title,desc,body,active):
 
 about = '''<h1>About Us</h1><p><strong>SaaSChoice.shop</strong> is a curated marketplace for software. We started in 2026 with a simple frustration: finding the right SaaS tool meant opening twenty tabs, comparing confusing pricing pages, and wondering which reviews to trust.</p>
 <p>So we built the site we wanted to use. Our small team researches, tests and compares popular SaaS, AI and digital products — from AI writing and design tools to CRMs, SEO suites and developer tools — and presents them in one clean place, with the seller's public starting price, key features, and a direct link to buy from the official website.</p>
-<h2>How we make money</h2><p>When you click Buy Now and purchase from the official seller, we may earn a commission through an affiliate programme. That commission is paid by the seller and never increases the price you pay. Read our full <a href="affiliate-disclosure.html">Affiliate Disclosure</a>.</p>
+<h2>How we make money</h2><p>When you click Buy Now and purchase from the official seller, we may earn a commission through an affiliate programme. That commission is paid by the seller and never increases the price you pay. Read our full <a href="/affiliate-disclosure">Affiliate Disclosure</a>.</p>
 <h2>How we choose products</h2><ul><li>We only list established products from reputable companies.</li><li>We show starting prices and label them clearly.</li><li>We never invent reviews, ratings or discounts.</li><li>We update prices and links regularly — always confirm the final price on the seller's site.</li></ul>
 <h2>What we are not</h2><p>We do not sell software ourselves, process payments, or provide customer support for the products listed. After you click Buy Now, your purchase, account and support are handled by the official seller. Contact us any time with feedback or a product suggestion — we read every message.</p>'''
 open(os.path.join(OUT,"about.html"),"w").write(simple("About Us","About SaaSChoice.shop — a curated marketplace for SaaS, AI tools and digital products.",about,"about.html"))
@@ -131,10 +135,12 @@ aff = '''<h1>Affiliate Disclosure</h1><p><em>Last updated: 10 December 2026.</em
 open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate Disclosure","Affiliate Disclosure for SaaSChoice.shop — how we earn commission.",aff,"affiliate-disclosure.html"))
 
 # sitemap + robots + README
-pages = ["","about.html","contact.html","privacy.html","terms.html","affiliate-disclosure.html"]
+pages = ["","about","contact","privacy","terms","affiliate-disclosure"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
-open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")
+# NO-INDEX MODE (user instruction 2026-12-10): site reachable for review, but NOT indexed by Google yet.
+# robots.txt blocks all bots and does NOT advertise the sitemap. Flip to Allow + Sitemap line only when the user says go live on Google.
+open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /\n")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
 Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
 
