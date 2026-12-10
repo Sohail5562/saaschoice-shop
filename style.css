@@ -167,6 +167,9 @@ footer{background:#071426;color:#b9c9da;margin-top:40px;border-top:5px solid var
 .blog-hero{text-align:center;padding:48px 0 8px}
 .blog-hero h1{font-size:40px;color:var(--navy)}
 .post-hero-img{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px}
+.post-fig{margin:26px 0;text-align:center}
+.post-inline-img{width:88px;height:88px;object-fit:contain;background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:14px}
+.post-fig figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 .post-body h2{font-size:24px;margin-top:32px;color:var(--navy)}
 .post-body h3{font-size:19px;margin-top:24px;color:var(--navy)}
 .post-body table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
