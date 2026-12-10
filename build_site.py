@@ -22,6 +22,31 @@ PRODUCTS = [
  ("GitHub Copilot","Developer Tools","$10","/month","https://github.com/features/copilot","github.com","Gh","#24292f","For Developers","Your AI pair programmer — autocomplete, chat and code review inside your editor, trained on public code.","AI code completions|Copilot Chat in your IDE|Works in VS Code & JetBrains|Code review & CLI help","images/github.svg"),
  ("Hostinger","Developer Tools","$2.99","/month","https://www.hostinger.com/","hostinger.com","Ho","#673de6","Hosting","Affordable, fast web hosting with a free domain, SSL and AI website builder — ideal for launching your first site.","Free domain & SSL|99.9% uptime|AI website builder|24/7 support","images/hostinger.svg"),
 ]
+
+# Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
+# These are NOT user reviews and NO review counts are shown anywhere.
+EDITOR = {
+ "ChatGPT Plus": (4.9, "Writing, coding & research", "Best all-round AI assistant|Voice mode & file uploads|Huge app ecosystem"),
+ "Jasper AI": (4.6, "Marketing teams & brand voice", "Strong brand-voice memory|80+ copy templates|Great for long-form copy"),
+ "Midjourney": (4.7, "Designers & creators", "Best-in-class image quality|Distinctive artistic styles|Active creator community"),
+ "Notion": (4.8, "Teams, docs & wikis", "All-in-one workspace|Notion AI built in|100+ ready templates"),
+ "Todoist": (4.7, "Personal productivity", "Fast and simple to use|Excellent recurring tasks|Works on every device"),
+ "Slack": (4.7, "Team communication", "Channels keep work organised|2,600+ integrations|Reliable voice & video huddles"),
+ "Semrush": (4.7, "SEO & content teams", "55+ tools in one suite|Deep competitor data|Strong site audits"),
+ "HubSpot": (4.7, "Growing businesses", "Free CRM to start|Email marketing & automation|Sales, marketing & service in one"),
+ "Systeme.io": (4.6, "Course creators & funnels", "Funnels + email + courses in one|Free plan to start|Simple, no-code setup"),
+ "Canva Pro": (4.8, "Non-designers & social media", "600k+ templates|Magic Studio AI tools|One-click resize for any platform"),
+ "Adobe Creative Cloud": (4.8, "Professional creatives", "Industry-standard apps|Adobe Firefly generative AI|100GB cloud storage"),
+ "Figma": (4.8, "UI/UX design teams", "Real-time collaborative design|Excellent prototyping|Huge community plugin library"),
+ "Zoom Workplace": (4.6, "Remote meetings", "Reliable HD video|AI Companion summaries|Team chat & phone included"),
+ "Shopify": (4.7, "Selling online", "Easy drag-and-drop builder|8,000+ apps|Built-in payments & checkout"),
+ "GitHub Copilot": (4.7, "Developers", "Accurate code completions|Works in VS Code & JetBrains|Copilot Chat in your IDE"),
+ "Hostinger": (4.6, "First websites & blogs", "Very affordable pricing|Free domain & SSL|AI website builder included"),
+}
+def stars(r):
+    full = int(round(r))
+    return "★"*full + "☆"*(5-full)
+
 CATS = ["AI Tools","Productivity","Marketing & SEO","Design","Business & CRM","Developer Tools"]
 CAT_DESC = {
  "AI Tools":"Chatbots, writers and image generators that save hours every week.",
@@ -37,11 +62,18 @@ CSS = open(os.path.join(OUT,"_style.css")).read() if os.path.exists(os.path.join
 def card(p):
     name,cat,price,note,url,dom,mono,color,tag,desc,feats,img = p
     fl = "".join(f"<li>{f}</li>" for f in feats.split("|"))
+    rating,bestfor,pros = EDITOR[name]
+    pl = "".join(f"<li>{x}</li>" for x in pros.split("|"))
     return f'''<article class="card" data-cat="{cat}">
       <div class="product-img"><span class="logo big" style="background:{color}">{mono}</span>
       <img class="product-pic" src="{img}" alt="{name} product image" loading="lazy" onerror="this.style.display='none'">
       <span class="badge">{tag}</span></div>
-      <h3>{name}</h3><p class="cat">{cat}</p><p class="desc">{desc}</p>
+      <h3>{name}</h3><p class="cat">{cat}</p>
+      <div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor's rating</span></div>
+      <p class="bestfor">Best for: <b>{bestfor}</b></p>
+      <p class="desc">{desc}</p>
+      <div class="pros"><strong>Pros</strong><ul>{pl}</ul></div>
+      <p class="feats-title">Key features</p>
       <ul class="feats">{fl}</ul>
       <div class="price"><strong>From {price}</strong><span>{note}</span></div>
       <p class="price-note">Starting price — check the official site for current offers.</p>
@@ -73,7 +105,12 @@ def page(title, desc, body, active=""):
 <meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css"></head><body>{nav(active)}{body}{footer()}
-<script>function filterCat(c){{document.querySelectorAll('.card').forEach(e=>{{e.style.display=(c==='All'||e.dataset.cat===c)?'':'none'}});document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));}}
+<script>let curCat='All',curQ='';
+function applyFilters(){{let n=0;document.querySelectorAll('#products .card').forEach(e=>{{const okCat=(curCat==='All'||e.dataset.cat===curCat);const okQ=(curQ===''||e.textContent.toLowerCase().includes(curQ));e.style.display=(okCat&&okQ)?'':'none';if(okCat&&okQ)n++;}});document.getElementById('no-results').style.display=n?'none':'block';}}
+function filterCat(c){{curCat=c;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));applyFilters();document.getElementById('products').scrollIntoView();}}
+function doSearch(){{curQ=document.getElementById('search').value.trim().toLowerCase();applyFilters();document.getElementById('products').scrollIntoView();}}
+function quickSearch(q){{document.getElementById('search').value=q;doSearch();}}
+document.getElementById('search')?.addEventListener('input',e=>{{curQ=e.target.value.trim().toLowerCase();applyFilters();}});
 document.getElementById('contact-form')?.addEventListener('submit',async e=>{{e.preventDefault();const f=e.target,btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';document.getElementById('form-err').style.display='none';try{{const r=await fetch(f.action,{{method:'POST',headers:{{'Content-Type':'application/json','Accept':'application/json'}},body:JSON.stringify(Object.fromEntries(new FormData(f)))}});if(!r.ok)throw new Error('send failed');document.getElementById('form-ok').style.display='block';f.reset();}}catch(err){{document.getElementById('form-err').style.display='block';}}finally{{btn.disabled=false;btn.textContent='Send Message →';}}}});</script>
 </body></html>'''
 
@@ -84,15 +121,17 @@ chips = "".join(f'<button class="chip{" on" if c=="All" else ""}" data-c="{c}" o
 CAT_IMG = {"AI Tools":"images/openai.svg","Productivity":"images/notion.svg","Marketing & SEO":"images/semrush.svg","Design":"images/canva.svg","Business & CRM":"images/hubspot.svg","Developer Tools":"images/github.svg"}
 cat_cards = "".join(f'''<a class="cat-card" href="#products" onclick="filterCat('{c}')"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" loading="lazy"><h3>{c}</h3><p>{CAT_DESC[c]}</p><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a>''' for c in CATS)
 home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ The best SaaS &amp; AI tools — compared in one place</span>
-<h1>Find the <u>software</u> that grows your business.</h1><p>Hand-picked SaaS, AI tools and digital products with honest prices, real features and direct links to the official sellers. No fake checkout — you always buy from the brand you trust.</p>
+<h1>Find the best <u>software</u> for your business.</h1><p>Search 16 hand-picked SaaS, AI tools and digital products — with honest prices, editor's ratings, pros and direct links to the official sellers. No fake checkout, no fake reviews.</p>
+<div class="search-box"><input id="search" type="search" placeholder="Search software — try \'Notion\', \'AI writing\' or \'SEO\'…" aria-label="Search software"><button onclick="doSearch()">Search</button></div>
+<div class="popular-searches">Popular: <button onclick="quickSearch('AI')">AI Tools</button><button onclick="quickSearch('Notion')">Notion</button><button onclick="quickSearch('Canva')">Canva</button><button onclick="quickSearch('SEO')">SEO</button><button onclick="quickSearch('CRM')">CRM</button></div>
 <div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
 <div class="stats"><div><strong>16</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
 <div class="hero-card"><img class="hero-pic" src="images/openai.svg" alt="ChatGPT Plus product image"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
-<section class="hero-trust"><div class="wrap">Trusted by readers comparing <b>ChatGPT, Notion, Canva, Semrush, HubSpot</b> and more — every link goes to the official seller.</div></section>
+<section class="hero-trust"><div class="wrap">✓ Editorially reviewed &nbsp;•&nbsp; Updated 10 December 2026 &nbsp;•&nbsp; Every rating is our editors' own — no fake reviews &nbsp;•&nbsp; <a href="/affiliate-disclosure">How we earn commission</a></div></section>
 <section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Start with what you need — every product links straight to its official site.</p><div class="cats">{cat_cards}</div></section>
 <section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Our top picks this month, chosen for value, quality and popularity.</p><div class="grid">{''.join(card(p) for p in featured)}</div></section>
 <section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">The tools our visitors click most.</p><div class="grid">{''.join(card(p) for p in popular)}</div></section>
-<section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category. Prices are starting prices — always confirm on the official site before you buy.</p><div class="chips">{chips}</div><div class="grid">{''.join(card(p) for p in PRODUCTS)}</div></section>
+<section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category. Prices are starting prices — always confirm on the official site before you buy.</p><div class="chips">{chips}</div><div class="grid">{''.join(card(p) for p in PRODUCTS)}</div><p class="no-results" id="no-results">No products match your search — try a different keyword or category.</p></section>
 <section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Honest prices</h3><p>We show the seller's public starting price, and say so clearly.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
 open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS, AI Tools & Digital Products — Compare & Buy","Compare the best SaaS, AI tools and digital products — ChatGPT, Notion, Canva, Semrush, HubSpot and more. Buy from official sellers.",home,"index.html"))
 

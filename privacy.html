@@ -17,6 +17,11 @@
     <div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
     <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>
-<script>function filterCat(c){document.querySelectorAll('.card').forEach(e=>{e.style.display=(c==='All'||e.dataset.cat===c)?'':'none'});document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));}
+<script>let curCat='All',curQ='';
+function applyFilters(){let n=0;document.querySelectorAll('#products .card').forEach(e=>{const okCat=(curCat==='All'||e.dataset.cat===curCat);const okQ=(curQ===''||e.textContent.toLowerCase().includes(curQ));e.style.display=(okCat&&okQ)?'':'none';if(okCat&&okQ)n++;});document.getElementById('no-results').style.display=n?'none':'block';}
+function filterCat(c){curCat=c;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));applyFilters();document.getElementById('products').scrollIntoView();}
+function doSearch(){curQ=document.getElementById('search').value.trim().toLowerCase();applyFilters();document.getElementById('products').scrollIntoView();}
+function quickSearch(q){document.getElementById('search').value=q;doSearch();}
+document.getElementById('search')?.addEventListener('input',e=>{curQ=e.target.value.trim().toLowerCase();applyFilters();});
 document.getElementById('contact-form')?.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';document.getElementById('form-err').style.display='none';try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});if(!r.ok)throw new Error('send failed');document.getElementById('form-ok').style.display='block';f.reset();}catch(err){document.getElementById('form-err').style.display='block';}finally{btn.disabled=false;btn.textContent='Send Message →';}});</script>
 </body></html>
