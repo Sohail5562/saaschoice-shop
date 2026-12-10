@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Build SaaSChoice.shop static site. Affiliate links = official product sites (no affiliate IDs yet)."""
+import os, json
+OUT = os.path.dirname(os.path.abspath(__file__))
+
+PRODUCTS = [
+ # name, category, price, price_note, url, logo_domain, monogram, color, tag, desc, features
+ ("ChatGPT Plus","AI Tools","$20","/month","https://openai.com/chatgpt/","openai.com","AI","#10a37f","Most Popular","OpenAI's flagship AI assistant for writing, coding, research and brainstorming — with GPT models, file uploads and voice.","GPT models & voice mode|Write, code & summarise in seconds|Upload files, images & data|Available on web, iOS & Android","images/openai.svg"),
+ ("Jasper AI","AI Tools","$49","/month","https://www.jasper.ai/","jasper.ai","Ja","#7c3aed","AI Writing","AI writing assistant that creates marketing copy, blog posts and ads in your brand voice, with templates for every channel.","80+ copy templates|Brand voice memory|SEO mode & plagiarism check|Team collaboration","images/jasper.png"),
+ ("Midjourney","AI Tools","$10","/month","https://www.midjourney.com/","midjourney.com","Mj","#111827","AI Images","Generate stunning, photorealistic images and artwork from simple text prompts — the favourite of designers and creators.","Text-to-image generation|Upscale & vary images|Commercial use on paid plans|Active creator community","images/midjourney.png"),
+ ("Notion","Productivity","$10","/user/month","https://www.notion.com/","notion.com","N","#111827","Best Seller","The all-in-one workspace for notes, docs, wikis and projects — now with Notion AI built in for teams of any size.","Docs, wikis & databases|Notion AI writing help|100+ templates|Real-time collaboration","images/notion.svg"),
+ ("Todoist","Productivity","$4","/user/month","https://todoist.com/","todoist.com","Td","#e44332","Simple & Fast","A clean, fast to-do app to organise tasks, projects and deadlines — trusted by over 30 million people worldwide.","Tasks, projects & labels|Recurring due dates|Calendar & Gmail sync|Karma productivity tracking","images/todoist.svg"),
+ ("Slack","Productivity","$7.25","/user/month","https://slack.com/","slack.com","Sl","#4a154b","Team Chat","Team messaging that replaces email — channels, huddles, file sharing and 2,600+ app integrations in one place.","Channels & direct messages|Voice & video huddles|2,600+ integrations|Unlimited message history on Pro","images/slack.svg"),
+ ("Semrush","Marketing & SEO","$139.95","/month","https://www.semrush.com/","semrush.com","Se","#ff642d","Pro SEO","The all-in-one SEO and marketing toolkit: keyword research, site audits, competitor analysis and content marketing.","Keyword & competitor research|Site audit & rank tracking|Content marketing toolkit|55+ tools in one suite","images/semrush.svg"),
+ ("HubSpot","Business & CRM","Free","starter $20/mo","https://www.hubspot.com/","hubspot.com","Hu","#ff5c35","Free CRM","Free CRM plus marketing, sales and service hubs — grow your business with email, landing pages and automation.","Free CRM & contact management|Email marketing & automation|Landing pages & forms|Sales pipeline & reporting","images/hubspot.svg"),
+ ("Systeme.io","Marketing & SEO","$27","/month","https://systeme.io/","systeme.io","Sy","#1e40af","All-in-One","Build funnels, sell courses, send emails and run affiliates — the all-in-one platform for online businesses, free to start.","Sales funnels & websites|Email marketing automation|Online courses & memberships|Affiliate programme manager","images/systeme.png"),
+ ("Canva Pro","Design","$15","/month","https://www.canva.com/","canva.com","Ca","#00c4cc","Design Favourite","Design anything in minutes — social posts, presentations, logos and videos — with 600k+ templates and AI tools.","600k+ templates & 100M+ assets|Magic Studio AI tools|Brand Kit & team sharing|One-click resize (Magic Resize)","images/canva.svg"),
+ ("Adobe Creative Cloud","Design","$59.99","/month","https://www.adobe.com/creativecloud.html","adobe.com","Ad","#fa0f00","Pro Design","Photoshop, Illustrator, Premiere Pro and 20+ creative apps, plus Adobe Firefly AI and 100GB of cloud storage.","20+ apps incl. Photoshop & Illustrator|Adobe Firefly generative AI|100GB cloud storage|Fonts, stock & Behance Pro","images/adobe.png"),
+ ("Figma","Design","$15","/editor/month","https://www.figma.com/","figma.com","Fi","#1e1e1e","Design Teams","Collaborative design in the browser — UI design, prototyping and whiteboarding, loved by product teams everywhere.","Real-time collaborative design|Prototyping & Dev Mode|FigJam whiteboarding|Huge community plugin library","images/figma.svg"),
+ ("Zoom Workplace","Business & CRM","$13.33","/user/month","https://zoom.us/","zoom.us","Zo","#2d8cff","Meetings","Video meetings, team chat and phone in one place — with AI Companion to summarise meetings and draft follow-ups.","HD video meetings|AI Companion summaries|Team chat & phone|Webinars & whiteboard","images/zoom.svg"),
+ ("Shopify","Business & CRM","$39","/month","https://www.shopify.com/","shopify.com","Sh","#95bf47","Sell Online","Start and grow an online store — themes, payments, shipping and marketing tools, no coding needed.","Drag-and-drop store builder|Shopify Payments & checkout|App store with 8,000+ apps|Sell on social & marketplaces","images/shopify.svg"),
+ ("GitHub Copilot","Developer Tools","$10","/month","https://github.com/features/copilot","github.com","Gh","#24292f","For Developers","Your AI pair programmer — autocomplete, chat and code review inside your editor, trained on public code.","AI code completions|Copilot Chat in your IDE|Works in VS Code & JetBrains|Code review & CLI help","images/github.svg"),
+ ("Hostinger","Developer Tools","$2.99","/month","https://www.hostinger.com/","hostinger.com","Ho","#673de6","Hosting","Affordable, fast web hosting with a free domain, SSL and AI website builder — ideal for launching your first site.","Free domain & SSL|99.9% uptime|AI website builder|24/7 support","images/hostinger.svg"),
+]
+CATS = ["AI Tools","Productivity","Marketing & SEO","Design","Business & CRM","Developer Tools"]
+CAT_DESC = {
+ "AI Tools":"Chatbots, writers and image generators that save hours every week.",
+ "Productivity":"Workspaces, tasks and team chat to get more done with less stress.",
+ "Marketing & SEO":"Rank higher, grow your list and turn visitors into customers.",
+ "Design":"Create beautiful graphics, videos and interfaces — no design degree needed.",
+ "Business & CRM":"Run sales, meetings and your online store from one dashboard.",
+ "Developer Tools":"Code faster, ship sooner and host your projects for less.",
+}
+
+CSS = open(os.path.join(OUT,"_style.css")).read() if os.path.exists(os.path.join(OUT,"_style.css")) else ""
+
+def card(p):
+    name,cat,price,note,url,dom,mono,color,tag,desc,feats,img = p
+    fl = "".join(f"<li>{f}</li>" for f in feats.split("|"))
+    return f'''<article class="card" data-cat="{cat}">
+      <div class="product-img"><span class="logo big" style="background:{color}">{mono}</span>
+      <img class="product-pic" src="{img}" alt="{name} product image" loading="lazy" onerror="this.style.display='none'">
+      <span class="badge">{tag}</span></div>
+      <h3>{name}</h3><p class="cat">{cat}</p><p class="desc">{desc}</p>
+      <ul class="feats">{fl}</ul>
+      <div class="price"><strong>From {price}</strong><span>{note}</span></div>
+      <p class="price-note">Starting price — check the official site for current offers.</p>
+      <a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a>
+      <a class="btn ghost" href="{url}" target="_blank" rel="nofollow noopener">Visit Official Site</a>
+    </article>'''
+
+def nav(active=""):
+    links = [("Home","index.html"),("About Us","about.html"),("Contact Us","contact.html"),("Affiliate Disclosure","affiliate-disclosure.html")]
+    items = "".join(f'<a href="{h}" class="{"on" if h==active else ""}">{t}</a>' for t,h in links)
+    return f'''<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    <nav>{items}</nav><a class="btn small" href="index.html#products">Shop SaaS →</a>
+    <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
+
+def footer():
+    return '''<footer><div class="wrap foot">
+    <div><a class="brand" href="index.html"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    <p>Find the best SaaS, AI tools and digital products — compared honestly, with direct links to the official seller.</p></div>
+    <div><h4>Shop</h4><a href="index.html#categories">Categories</a><a href="index.html#featured">Featured</a><a href="index.html#popular">Popular</a><a href="index.html#products">All Products</a></div>
+    <div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="affiliate-disclosure.html">Affiliate Disclosure</a></div>
+    <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="sitemap.xml">Sitemap</a></div>
+    </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an Amazon / affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
+
+def page(title, desc, body, active=""):
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236d28d9'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial'>S</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>{nav(active)}{body}{footer()}
+<script>function filterCat(c){{document.querySelectorAll('.card').forEach(e=>{{e.style.display=(c==='All'||e.dataset.cat===c)?'':'none'}});document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));}}
+document.getElementById('contact-form')?.addEventListener('submit',e=>{{e.preventDefault();document.getElementById('form-ok').style.display='block';e.target.reset();}});</script>
+</body></html>'''
+
+# --- homepage ---
+featured = [PRODUCTS[0],PRODUCTS[3],PRODUCTS[6],PRODUCTS[9]]
+popular = [PRODUCTS[1],PRODUCTS[4],PRODUCTS[7],PRODUCTS[10],PRODUCTS[13],PRODUCTS[14]]
+chips = "".join(f'<button class="chip{" on" if c=="All" else ""}" data-c="{c}" onclick="filterCat(\'{c}\')">{c}</button>' for c in ["All"]+CATS)
+CAT_IMG = {"AI Tools":"images/openai.svg","Productivity":"images/notion.svg","Marketing & SEO":"images/semrush.svg","Design":"images/canva.svg","Business & CRM":"images/hubspot.svg","Developer Tools":"images/github.svg"}
+cat_cards = "".join(f'''<a class="cat-card" href="#products" onclick="filterCat('{c}')"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" loading="lazy"><h3>{c}</h3><p>{CAT_DESC[c]}</p><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a>''' for c in CATS)
+home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ The best SaaS &amp; AI tools — compared in one place</span>
+<h1>Find the software that grows your business.</h1><p>Hand-picked SaaS, AI tools and digital products with honest prices, real features and direct links to the official sellers. No fake checkout — you always buy from the brand you trust.</p>
+<div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
+<div class="stats"><div><strong>16</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
+<div class="hero-card"><img class="hero-pic" src="images/openai.svg" alt="ChatGPT Plus product image"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
+<section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Start with what you need — every product links straight to its official site.</p><div class="cats">{cat_cards}</div></section>
+<section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Our top picks this month, chosen for value, quality and popularity.</p><div class="grid">{''.join(card(p) for p in featured)}</div></section>
+<section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">The tools our visitors click most.</p><div class="grid">{''.join(card(p) for p in popular)}</div></section>
+<section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category. Prices are starting prices — always confirm on the official site before you buy.</p><div class="chips">{chips}</div><div class="grid">{''.join(card(p) for p in PRODUCTS)}</div></section>
+<section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Honest prices</h3><p>We show the seller's public starting price, and say so clearly.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
+open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS, AI Tools & Digital Products — Compare & Buy","Compare the best SaaS, AI tools and digital products — ChatGPT, Notion, Canva, Semrush, HubSpot and more. Buy from official sellers.",home,"index.html"))
+
+def simple(title,desc,body,active):
+    return page(title,desc,f'<main class="wrap prose">{body}</main>',active)
+
+about = '''<h1>About Us</h1><p><strong>SaaSChoice.shop</strong> is a curated marketplace for software. We started in 2026 with a simple frustration: finding the right SaaS tool meant opening twenty tabs, comparing confusing pricing pages, and wondering which reviews to trust.</p>
+<p>So we built the site we wanted to use. Our small team researches, tests and compares popular SaaS, AI and digital products — from AI writing and design tools to CRMs, SEO suites and developer tools — and presents them in one clean place, with the seller's public starting price, key features, and a direct link to buy from the official website.</p>
+<h2>How we make money</h2><p>When you click Buy Now and purchase from the official seller, we may earn a commission through an affiliate programme. That commission is paid by the seller and never increases the price you pay. Read our full <a href="affiliate-disclosure.html">Affiliate Disclosure</a>.</p>
+<h2>How we choose products</h2><ul><li>We only list established products from reputable companies.</li><li>We show starting prices and label them clearly.</li><li>We never invent reviews, ratings or discounts.</li><li>We update prices and links regularly — always confirm the final price on the seller's site.</li></ul>
+<h2>What we are not</h2><p>We do not sell software ourselves, process payments, or provide customer support for the products listed. After you click Buy Now, your purchase, account and support are handled by the official seller. Contact us any time with feedback or a product suggestion — we read every message.</p>'''
+open(os.path.join(OUT,"about.html"),"w").write(simple("About Us","About SaaSChoice.shop — a curated marketplace for SaaS, AI tools and digital products.",about,"about.html"))
+
+contact = '''<h1>Contact Us</h1><p>Questions, feedback or a product you'd like us to list? Send us a message — we usually reply within 2 business days.</p>
+<form id="contact-form"><label>Your name<input required name="name" placeholder="Your name"></label><label>Your email<input required type="email" name="email" placeholder="you@example.com"></label><label>Subject<select name="subject"><option>General question</option><option>Product suggestion</option><option>Report a broken link</option><option>Business / partnership</option></select></label><label>Message<textarea required name="message" rows="6" placeholder="How can we help?"></textarea></label><button class="btn buy" type="submit">Send Message →</button></form>
+<p id="form-ok" style="display:none;background:#dcfce7;border:1px solid #86efac;padding:14px;border-radius:10px;margin-top:16px">✅ Thank you! Your message has been received. We will get back to you soon.</p>
+<p>You can also reach us by email: <a href="mailto:hello@saaschoice.shop">hello@saaschoice.shop</a></p>'''
+open(os.path.join(OUT,"contact.html"),"w").write(simple("Contact Us","Contact SaaSChoice.shop — questions, feedback and product suggestions.",contact,"contact.html"))
+
+privacy = '''<h1>Privacy Policy</h1><p><em>Last updated: 10 December 2026.</em></p>
+<h2>What we collect</h2><p>We do not run user accounts and we do not sell software, so we do not collect payment details. If you use our contact form, we receive the name, email and message you send, and use them only to reply to you.</p>
+<h2>Cookies &amp; analytics</h2><p>We may use privacy-friendly analytics and advertising cookies (for example Google AdSense) to understand which pages are popular and to show relevant ads. You can disable cookies in your browser settings at any time.</p>
+<h2>Third-party links</h2><p>Buy Now buttons link to official seller websites. Those sites have their own privacy policies and are not covered by this policy. We recommend reading their policies before you buy.</p>
+<h2>Your rights</h2><p>You may ask us to delete any message you sent us by emailing hello@saaschoice.shop. We will never sell your personal information.</p>
+<h2>Contact</h2><p>Questions about this policy: hello@saaschoice.shop</p>'''
+open(os.path.join(OUT,"privacy.html"),"w").write(simple("Privacy Policy","Privacy Policy for SaaSChoice.shop.",privacy,"privacy.html"))
+
+terms = '''<h1>Terms &amp; Conditions</h1><p><em>Last updated: 10 December 2026.</em></p>
+<h2>What this site is</h2><p>SaaSChoice.shop is an affiliate marketplace. We display products from other companies and link to their official websites. We do not sell, deliver or support those products, and we do not process payments.</p>
+<h2>Prices</h2><p>Prices shown are the sellers' public starting prices at the time of writing and may change without notice. Always confirm the final price, terms and refund policy on the official seller's website before buying.</p>
+<h2>Accuracy</h2><p>We work hard to keep listings accurate, but we do not guarantee that product details, prices or availability are error-free. The seller's website is the authoritative source.</p>
+<h2>Liability</h2><p>Your purchase is a contract between you and the seller. We are not liable for the quality, performance or support of any product listed, or for any loss arising from its use.</p>
+<h2>Changes</h2><p>We may update these terms at any time. Continued use of the site after a change means you accept the new terms.</p>'''
+open(os.path.join(OUT,"terms.html"),"w").write(simple("Terms & Conditions","Terms & Conditions for SaaSChoice.shop.",terms,"terms.html"))
+
+aff = '''<h1>Affiliate Disclosure</h1><p><em>Last updated: 10 December 2026.</em></p>
+<p>SaaSChoice.shop is a participant in affiliate marketing programmes. When you click a <strong>Buy Now</strong> button and make a purchase on the official seller's website, we may earn a commission — at <strong>no extra cost to you</strong>.</p>
+<p>Our affiliate relationships do not influence which products we list or how we describe them. We only list products from established, reputable companies, and we label prices as starting prices. Some Buy Now links currently point directly to the official product site while our affiliate programme enrolments are being set up; affiliate tracking IDs will be added to those links as each programme approves us, without changing your price.</p>
+<p>Thank you for supporting the site by using our links — it helps us keep the comparisons free for everyone.</p>'''
+open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate Disclosure","Affiliate Disclosure for SaaSChoice.shop — how we earn commission.",aff,"affiliate-disclosure.html"))
+
+# sitemap + robots + README
+pages = ["","about.html","contact.html","privacy.html","terms.html","affiliate-disclosure.html"]
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc></url>\n' for p in pages) + '</urlset>\n'
+open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
+open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")
+open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
+Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
+
+## Affiliate links — IMPORTANT
+Buy Now buttons currently link directly to each product's OFFICIAL site (no affiliate IDs yet — the owner has no affiliate IDs yet).
+To monetise: enrol in each seller's affiliate programme (e.g. Notion, Canva, Semrush, HubSpot, Systeme.io, Shopify) and replace the `href` in `index.html` with your tracked affiliate URL. Do NOT invent affiliate IDs.
+
+## Products (16)
+AI Tools: ChatGPT Plus, Jasper AI, Midjourney
+Productivity: Notion, Todoist, Slack
+Marketing & SEO: Semrush, HubSpot, Systeme.io
+Design: Canva Pro, Adobe Creative Cloud, Figma
+Business & CRM: Zoom Workplace, Shopify
+Developer Tools: GitHub Copilot, Hostinger
+
+## Deploy
+- GitHub: Sohail5562/saaschoice-shop
+- Vercel: linked Git project, auto-deploys on push to main
+- Custom domain: saaschoice.shop — add in Vercel, then set DNS at Spaceship (see Vercel domain panel for A 76.76.21.21 / CNAME cname.vercel-dns.com)
+""")
+print(f"Wrote {len(PRODUCTS)} products, {len(pages)} pages")
