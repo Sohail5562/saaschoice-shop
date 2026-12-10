@@ -52,7 +52,7 @@ def card(p):
 def nav(active=""):
     links = [("Home","/"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
     items = "".join(f'<a href="{h}" class="{"on" if h==active else ""}">{t}</a>' for t,h in links)
-    return f'''<header><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    return f'''<header><div class="topbar">16 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
@@ -85,10 +85,11 @@ chips = "".join(f'<button class="chip{" on" if c=="All" else ""}" data-c="{c}" o
 CAT_IMG = {"AI Tools":"images/openai.svg","Productivity":"images/notion.svg","Marketing & SEO":"images/semrush.svg","Design":"images/canva.svg","Business & CRM":"images/hubspot.svg","Developer Tools":"images/github.svg"}
 cat_cards = "".join(f'''<a class="cat-card" href="#products" onclick="filterCat('{c}')"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" loading="lazy"><h3>{c}</h3><p>{CAT_DESC[c]}</p><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a>''' for c in CATS)
 home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ The best SaaS &amp; AI tools — compared in one place</span>
-<h1>Find the software that grows your business.</h1><p>Hand-picked SaaS, AI tools and digital products with honest prices, real features and direct links to the official sellers. No fake checkout — you always buy from the brand you trust.</p>
+<h1>Find the <u>software</u> that grows your business.</h1><p>Hand-picked SaaS, AI tools and digital products with honest prices, real features and direct links to the official sellers. No fake checkout — you always buy from the brand you trust.</p>
 <div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
 <div class="stats"><div><strong>16</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
 <div class="hero-card"><img class="hero-pic" src="images/openai.svg" alt="ChatGPT Plus product image"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
+<section class="hero-trust"><div class="wrap">Trusted by readers comparing <b>ChatGPT, Notion, Canva, Semrush, HubSpot</b> and more — every link goes to the official seller.</div></section>
 <section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Start with what you need — every product links straight to its official site.</p><div class="cats">{cat_cards}</div></section>
 <section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Our top picks this month, chosen for value, quality and popularity.</p><div class="grid">{''.join(card(p) for p in featured)}</div></section>
 <section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">The tools our visitors click most.</p><div class="grid">{''.join(card(p) for p in popular)}</div></section>
