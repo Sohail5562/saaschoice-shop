@@ -69,13 +69,12 @@ def page(title, desc, body, active=""):
     canonical = "/" if active in ("", "index.html") else "/" + active[:-5]
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
 <meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css"></head><body>{nav(active)}{body}{footer()}
 <script>function filterCat(c){{document.querySelectorAll('.card').forEach(e=>{{e.style.display=(c==='All'||e.dataset.cat===c)?'':'none'}});document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.c===c));}}
-document.getElementById('contact-form')?.addEventListener('submit',e=>{{e.preventDefault();document.getElementById('form-ok').style.display='block';e.target.reset();}});</script>
+document.getElementById('contact-form')?.addEventListener('submit',async e=>{{e.preventDefault();const f=e.target,btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';document.getElementById('form-err').style.display='none';try{{const r=await fetch(f.action,{{method:'POST',headers:{{'Content-Type':'application/json','Accept':'application/json'}},body:JSON.stringify(Object.fromEntries(new FormData(f)))}});if(!r.ok)throw new Error('send failed');document.getElementById('form-ok').style.display='block';f.reset();}}catch(err){{document.getElementById('form-err').style.display='block';}}finally{{btn.disabled=false;btn.textContent='Send Message →';}}}});</script>
 </body></html>'''
 
 # --- homepage ---
@@ -108,8 +107,9 @@ about = '''<h1>About Us</h1><p><strong>SaaSChoice.shop</strong> is a curated mar
 open(os.path.join(OUT,"about.html"),"w").write(simple("About Us","About SaaSChoice.shop — a curated marketplace for SaaS, AI tools and digital products.",about,"about.html"))
 
 contact = '''<h1>Contact Us</h1><p>Questions, feedback or a product you'd like us to list? Send us a message — we usually reply within 2 business days.</p>
-<form id="contact-form"><label>Your name<input required name="name" placeholder="Your name"></label><label>Your email<input required type="email" name="email" placeholder="you@example.com"></label><label>Subject<select name="subject"><option>General question</option><option>Product suggestion</option><option>Report a broken link</option><option>Business / partnership</option></select></label><label>Message<textarea required name="message" rows="6" placeholder="How can we help?"></textarea></label><button class="btn buy" type="submit">Send Message →</button></form>
-<p id="form-ok" style="display:none;background:#dcfce7;border:1px solid #86efac;padding:14px;border-radius:10px;margin-top:16px">✅ Thank you! Your message has been received. We will get back to you soon.</p>
+<form id="contact-form" action="https://formsubmit.co/ajax/gleathertex@gmail.com" method="POST"><input type="hidden" name="_subject" value="New message from SaaSChoice.shop"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><label>Your name<input required name="name" placeholder="Your name"></label><label>Your email<input required type="email" name="email" placeholder="you@example.com"></label><label>Subject<select name="subject"><option>General question</option><option>Product suggestion</option><option>Report a broken link</option><option>Business / partnership</option></select></label><label>Message<textarea required name="message" rows="6" placeholder="How can we help?"></textarea></label><button class="btn buy" type="submit">Send Message →</button></form>
+<p id="form-ok" style="display:none;background:#dcfce7;border:1px solid #86efac;padding:14px;border-radius:10px;margin-top:16px">✅ Thank you! Your message has been sent. We will get back to you soon.</p>
+<p id="form-err" style="display:none;background:#fee2e2;border:1px solid #fca5a5;padding:14px;border-radius:10px;margin-top:16px">⚠️ Sorry — your message could not be sent. Please email us directly at <a href="mailto:hello@saaschoice.shop">hello@saaschoice.shop</a>.</p>
 <p>You can also reach us by email: <a href="mailto:hello@saaschoice.shop">hello@saaschoice.shop</a></p>'''
 open(os.path.join(OUT,"contact.html"),"w").write(simple("Contact Us","Contact SaaSChoice.shop — questions, feedback and product suggestions.",contact,"contact.html"))
 
@@ -137,11 +137,10 @@ open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate 
 
 # sitemap + robots + README
 pages = ["","about","contact","privacy","terms","affiliate-disclosure"]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc></url>\n' for p in pages) + '</urlset>\n'
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
-# NO-INDEX MODE (user instruction 2026-12-10): site reachable for review, but NOT indexed by Google yet.
-# robots.txt blocks all bots and does NOT advertise the sitemap. Flip to Allow + Sitemap line only when the user says go live on Google.
-open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nDisallow: /\n")
+# LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
+open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
 Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
 
