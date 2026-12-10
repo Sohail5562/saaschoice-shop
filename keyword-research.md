@@ -1,0 +1,225 @@
+# SaaSChoice.shop — Keyword Research
+## Primary, Secondary & Tertiary Keywords
+
+**Site:** https://saaschoice.shop/ — SaaS / AI tools affiliate marketplace
+**Date:** 2026-12-10
+**Products (16):** ChatGPT Plus, Jasper AI, Midjourney, Notion, Todoist, Slack, Semrush, HubSpot, Systeme.io, Canva Pro, Adobe Creative Cloud, Figma, Zoom Workplace, Shopify, GitHub Copilot, Hostinger
+**Categories:** AI Tools, Productivity, Marketing & SEO, Design, Business & CRM, Developer Tools
+
+**Already published (blog, 2026-12-10 — do NOT duplicate these exact posts):**
+- /blog/best-ai-tools-small-business-2026
+- /blog/best-crm-software-small-business
+- /blog/best-project-management-tools-compared
+- /blog/best-seo-tools-beginners
+- /blog/best-design-tools-non-designers
+- /blog/chatgpt-vs-jasper-vs-midjourney
+
+---
+
+## How this research was done — and what is NOT verified
+
+- Volumes labelled **"Verified"** come from a named source found by web search on 2026-12-10. The two main sources are:
+  - **DataForSEO, US, Oct 2026** — via RankFly (`rankfly.ai/for/saas`) and The Niche Guru (`thenicheguru.com/niche-investigation/b2b-saas-niche-report/`, Google Ads data pulled 1 Oct 2026).
+  - **Semrush, US, 28 Jul 2026** — via COSEOM (`coseom.com/b2b-saas-seo/`).
+  - **Keywords Everywhere, global, Dec 2026** — `keywordseverywhere.com/ctl/top/project-management-keywords` (global monthly averages).
+  - **Ahrefs, global, 19 Sep 2026** — via Maarket (`maarket.ai/blogs/most-searched-software-products-2026`) — brand-keyword volumes only.
+- **Different tools disagree wildly** — e.g. "project management software" is 165,000/mo (DataForSEO, US), 550,000/mo (Semrush, US, Jul 2026) and 450,000/mo (Keywords Everywhere, global). That is normal: tools estimate from different data. Treat every volume as an **order of magnitude, not a fact**.
+- Volumes labelled **"Not verified"** were NOT found in a tool during this research. They are directional estimates (range only) based on the verified neighbouring terms, SERP patterns and the sources above. **Confirm each one in Google Keyword Planner (free) or Ahrefs / Semrush before writing the post.** Do not quote a "not verified" figure to anyone as a fact.
+- **Keyword Difficulty (KD)** figures below are the DataForSEO / RankFly 0–100 scores where given. A KD of 0–5 does NOT mean "no competition" — it means the pages currently ranking have weak backlink profiles. Always check the live page 1 before writing.
+- **No Ahrefs / Semrush account was accessed for this report.** No CPC, KD or volume was invented from a tool login.
+
+## The honest competition picture
+
+G2, Capterra, GetApp, Software Advice, TrustRadius and the vendors themselves (Salesforce, HubSpot, Asana, Notion) own page 1 for almost every head term. In Oct 2026 checks, software companies held only 45% of top results for "best-of" searches — publishers and review lists took the rest (rctrl.com, Oct 2026).
+
+**Realistic timeline for a new site (domain bought 10 Dec 2026, 6 pages indexed):**
+- **Tertiary / long-tail:** first page-2/3 impressions in **2–8 weeks** after indexing; page 1 possible in **1–3 months** for the weakest SERPs (forums / thin pages ranking). Source for the 2–8 week range: IdeaFlow Vault, Jul 2026.
+- **Secondary:** **3–6 months** of consistent publishing + internal linking, if the page is genuinely better than page 1.
+- **Primary:** **6–12+ months**, and only with authority (backlinks, directory listings, many supporting posts). "Best CRM software" will NOT rank quickly. Target it with a pillar page, but do not expect traffic from it in Q1.
+
+**Strategy in one line:** win the tertiary list first (weeks), use those posts to build topical authority for the secondary list (months), and only then push the primary pillar pages.
+
+---
+
+## 1. PRIMARY keywords — 12 head terms (long-term pillars)
+
+Broad, high-volume, high-competition. Map each to a pillar / category page, not a single blog post. Expect 6–12+ months.
+
+| # | Keyword | US volume/mo | Source | Competition | Intent | Difficulty for new site | Maps to |
+|---|---|---|---|---|---|---|---|
+| P1 | crm software | 165,000 (DataForSEO) / 673,000 (Semrush) | DataForSEO Oct 2026; Semrush Jul 2026 | Very high | Commercial | Very hard (KD ~77 Semrush) | / (Business & CRM category) |
+| P2 | project management software | 165,000 (DataForSEO) / 550,000 (Semrush) / 450,000 global | DataForSEO Oct 2026; Semrush Jul 2026; Keywords Everywhere Dec 2026 | Very high | Commercial | Very hard (KD ~64 Semrush) | / (Productivity category) |
+| P3 | best crm software | 9,900 | DataForSEO Oct 2026 | Very high | Commercial | Very hard — G2, Salesforce, Forbes, Gartner on p.1 | /blog/best-crm-software-small-business (extend to pillar) |
+| P4 | best AI tools | Not verified — est. 10,000–100,000 | — | Very high | Commercial | Very hard | / (AI Tools category) |
+| P5 | best SaaS tools | Not verified — est. 1,000–10,000 | — | High | Commercial | Hard | / (homepage) |
+| P6 | best project management software | Not verified — est. 10,000–100,000 | — | Very high | Commercial | Very hard | /blog/best-project-management-tools-compared (extend) |
+| P7 | best SEO tools | Not verified — est. 10,000–100,000 | — | Very high | Commercial | Very hard | /blog/best-seo-tools-beginners (extend) |
+| P8 | project management tools | 12,100 (US) / 33,100 (global) | DataForSEO Oct 2026; Keywords Everywhere Dec 2026 | High | Commercial | Hard (KD 38) | / (Productivity category) |
+| P9 | best design tools | Not verified — est. 1,000–10,000 | — | High | Commercial | Hard | /blog/best-design-tools-non-designers (extend) |
+| P10 | accounting software | 90,500 | DataForSEO Oct 2026 | Very high | Commercial | Very hard — **no product on site; do NOT target until a product is added** | — (gap) |
+| P11 | best productivity tools | Not verified — est. 1,000–10,000 | — | High | Commercial | Hard | / (Productivity category) |
+| P12 | best AI writing tools | Not verified — est. 1,000–10,000 | — | High | Commercial | Hard | / (AI Tools category; Jasper, ChatGPT) |
+
+**Notes:**
+- P10 is a gap: 90,500 searches/mo, but SaaSChoice.shop sells no accounting product. Do not write for it until one is listed.
+- Brand volumes for context (Ahrefs, global, Sep 2026 — navigational, not directly targetable): ChatGPT 788.6M/mo, Canva 187.6M/mo, Zoom 16.2M/mo, Notion ~6.1M/mo, Todoist ~550k/mo (the64th.com, Nov 2026). People searching a brand name want the brand's own site, not an affiliate list — target "vs / alternatives / pricing" versions instead (see Secondary).
+
+---
+
+## 2. SECONDARY keywords — 25 mid-tail terms
+
+Category / comparison terms. 3–6 months with a good post + internal links. These are the main blog pipeline after the first 6 posts.
+
+| # | Keyword | Volume/mo | Source | Competition | Intent | Maps to product(s) | Suggested page |
+|---|---|---|---|---|---|---|---|
+| S1 | best crm for small business | 2,900 | DataForSEO Oct 2026, KD 29 | High | Commercial | HubSpot | Extend /blog/best-crm-software-small-business |
+| S2 | crm for small business | 4,400 | DataForSEO Oct 2026, KD 31 | High | Commercial | HubSpot | Category: Business & CRM |
+| S3 | free crm | 5,400 | DataForSEO Oct 2026, KD 38 | High | Commercial | HubSpot (free plan) | Blog: free CRM post |
+| S4 | what is a crm | 22,200 | DataForSEO Oct 2026, KD 70 | High | Informational | HubSpot | Blog: explainer (hard — KD 70) |
+| S5 | best AI tools for small business | Not verified — est. 1,000–10,000 | — | High | Commercial | ChatGPT, Jasper, Midjourney | /blog/best-ai-tools-small-business-2026 (already live) |
+| S6 | best AI writing tools for small business | Not verified — est. 100–1,000 | — | Medium | Commercial | Jasper, ChatGPT | Blog post |
+| S7 | best SEO tools for beginners | Not verified — est. 1,000–10,000 | — | High | Commercial | Semrush | /blog/best-seo-tools-beginners (already live) |
+| S8 | best project management tools for small teams | Not verified — est. 1,000–10,000 | — | High | Commercial | Notion, Todoist | Blog post |
+| S9 | best design tools for non-designers | Not verified — est. 100–1,000 | — | Medium | Commercial | Canva Pro, Figma, Adobe | /blog/best-design-tools-non-designers (already live) |
+| S10 | Notion vs Todoist | Not verified — est. 1,000–10,000 | — | Medium | Commercial (comparison) | Notion, Todoist | Blog: /blog/notion-vs-todoist |
+| S11 | Notion vs Obsidian | 2,400 | DataForSEO Oct 2026, KD 3 | **Low** | Commercial | Notion | Blog: /blog/notion-vs-obsidian |
+| S12 | Slack vs Teams | 1,900 | DataForSEO Oct 2026, KD 0 | **Low** | Commercial | Slack | Blog: /blog/slack-vs-teams |
+| S13 | Notion alternatives | 1,300 | DataForSEO Oct 2026, KD 0 | **Low** | Commercial | Notion | Blog: /blog/notion-alternatives |
+| S14 | HubSpot competitors | 590 | DataForSEO Oct 2026, KD 0 | **Low** | Commercial | HubSpot | Blog: /blog/hubspot-competitors |
+| S15 | Monday vs Asana | 1,600 | DataForSEO Oct 2026, KD 5 | **Low** | Commercial | Notion, Todoist (as alternatives) | Blog: /blog/monday-vs-asana |
+| S16 | Asana vs Monday | 1,600 | rctrl.com Oct 2026, CPC $14.84 | **Low** | Commercial | Notion, Todoist | Same post as S15 (one page, both terms) |
+| S17 | Canva Pro vs free | Not verified — est. 1,000–10,000 | — | Medium | Commercial | Canva Pro | Blog: /blog/canva-pro-vs-free |
+| S18 | Figma vs Canva | Not verified — est. 1,000–10,000 | — | Medium | Commercial | Figma, Canva Pro | Blog: /blog/figma-vs-canva |
+| S19 | best CRM for freelancers | Not verified — est. 100–1,000 | — | Medium | Commercial | HubSpot | Blog: /blog/best-crm-for-freelancers |
+| S20 | best email marketing software for small business | Not verified — est. 1,000–10,000 | — | High | Commercial | Systeme.io, HubSpot | Blog post |
+| S21 | best website builder for small business | Not verified — est. 10,000–100,000 | — | Very high | Commercial | Shopify, Hostinger | Blog post (hard; long-term) |
+| S22 | best AI image generator | Not verified — est. 10,000–100,000 | — | Very high | Commercial | Midjourney | Blog post |
+| S23 | best video conferencing software | Not verified — est. 1,000–10,000 | — | High | Commercial | Zoom Workplace | Blog post |
+| S24 | best web hosting for small business | Not verified — est. 1,000–10,000 | — | High | Commercial | Hostinger | Blog: /blog/best-web-hosting-small-business |
+| S25 | GitHub Copilot vs ChatGPT | Not verified — est. 100–1,000 | — | Low | Commercial | GitHub Copilot, ChatGPT | Blog: /blog/github-copilot-vs-chatgpt |
+
+**Why S11–S16 are special:** KD 0–5 in DataForSEO (Oct 2026) means the ranking pages have almost no backlinks. These are the closest thing to a free win in the whole list — write them before the harder secondary terms.
+
+---
+
+## 3. TERTIARY / LONG-TAIL keywords — 35 quick-win terms
+
+Specific, low-competition, clear buying intent. **Write these first.** Target: page 2/3 in 2–8 weeks, page 1 in 1–3 months for the weakest SERPs. All volumes "Not verified" unless stated — ranges are directional estimates; confirm in Keyword Planner before writing.
+
+### 3A. Comparisons & alternatives (highest intent — write first)
+
+| # | Keyword | Volume/mo | Competition | Intent | Products | Recommended blog title / slug |
+|---|---|---|---|---|---|---|
+| T1 | Slack vs Teams for small business | Not verified — est. 100–1,000 | Low | Commercial | Slack | Slack vs Microsoft Teams for Small Business (2026) — /blog/slack-vs-teams-small-business |
+| T2 | Notion vs Todoist for task management | Not verified — est. 100–1,000 | Low | Commercial | Notion, Todoist | Notion vs Todoist: Which One Fits Your Work? — /blog/notion-vs-todoist |
+| T3 | HubSpot alternatives for small business | 590 (HubSpot competitors, DataForSEO) | Low | Commercial | HubSpot | Best HubSpot Alternatives for Small Business — /blog/hubspot-alternatives-small-business |
+| T4 | Notion alternatives free | Not verified — est. 100–1,000 | Low | Commercial | Notion | 7 Free Notion Alternatives That Actually Work — /blog/notion-alternatives-free |
+| T5 | Canva Pro vs free for small business | Not verified — est. 100–1,000 | Low | Commercial | Canva Pro | Canva Pro vs Free: Is It Worth It for Small Business? — /blog/canva-pro-vs-free-small-business |
+| T6 | Figma vs Canva for beginners | Not verified — est. 100–1,000 | Low | Commercial | Figma, Canva | Figma vs Canva for Beginners: Which Should You Learn First? — /blog/figma-vs-canva-beginners |
+| T7 | Jasper vs ChatGPT for writing | Not verified — est. 100–1,000 | Low | Commercial | Jasper, ChatGPT | Jasper vs ChatGPT for Writing: Which Is Better in 2026? — /blog/jasper-vs-chatgpt-writing |
+| T8 | Midjourney vs DALL-E / vs free AI image tools | Not verified — est. 100–1,000 | Low | Commercial | Midjourney | Midjourney vs Free AI Image Generators: Is $10 Worth It? — /blog/midjourney-vs-free-ai-image-generators |
+| T9 | Semrush vs Ahrefs for beginners | Not verified — est. 100–1,000 | Low | Commercial | Semrush | Semrush vs Ahrefs for Beginners: Which SEO Tool First? — /blog/semrush-vs-ahrefs-beginners |
+| T10 | Shopify vs Hostinger for small online store | Not verified — est. 100–1,000 | Low | Commercial | Shopify, Hostinger | Shopify vs Hostinger: Best Way to Start a Small Online Store — /blog/shopify-vs-hostinger |
+
+### 3B. Budget / price-qualified (buyer is ready to pay)
+
+| # | Keyword | Volume/mo | Competition | Intent | Products | Recommended blog title / slug |
+|---|---|---|---|---|---|---|
+| T11 | best AI tool for small business under $20 | Not verified — est. 10–100 | **Very low** | Transactional | ChatGPT, Jasper | Best AI Tools for Small Business Under $20 a Month — /blog/best-ai-tools-under-20 |
+| T12 | best CRM under $20 per user | Not verified — est. 100–1,000 | Low | Transactional | HubSpot | Best CRM Under $20 Per User (2026) — /blog/best-crm-under-20 |
+| T13 | best CRM for freelancers free | Not verified — est. 100–1,000 | Low | Commercial | HubSpot | Best Free CRM for Freelancers in 2026 — /blog/best-free-crm-freelancers |
+| T14 | cheapest project management software for small teams | Not verified — est. 10–100 | **Very low** | Transactional | Notion, Todoist | Cheapest Project Management Software for Small Teams — /blog/cheapest-project-management-software |
+| T15 | best free SEO tools for beginners | Not verified — est. 1,000–10,000 | Medium | Commercial | Semrush (free tier) | Best Free SEO Tools for Beginners (2026) — /blog/best-free-seo-tools-beginners |
+| T16 | best free design tools for small business | Not verified — est. 1,000–10,000 | Medium | Commercial | Canva (free), Figma (free) | Best Free Design Tools for Small Business — /blog/best-free-design-tools-small-business |
+| T17 | best AI writing tool under $50 | Not verified — est. 10–100 | **Very low** | Transactional | Jasper, ChatGPT | Best AI Writing Tools Under $50 a Month — /blog/best-ai-writing-tools-under-50 |
+| T18 | best web hosting under $5 a month | Not verified — est. 100–1,000 | Low | Transactional | Hostinger ($2.99/mo) | Best Web Hosting Under $5 a Month for Small Business — /blog/best-web-hosting-under-5 |
+
+### 3C. Audience-specific ("for X" — the Glocal / persona formula)
+
+| # | Keyword | Volume/mo | Competition | Intent | Products | Recommended blog title / slug |
+|---|---|---|---|---|---|---|
+| T19 | best CRM for freelancers | Not verified — est. 100–1,000 | Low | Commercial | HubSpot | Best CRM for Freelancers in 2026 — /blog/best-crm-for-freelancers |
+| T20 | best project management tool for freelancers | Not verified — est. 100–1,000 | Low | Commercial | Notion, Todoist | Best Project Management Tools for Freelancers — /blog/best-project-management-tools-freelancers |
+| T21 | best AI tools for freelancers | Not verified — est. 100–1,000 | Low | Commercial | ChatGPT, Jasper, Midjourney | Best AI Tools for Freelancers (2026) — /blog/best-ai-tools-freelancers |
+| T22 | best design tools for social media | Not verified — est. 100–1,000 | Low | Commercial | Canva Pro, Adobe | Best Design Tools for Social Media in 2026 — /blog/best-design-tools-social-media |
+| T23 | best SEO tools for small business | Not verified — est. 1,000–10,000 | Medium | Commercial | Semrush | Best SEO Tools for Small Business (2026) — /blog/best-seo-tools-small-business |
+| T24 | best productivity tools for remote teams | Not verified — est. 100–1,000 | Low | Commercial | Slack, Notion, Zoom | Best Productivity Tools for Remote Teams — /blog/best-productivity-tools-remote-teams |
+| T25 | best CRM for startups | Not verified — est. 100–1,000 | Low | Commercial | HubSpot | Best CRM for Startups in 2026 — /blog/best-crm-for-startups |
+| T26 | best AI tools for content creators | Not verified — est. 100–1,000 | Low | Commercial | ChatGPT, Jasper, Midjourney, Canva | Best AI Tools for Content Creators — /blog/best-ai-tools-content-creators |
+| T27 | best tools for solopreneurs | Not verified — est. 10–100 | **Very low** | Commercial | Notion, Todoist, Canva, Hostinger | Best Tools for Solopreneurs: One Stack, Under $50 — /blog/best-tools-solopreneurs |
+
+### 3D. How-to / question (informational — builds authority, feeds AI Overviews)
+
+| # | Keyword | Volume/mo | Competition | Intent | Products | Recommended blog title / slug |
+|---|---|---|---|---|---|---|
+| T28 | how to choose a CRM for small business | Not verified — est. 100–1,000 | Low | Informational | HubSpot | How to Choose a CRM for Your Small Business — /blog/how-to-choose-crm-small-business |
+| T29 | how to choose project management software | Not verified — est. 100–1,000 | Low | Informational | Notion, Todoist | How to Choose Project Management Software (2026 Guide) — /blog/how-to-choose-project-management-software |
+| T30 | how to use Notion for project management | Not verified — est. 1,000–10,000 | Medium | Informational | Notion | How to Use Notion for Project Management — /blog/how-to-use-notion-project-management |
+| T31 | how to use Canva for small business | Not verified — est. 100–1,000 | Low | Informational | Canva Pro | How to Use Canva for Your Small Business — /blog/how-to-use-canva-small-business |
+| T32 | is Semrush worth it for beginners | Not verified — est. 100–1,000 | Low | Commercial | Semrush | Is Semrush Worth It for Beginners? Honest 2026 Review — /blog/is-semrush-worth-it-beginners |
+| T33 | is ChatGPT Plus worth it | Not verified — est. 1,000–10,000 | Medium | Commercial | ChatGPT Plus | Is ChatGPT Plus Worth It in 2026? — /blog/is-chatgpt-plus-worth-it |
+| T34 | how to start an online store with Shopify | Not verified — est. 1,000–10,000 | Medium | Informational | Shopify | How to Start an Online Store with Shopify (2026) — /blog/how-to-start-online-store-shopify |
+| T35 | how to organise tasks with Todoist | Not verified — est. 100–1,000 | Low | Informational | Todoist | How to Organise Your Tasks with Todoist — /blog/how-to-organise-tasks-todoist |
+
+---
+
+## 4. TOP 10 QUICK-WIN KEYWORDS — write these next
+
+Ranked by: lowest competition first, then clear buying intent, then volume. All are tertiary / low-KD secondary terms. **Do not start with primary terms.**
+
+| Rank | Keyword | Volume/mo | Competition | Why it wins | Post title | Target slug |
+|---|---|---|---|---|---|---|
+| 1 | Slack vs Teams | 1,900 | **KD 0** (DataForSEO) | KD 0 — weakest ranking pages in the whole list | Slack vs Microsoft Teams for Small Business (2026) | /blog/slack-vs-teams |
+| 2 | Notion alternatives | 1,300 | **KD 0** (DataForSEO) | KD 0, commercial intent | 7 Free Notion Alternatives That Actually Work | /blog/notion-alternatives |
+| 3 | Notion vs Obsidian | 2,400 | **KD 3** (DataForSEO) | KD 3, 2,400 searches | Notion vs Obsidian: Which Notes App Wins in 2026? | /blog/notion-vs-obsidian |
+| 4 | HubSpot competitors / alternatives | 590 | **KD 0** (DataForSEO) | KD 0, $62 CPC in related terms — high buyer value | Best HubSpot Alternatives for Small Business | /blog/hubspot-alternatives-small-business |
+| 5 | Monday vs Asana | 1,600 | **KD 5** (DataForSEO) | KD 5, 1,600 searches, CPC $14.84 | Monday vs Asana: Which Project Tool Wins? | /blog/monday-vs-asana |
+| 6 | best AI tool for small business under $20 | Not verified — est. 10–100 | **Very low** | Price-qualified = ready to buy; almost no one targets the $20 angle | Best AI Tools for Small Business Under $20 a Month | /blog/best-ai-tools-under-20 |
+| 7 | best CRM for freelancers | Not verified — est. 100–1,000 | Low | Persona-specific; HubSpot free plan is the honest #1 | Best CRM for Freelancers in 2026 | /blog/best-crm-for-freelancers |
+| 8 | Canva Pro vs free for small business | Not verified — est. 100–1,000 | Low | Direct comparison, clear "should I pay?" intent | Canva Pro vs Free: Is It Worth It for Small Business? | /blog/canva-pro-vs-free-small-business |
+| 9 | is ChatGPT Plus worth it | Not verified — est. 1,000–10,000 | Medium | High volume, commercial, $20/mo product on site | Is ChatGPT Plus Worth It in 2026? | /blog/is-chatgpt-plus-worth-it |
+| 10 | best CRM under $20 per user | Not verified — est. 100–1,000 | Low | Price-qualified; WeekCRM already proves the angle ranks | Best CRM Under $20 Per User (2026) | /blog/best-crm-under-20 |
+
+**Publishing order:** 1 → 10 in this order, 2 posts per week. After #10, move to T-section comparisons (T6–T10), then secondary S6–S10.
+
+---
+
+## 5. Content plan & timeline
+
+| Phase | Weeks | What to publish | Expected result |
+|---|---|---|---|
+| Quick wins | Weeks 1–5 | Top 10 above (2/week) | First impressions in Search Console in 2–8 weeks; first page-1 rankings in 1–3 months on the weakest SERPs |
+| Comparisons | Weeks 6–10 | T6–T10, S10–S16, S25 | Comparison traffic; these pages convert best for affiliate clicks |
+| Secondary pillars | Months 3–6 | S1–S9, S17–S24 (extend the 6 live posts) | Rankings for 1,000–10,000/mo terms; topical authority for primary terms |
+| Primary pillars | Months 6–12+ | P1–P12 pillar pages + backlinks / directory listings (G2, Capterra, SaaSHub) | Only now is "best CRM software" realistic — and only with links |
+
+**Rules for every post:**
+1. One primary keyword per post; put it in the title, H1, URL slug, first 100 words and one H2.
+2. Add 2–3 secondary / tertiary variants naturally in H2s and body — do not stuff.
+3. Link internally: every post links to its product(s) on the homepage and to 2 other blog posts.
+4. No invented review counts, ratings or volumes. Editor's ratings already on the site are editorial only — say so.
+5. Add the post to sitemap.xml and submit the sitemap in Search Console after each batch (Google re-reads it; no need to submit every single post).
+6. Check Search Console after 2–3 weeks: queries at positions 20–50 are the next posts to write — expand those pages first.
+
+## 6. Gaps — keywords NOT to target yet
+
+- **Accounting / payroll / HR software** (90,500 / 33,100 / 9,900 searches/mo) — no product on the site. Add a product first, or skip.
+- **"Best payroll software for small business"** (1,600/mo, CPC $174.21) — highest CPC found, but no payroll product on the site. Do not chase CPC alone.
+- **Brand-only terms** (ChatGPT, Canva, Zoom) — navigational; the vendor wins. Target "vs / alternatives / pricing / worth it" versions only.
+
+## Sources
+
+- RankFly, "SaaS SEO: The 2026 Guide for Software Companies" — DataForSEO US data, Oct 2026 — https://rankfly.ai/for/saas
+- The Niche Guru, "B2B SaaS Niche Report (2026)" — Google Ads / DataForSEO, 1 Oct 2026 — https://thenicheguru.com/niche-investigation/b2b-saas-niche-report/
+- COSEOM, "B2B SaaS SEO: The Playbook" — Semrush US, 28 Jul 2026 — https://www.coseom.com/b2b-saas-seo/
+- Keywords Everywhere, "Top 773 Project Management Keywords" — global, Dec 2026 — https://keywordseverywhere.com/ctl/top/project-management-keywords
+- Maarket, "100 Most Searched Software Products in 2026" — Ahrefs global, 19 Sep 2026 — https://maarket.ai/blogs/most-searched-software-products-2026
+- RCTRL, "SaaS Content Marketing" — Oct 2026 SERP check — https://rctrl.com/blog/saas-content-marketing
+- MarketingWhere, "SEO for a new SaaS: the first 90 days (2026 plan)" — https://www.marketingwhere.com/guides/seo-for-new-saas
+- LaunchBison, "SEO for SaaS" — https://www.launchbison.com/blog/seo-for-saas-organic-signups
+- SEOBattle, "How to Find Low Competition SaaS Keywords in 2026" — https://www.seobattle.site/blog/low-competition-keywords-saas-2026
+- The 64th, "Notion vs Todoist" — brand volumes, Nov 2026 — https://the64th.com/notion-vs-todoist/
+- WeekCRM, "Best CRM Under $20 Per User (2026)" — https://www.weekcrm.com/best/best-crm-under-20-per-user
+- Hack'celeration, "Best CRM for Freelancers 2026" — https://www.hackceleration.com/labs/best/crm-for-freelancers
+
+*Report prepared 2026-12-10. Volumes are estimates from the sources above, not Google's own data. Re-check in Google Keyword Planner / Search Console before publishing.*
