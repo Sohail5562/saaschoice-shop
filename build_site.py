@@ -82,8 +82,8 @@ def card(p):
     </article>'''
 
 def nav(active=""):
-    links = [("Home","/"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
-    items = "".join(f'<a href="{h}" class="{"on" if h==active else ""}">{t}</a>' for t,h in links)
+    links = [("Home","/"),("Blog","/blog"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
+    items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}</a>' for t,h in links)
     return f'''<header><div class="topbar">16 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
@@ -93,7 +93,7 @@ def footer():
     <div><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <p>Find the best SaaS, AI tools and digital products — compared honestly, with direct links to the official seller.</p></div>
     <div><h4>Shop</h4><a href="/#categories">Categories</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
-    <div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+    <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
     <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
@@ -132,6 +132,11 @@ home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pil
 <section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Our top picks this month, chosen for value, quality and popularity.</p><div class="grid">{''.join(card(p) for p in featured)}</div></section>
 <section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">The tools our visitors click most.</p><div class="grid">{''.join(card(p) for p in popular)}</div></section>
 <section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category. Prices are starting prices — always confirm on the official site before you buy.</p><div class="chips">{chips}</div><div class="grid">{''.join(card(p) for p in PRODUCTS)}</div><p class="no-results" id="no-results">No products match your search — try a different keyword or category.</p></section>
+<section class="wrap" id="latest-posts"><h2>📝 Latest from the blog</h2><p class="sub">Practical guides to help you choose the right software — no jargon, no fake reviews.</p><div class="blog-grid">
+<a class="post-card" href="/blog/best-ai-tools-small-business-2026"><img src="images/openai.svg" alt="Best AI tools for small business 2026"><div><span class="post-cat">AI Tools</span><h3>Best AI Tools for Small Business in 2026</h3><p>ChatGPT, Jasper and Midjourney compared — what each one actually does for a small team, and what it costs.</p><span class="post-meta">10 Dec 2026 • 8 min read</span></div></a>
+<a class="post-card" href="/blog/best-crm-software-small-business"><img src="images/hubspot.svg" alt="Best CRM software for small business"><div><span class="post-cat">Business &amp; CRM</span><h3>Best CRM Software for Small Business</h3><p>HubSpot, Systeme.io and more — how to pick a CRM that grows with you without paying for features you never use.</p><span class="post-meta">10 Dec 2026 • 7 min read</span></div></a>
+<a class="post-card" href="/blog/chatgpt-vs-jasper-vs-midjourney"><img src="images/jasper.svg" alt="ChatGPT vs Jasper vs Midjourney"><div><span class="post-cat">AI Tools</span><h3>ChatGPT vs Jasper vs Midjourney — AI Tools Compared</h3><p>Three very different AI tools, three different jobs. Here is how to choose the right one — or the right combination.</p><span class="post-meta">10 Dec 2026 • 8 min read</span></div></a>
+</div><p style="text-align:center;margin-top:22px"><a class="btn big" href="/blog">Read All Blog Posts →</a></p></section>
 <section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Honest prices</h3><p>We show the seller's public starting price, and say so clearly.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
 open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS, AI Tools & Digital Products — Compare & Buy","Compare the best SaaS, AI tools and digital products — ChatGPT, Notion, Canva, Semrush, HubSpot and more. Buy from official sellers.",home,"index.html"))
 

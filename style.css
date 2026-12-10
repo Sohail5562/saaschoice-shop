@@ -153,3 +153,28 @@ footer{background:#071426;color:#b9c9da;margin-top:40px;border-top:5px solid var
   .product-pic,.product-img .logo.big{width:84px;height:84px}
   .product-pic{margin-left:-84px}
 }
+
+/* --- blog --- */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--ink);display:block}
+.post-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#b8c9d8}
+.post-card img{width:100%;height:150px;object-fit:contain;padding:24px;background:var(--bg-soft);border-bottom:1px solid var(--line)}
+.post-card div{padding:20px 22px 22px}
+.post-cat{color:var(--emerald);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.post-card h3{margin:8px 0;font-size:20px;color:var(--navy);line-height:1.3}
+.post-card p{color:var(--mut);font-size:15px}
+.post-meta{color:var(--mut);font-size:13px}
+.blog-hero{text-align:center;padding:48px 0 8px}
+.blog-hero h1{font-size:40px;color:var(--navy)}
+.post-hero-img{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px}
+.post-body h2{font-size:24px;margin-top:32px;color:var(--navy)}
+.post-body h3{font-size:19px;margin-top:24px;color:var(--navy)}
+.post-body table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+.post-body th,.post-body td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.post-body th{background:var(--bg-soft);color:var(--navy)}
+.post-cta{background:var(--bg-soft);border:1px solid var(--line);border-left:5px solid var(--emerald);border-radius:12px;padding:20px 22px;margin:24px 0}
+.post-cta p{margin:0 0 12px}
+.faq h3{font-size:18px}
+.related{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.blog-grid{grid-template-columns:1fr}.blog-hero h1{font-size:30px}}
