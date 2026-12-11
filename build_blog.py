@@ -378,7 +378,7 @@ POSTS += [
 "slug": "notion-alternatives",
 "title": "7 Free Notion Alternatives That Actually Work",
 "meta": "7 free Notion alternatives that actually work in 2026: ClickUp, Todoist, Asana, Monday, Obsidian, Trello and Evernote compared on free plans and price.",
-"category": "Productivity", "image": "/images/notion.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
+"category": "Productivity", "image": "/images/clickup.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
 "excerpt": "Notion is powerful, but it is not the only free workspace. Seven genuinely free alternatives — from ClickUp to Obsidian — and which one fits your work.",
 "body": """
 <p>Notion is a brilliant tool, and its free plan is genuinely usable. But it is not right for everyone. Some people find it slow, some find the blank page intimidating, and some just want a simple to-do list or a visual board instead of a workspace they have to build themselves.</p>
@@ -433,7 +433,7 @@ POSTS += [
 "slug": "notion-vs-obsidian",
 "title": "Notion vs Obsidian: Which Notes App Wins in 2026?",
 "meta": "Notion vs Obsidian compared for 2026: price, free plans, collaboration, offline notes, databases and privacy, so you pick the right notes app first time.",
-"category": "Productivity", "image": "/images/notion.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
+"category": "Productivity", "image": "/images/obsidian.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
 "excerpt": "Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose between them without paying for the wrong one.",
 "body": """
 <p>Notion vs Obsidian sounds like a fair fight, but the two tools were built for different jobs. Notion is a shared workspace for docs, wikis, databases and projects. Obsidian is a personal notebook that stores plain Markdown files on your own device. Choosing well starts with admitting which job you actually need done.</p>
