@@ -21,6 +21,20 @@ PRODUCTS = [
  ("Shopify","Business & CRM","$39","/month","https://www.shopify.com/","shopify.com","Sh","#95bf47","Sell Online","Start and grow an online store — themes, payments, shipping and marketing tools, no coding needed.","Drag-and-drop store builder|Shopify Payments & checkout|App store with 8,000+ apps|Sell on social & marketplaces","/images/shopify.svg"),
  ("GitHub Copilot","Developer Tools","$10","/month","https://github.com/features/copilot","github.com","Gh","#24292f","For Developers","Your AI pair programmer — autocomplete, chat and code review inside your editor, trained on public code.","AI code completions|Copilot Chat in your IDE|Works in VS Code & JetBrains|Code review & CLI help","/images/github.svg"),
  ("Hostinger","Developer Tools","$2.99","/month","https://www.hostinger.com/","hostinger.com","Ho","#673de6","Hosting","Affordable, fast web hosting with a free domain, SSL and AI website builder — ideal for launching your first site.","Free domain & SSL|99.9% uptime|AI website builder|24/7 support","/images/hostinger.svg"),
+ ("Grammarly","AI Tools","$12","/member/month","https://www.grammarly.com/","grammarly.com","Gr","#027e6f","AI Writing","AI writing assistant that fixes grammar, rewrites sentences and keeps your team's tone consistent — inside the apps you already use.","Grammar & spelling checks|Full-sentence rewrites|Tone & brand-voice settings|Plagiarism & AI detection","/images/grammarly.svg"),
+ ("Monday.com","Productivity","$9","/user/month","https://monday.com/","monday.com","Mo","#ff3d57","Project Management","Visual work management — boards, timelines and automations that turn chaotic projects into a plan everyone can follow.","Customisable boards & views|Timeline & Gantt charts|250+ automations a month|200+ integrations","/images/monday.svg"),
+ ("Asana","Productivity","$10.99","/user/month","https://asana.com/","asana.com","As","#f06a6a","Team Projects","Work management for teams — plan projects, assign tasks and hit deadlines with timelines, dashboards and unlimited automations.","Timeline & Gantt views|Unlimited automations|Reporting dashboards|Custom fields & forms","/images/asana.svg"),
+ ("ClickUp","Productivity","$7","/user/month","https://clickup.com/","clickup.com","Cl","#7b68ee","All-in-One","One workspace for tasks, docs, goals and chat — the all-in-one alternative to juggling five separate tools.","Tasks, docs & goals in one|Gantt charts & custom fields|Native time tracking|Unlimited storage on Unlimited","/images/clickup.svg"),
+ ("Mailchimp","Marketing & SEO","$13","/month","https://mailchimp.com/","mailchimp.com","Mc","#ffe01b","Email Marketing","The best-known email marketing platform — build your list, send campaigns and automate follow-ups that turn subscribers into customers.","Email campaigns & templates|Automation flows up to 200 steps|Audience segmentation|300+ integrations","/images/mailchimp.svg"),
+ ("Ahrefs","Marketing & SEO","$29","/month","https://ahrefs.com/","ahrefs.com","Ah","#ff6b00","Pro SEO","A full SEO suite built on one of the web's largest backlink indexes — find keywords, audit your site and research competitors.","Site Explorer & backlinks|Keywords Explorer|Site Audit|Rank Tracker","/images/ahrefs.svg"),
+ ("Buffer","Marketing & SEO","$6","/channel/month","https://buffer.com/","buffer.com","Bu","#231f20","Social Scheduling","Simple social media scheduling — plan posts for every channel, publish on time and see what actually works.","Schedule posts across 12+ channels|Unlimited posts on Essentials|Analytics & reports|AI Assistant for captions","/images/buffer.svg"),
+ ("Wix","Design","$17","/month","https://www.wix.com/","wix.com","Wx","#0c6efc","Website Builder","Drag-and-drop website builder with 2,000+ templates and an AI builder — launch a professional site with no code.","2,000+ customisable templates|AI website builder|Free domain for 1 year|Built-in SEO tools","/images/wix.svg"),
+ ("Squarespace","Design","$19","/month","https://www.squarespace.com/","squarespace.com","Sq","#000000","Website Builder","Beautiful, award-winning website templates in an all-in-one platform — site, domain, hosting and commerce in one place.","Award-winning templates|All-in-one hosting & domain|Built-in commerce|Analytics included","/images/squarespace.svg"),
+ ("Zendesk","Business & CRM","$19","/agent/month","https://www.zendesk.com/","zendesk.com","Ze","#03363d","Customer Support","Customer support software — ticketing, live chat and a help centre that keeps every customer conversation in one place.","Email ticketing & routing|Live chat & messaging|Help centre & knowledge base|Prebuilt analytics dashboards","/images/zendesk.svg"),
+ ("FreshBooks","Business & CRM","$23","/month","https://www.freshbooks.com/","freshbooks.com","Fr","#0075dd","Invoicing","Invoicing and accounting for freelancers and small businesses — send invoices, track expenses and get paid faster.","Unlimited invoicing|Expense tracking|Time tracking|Online payments by card & bank","/images/freshbooks.svg"),
+ ("QuickBooks Online","Business & CRM","$38","/month","https://quickbooks.intuit.com/","quickbooks.intuit.com","Qb","#2ca01c","Accounting","Cloud accounting that most bookkeepers already know — track income and expenses, run payroll and stay tax-ready.","Invoicing & payments|Automated bank feeds|Income & expense tracking|Accountant access included","/images/quickbooks.svg"),
+ ("Zapier","Developer Tools","$19.99","/month","https://zapier.com/","zapier.com","Za","#ff4f00","Automation","Connect 9,000+ apps and automate repetitive work — move data between tools without writing a line of code.","9,000+ app integrations|Multi-step Zaps|Webhooks & premium apps|AI by Zapier","/images/zapier.svg"),
+ ("Airtable","Developer Tools","$20","/user/month","https://www.airtable.com/","airtable.com","Ai","#18bfff","Databases","A spreadsheet-database hybrid — organise projects, content and customers in flexible bases with views, automations and AI.","Grid, Kanban & Gantt views|25,000 automation runs a month|15,000 AI credits per user|100+ templates","/images/airtable.svg"),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -42,6 +56,20 @@ EDITOR = {
  "Shopify": (4.7, "Selling online", "Easy drag-and-drop builder|8,000+ apps|Built-in payments & checkout"),
  "GitHub Copilot": (4.7, "Developers", "Accurate code completions|Works in VS Code & JetBrains|Copilot Chat in your IDE"),
  "Hostinger": (4.6, "First websites & blogs", "Very affordable pricing|Free domain & SSL|AI website builder included"),
+ "Grammarly": (4.7, "Everyday writing & teams", "Works inside 1M+ apps|2,000 AI prompts a month on Pro|Style guide & brand tone"),
+ "Monday.com": (4.6, "Visual project teams", "Beautiful, visual boards|Flexible for any workflow|Strong automations on Standard"),
+ "Asana": (4.6, "Structured team projects", "Clear timelines & ownership|Unlimited automations on Starter|Free guests for clients"),
+ "ClickUp": (4.6, "Small teams on a budget", "Huge value at $7/user|Everything in one place|Generous free plan"),
+ "Mailchimp": (4.6, "Email lists & newsletters", "Easiest email builder to learn|Strong automation on Standard|Free plan to start"),
+ "Ahrefs": (4.7, "Serious SEO work", "Best backlink data in the business|Deep keyword research|Reliable rank tracking"),
+ "Buffer": (4.6, "Solo founders & creators", "Cheapest per-channel pricing|Dead simple to use|Free plan for 3 channels"),
+ "Wix": (4.6, "First business websites", "Easiest builder to learn|Huge template library|AI builder gets you started fast"),
+ "Squarespace": (4.7, "Portfolios & stylish sites", "Best-looking templates|Everything in one subscription|Great for creatives"),
+ "Zendesk": (4.6, "Support teams", "Industry-standard ticketing|Omnichannel on Suite plans|Scales from 1 agent up"),
+ "FreshBooks": (4.6, "Freelancers & invoicing", "Invoices in minutes|Clients pay online|Simple, jargon-free accounting"),
+ "QuickBooks Online": (4.7, "Small business accounting", "The standard most accountants use|Strong reporting|Scales to 25 users"),
+ "Zapier": (4.7, "Automating busywork", "Connects almost everything|No-code automation|Huge template library"),
+ "Airtable": (4.6, "Flexible team databases", "Spreadsheet-simple, database-powerful|Great automations|Free plan to try"),
 }
 def stars(r):
     full = int(round(r))
@@ -84,7 +112,7 @@ def card(p):
 def nav(active=""):
     links = [("Home","/"),("Blog","/blog"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
     items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}</a>' for t,h in links)
-    return f'''<header><div class="topbar">16 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    return f'''<header><div class="topbar">30 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
@@ -122,11 +150,11 @@ CAT_IMG = {"AI Tools":"/images/openai.svg","Productivity":"/images/notion.svg","
 CAT_GUIDE = {"AI Tools": ("/blog/best-ai-tools-small-business-2026", "best AI tools for small business"), "Productivity": ("/blog/best-project-management-tools-compared", "best project management tools"), "Marketing & SEO": ("/blog/best-seo-tools-beginners", "best SEO tools for beginners"), "Design": ("/blog/best-design-tools-non-designers", "best design tools for non-designers"), "Business & CRM": ("/blog/best-crm-software-small-business", "best CRM software for small business"), "Developer Tools": ("/blog", "SaaSChoice blog")}
 cat_cards = "".join(f'''<a class="cat-card" href="#products" onclick="filterCat('{c}')"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" loading="lazy"><h3>{c}</h3><p>{CAT_DESC[c]}</p><p class="cat-guide">Guide: <a href="{CAT_GUIDE[c][0]}"><strong>{CAT_GUIDE[c][1]}</strong></a></p><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a>''' for c in CATS)
 home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ The best SaaS &amp; AI tools — compared in one place</span>
-<h1>Find the best <u>software</u> for your business.</h1><p>Search 16 hand-picked SaaS, AI tools and digital products — with honest prices, editor's ratings, pros and direct links to the official sellers. No fake checkout, no fake reviews.</p>
+<h1>Find the best <u>software</u> for your business.</h1><p>Search 30 hand-picked SaaS, AI tools and digital products — with honest prices, editor's ratings, pros and direct links to the official sellers. No fake checkout, no fake reviews.</p>
 <div class="search-box"><input id="search" type="search" placeholder="Search software — try \'Notion\', \'AI writing\' or \'SEO\'…" aria-label="Search software"><button onclick="doSearch()">Search</button></div>
 <div class="popular-searches">Popular: <button onclick="quickSearch('AI')">AI Tools</button><button onclick="quickSearch('Notion')">Notion</button><button onclick="quickSearch('Canva')">Canva</button><button onclick="quickSearch('SEO')">SEO</button><button onclick="quickSearch('CRM')">CRM</button></div>
 <div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
-<div class="stats"><div><strong>16</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
+<div class="stats"><div><strong>30</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
 <div class="hero-card"><img class="hero-pic" src="/images/openai.svg" alt="ChatGPT Plus product image"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
 <section class="hero-trust"><div class="wrap">✓ Editorially reviewed &nbsp;•&nbsp; Updated 10 December 2026 &nbsp;•&nbsp; Every rating is our editors' own — no fake reviews &nbsp;•&nbsp; <a href="/affiliate-disclosure"><strong>How we earn commission</strong></a></div></section>
 <section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Start with what you need — every product links straight to its official site.</p><div class="cats">{cat_cards}</div></section>
@@ -198,13 +226,13 @@ Premium affiliate marketplace for SaaS, AI tools and digital products. Static si
 Buy Now buttons currently link directly to each product's OFFICIAL site (no affiliate IDs yet — the owner has no affiliate IDs yet).
 To monetise: enrol in each seller's affiliate programme (e.g. Notion, Canva, Semrush, HubSpot, Systeme.io, Shopify) and replace the `href` in `index.html` with your tracked affiliate URL. Do NOT invent affiliate IDs.
 
-## Products (16)
-AI Tools: ChatGPT Plus, Jasper AI, Midjourney
-Productivity: Notion, Todoist, Slack
-Marketing & SEO: Semrush, HubSpot, Systeme.io
-Design: Canva Pro, Adobe Creative Cloud, Figma
-Business & CRM: Zoom Workplace, Shopify
-Developer Tools: GitHub Copilot, Hostinger
+## Products (30)
+AI Tools: ChatGPT Plus, Jasper AI, Midjourney, Grammarly
+Productivity: Notion, Todoist, Slack, Monday.com, Asana, ClickUp
+Marketing & SEO: Semrush, Systeme.io, Mailchimp, Ahrefs, Buffer
+Design: Canva Pro, Adobe Creative Cloud, Figma, Wix, Squarespace
+Business & CRM: HubSpot, Zoom Workplace, Shopify, Zendesk, FreshBooks, QuickBooks Online
+Developer Tools: GitHub Copilot, Hostinger, Zapier, Airtable
 
 ## Deploy
 - GitHub: Sohail5562/saaschoice-shop
