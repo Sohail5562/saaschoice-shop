@@ -223,3 +223,48 @@ Ranked by: lowest competition first, then clear buying intent, then volume. All 
 - Hack'celeration, "Best CRM for Freelancers 2026" — https://www.hackceleration.com/labs/best/crm-for-freelancers
 
 *Report prepared 2026-12-10. Volumes are estimates from the sources above, not Google's own data. Re-check in Google Keyword Planner / Search Console before publishing.*
+
+---
+
+## 7. REFRESH 2026-12-11 — new quick-win keywords (daily routine)
+
+**Daily routine (user instruction 2026-12-11):** keyword research refresh + 2 blog posts + product listing/updates every day. Today's batch: Notion alternatives + Notion vs Obsidian published; products expanded 30 → 40 (Claude, Perplexity, Trello, Calendly, Typeform, Miro, Google Workspace, Pipedrive, Linear, Vercel).
+
+Volumes/KD below were checked by web search on 2026-12-11. "Verified" = named source with a dated pull; tools disagree, so treat volumes as order of magnitude. No volume was invented; anything not found is labelled an estimate.
+
+| # | Keyword | Volume/mo | KD | Source (checked 2026-12-11) | Intent | Maps to | Suggested slug |
+|---|---|---|---|---|---|---|---|
+| N1 | zoom alternative | 1,300 | 6 | DataForSEO US Oct 2026 via RankFly startups guide | Commercial | Zoom Workplace | /blog/zoom-alternatives |
+| N2 | slack alternative | 1,000 | 2 | DataForSEO US Oct 2026 via RankFly startups guide | Commercial | Slack | /blog/slack-alternatives |
+| N3 | zapier alternatives | 590 | 0 | DataForSEO US Oct 2026 via RankFly startups guide | Commercial | Zapier | /blog/zapier-alternatives |
+| N4 | trello vs asana | 480 | 13 | DataForSEO US Oct 2026 via RankFly startups guide | Commercial | Trello, Asana | /blog/trello-vs-asana |
+| N5 | asana alternatives | 390 (DataForSEO) / 1,600 (Semrush) | 1 / 28 | DataForSEO Oct 2026 via RankFly; Semrush US 15 Oct 2026 via Klarivo — tools disagree, verify in Keyword Planner | Commercial | Asana, ClickUp, Monday.com | /blog/asana-alternatives |
+| N6 | trello alternatives | 1,900 | 31 | Semrush US 15 Oct 2026 via Klarivo | Commercial | Trello, ClickUp | /blog/trello-alternatives |
+| N7 | clickup vs asana | 1,300 | 15 | Semrush US 15 Oct 2026 via Klarivo | Commercial | ClickUp, Asana | /blog/clickup-vs-asana |
+| N8 | jira alternatives | 1,900 | 34 | Semrush US 15 Oct 2026 via Klarivo | Commercial | Linear, ClickUp | /blog/jira-alternatives |
+| N9 | onboarding checklist | 1,600 | 17 | DataForSEO US Oct 2026 via RankFly SaaS guide | Informational | Notion, ClickUp, Asana | /blog/employee-onboarding-checklist |
+| N10 | project management software for agencies | 210 | 29 | Semrush US 15 Oct 2026 via Klarivo | Commercial | ClickUp, Monday.com, Asana | /blog/project-management-software-for-agencies |
+| N11 | chatgpt vs claude | Not verified — est. 1,000–10,000 | Not verified | Estimate only (brand demand for Claude rose sharply in 2026, Ahrefs/Keywords Everywhere brand data) — confirm in Keyword Planner | Commercial | ChatGPT Plus, Claude | /blog/chatgpt-vs-claude |
+| N12 | google workspace vs microsoft 365 | Not verified — est. 1,000–10,000 | Not verified | Estimate only — confirm in Keyword Planner | Commercial | Google Workspace | /blog/google-workspace-vs-microsoft-365 |
+
+### Updated Top 10 quick-win list (from 2026-12-11, after today's 2 posts)
+
+Published from the old Top 10: #1 Slack vs Teams (2026-12-10), #2 Notion alternatives (2026-12-11), #3 Notion vs Obsidian (2026-12-11).
+
+| Rank | Keyword | Volume/mo | Competition | Post title | Target slug |
+|---|---|---|---|---|---|
+| 1 | HubSpot competitors / alternatives | 590 | KD 0 (DataForSEO) | Best HubSpot Alternatives for Small Business | /blog/hubspot-alternatives-small-business |
+| 2 | zapier alternatives | 590 | KD 0 (DataForSEO) | Best Zapier Alternatives in 2026 | /blog/zapier-alternatives |
+| 3 | asana alternatives | 390–1,600 | KD 1–28 (tools disagree) | Best Asana Alternatives for Small Teams | /blog/asana-alternatives |
+| 4 | slack alternative | 1,000 | KD 2 (DataForSEO) | Best Slack Alternatives for Small Teams | /blog/slack-alternatives |
+| 5 | Monday vs Asana | 1,600 | KD 5 (DataForSEO) | Monday vs Asana: Which Project Tool Wins? | /blog/monday-vs-asana |
+| 6 | zoom alternative | 1,300 | KD 6 (DataForSEO) | Best Zoom Alternatives for Small Business | /blog/zoom-alternatives |
+| 7 | trello vs asana | 480 | KD 13 (DataForSEO) | Trello vs Asana: Boards or Structure? | /blog/trello-vs-asana |
+| 8 | clickup vs asana | 1,300 | KD 15 (Semrush) | ClickUp vs Asana: Which Fits Your Team? | /blog/clickup-vs-asana |
+| 9 | onboarding checklist | 1,600 | KD 17 (DataForSEO) | Employee Onboarding Checklist for Small Teams | /blog/employee-onboarding-checklist |
+| 10 | best AI tool for small business under $20 | Not verified — est. 10–100 | Very low (estimate) | Best AI Tools for Small Business Under $20 a Month | /blog/best-ai-tools-under-20 |
+
+**Publishing order:** 1 → 10, 2 posts per day under the new daily routine. Re-verify each volume/KD in Google Keyword Planner before writing; do not quote estimates as facts.
+
+Sources checked 2026-12-11: RankFly SaaS guide https://rankfly.ai/for/saas ; RankFly startups guide https://rankfly.ai/for/startups ; Klarivo SaaS SEO playbook (Semrush US pull 15 Oct 2026) https://www.klarivo.ai/blog/saas-seo
+

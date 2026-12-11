@@ -35,6 +35,16 @@ PRODUCTS = [
  ("QuickBooks Online","Business & CRM","$38","/month","https://quickbooks.intuit.com/","quickbooks.intuit.com","Qb","#2ca01c","Accounting","Cloud accounting that most bookkeepers already know — track income and expenses, run payroll and stay tax-ready.","Invoicing & payments|Automated bank feeds|Income & expense tracking|Accountant access included","/images/quickbooks.svg"),
  ("Zapier","Developer Tools","$19.99","/month","https://zapier.com/","zapier.com","Za","#ff4f00","Automation","Connect 9,000+ apps and automate repetitive work — move data between tools without writing a line of code.","9,000+ app integrations|Multi-step Zaps|Webhooks & premium apps|AI by Zapier","/images/zapier.svg"),
  ("Airtable","Developer Tools","$20","/user/month","https://www.airtable.com/","airtable.com","Ai","#18bfff","Databases","A spreadsheet-database hybrid — organise projects, content and customers in flexible bases with views, automations and AI.","Grid, Kanban & Gantt views|25,000 automation runs a month|15,000 AI credits per user|100+ templates","/images/airtable.svg"),
+ ("Claude","AI Tools","$20","/month","https://claude.ai/","claude.ai","Cl","#d97757","AI Assistant","Anthropic's AI assistant for writing, analysis and coding — strong on long documents and careful reasoning.","Long-document analysis|Writing & editing help|Claude Code for developers|Projects & file uploads","/images/claude.svg"),
+ ("Perplexity","AI Tools","$20","/month","https://www.perplexity.ai/","perplexity.ai","Px","#20808d","AI Search","An AI answer engine that searches the web and cites its sources — built for research you need to verify.","Answers with citations|Deep research mode|Multiple AI models|Follow-up questions","/images/perplexity.svg"),
+ ("Trello","Productivity","$5","/user/month","https://trello.com/","trello.com","Tr","#0052cc","Kanban Boards","Simple visual boards, lists and cards to organise projects — drag, drop and done, with a generous free plan.","Boards, lists & cards|Butler automations|Power-Ups & integrations|Free plan with 10 boards","/images/trello.svg"),
+ ("Calendly","Productivity","$10","/seat/month","https://calendly.com/","calendly.com","Ca","#006bff","Scheduling","Share a booking link and let clients pick a time — no more email chains to arrange a meeting.","Unlimited event types on Standard|Calendar sync & reminders|Payments via Stripe & PayPal|Team round-robin scheduling","/images/calendly.svg"),
+ ("Typeform","Marketing & SEO","$28","/month","https://www.typeform.com/","typeform.com","Tf","#262627","Forms & Surveys","Beautiful one-question-at-a-time forms and surveys that people actually finish — for leads, feedback and quizzes.","Conversational form design|Logic jumps & branching|100 responses on Basic|Integrations & exports","/images/typeform.svg"),
+ ("Miro","Design","$8","/member/month","https://miro.com/","miro.com","Mi","#050038","Whiteboard","An infinite online whiteboard for workshops, diagrams and planning — with thousands of ready templates.","Infinite canvas & templates|Real-time collaboration|Diagrams & mind maps|Free plan with 3 boards","/images/miro.svg"),
+ ("Google Workspace","Business & CRM","$7","/user/month","https://workspace.google.com/","workspace.google.com","Gw","#4285f4","Office Suite","Gmail on your own domain plus Docs, Drive, Sheets and Meet — the default office suite for small teams.","Custom-domain Gmail|Docs, Sheets & Slides|30 GB pooled storage on Starter|Meet video calls","/images/google-workspace.svg"),
+ ("Pipedrive","Business & CRM","$14","/user/month","https://www.pipedrive.com/","pipedrive.com","Pd","#017737","Sales CRM","A visual sales pipeline CRM that shows every deal and the next action — built for teams that sell every day.","Visual deal pipeline|Activity reminders|Email sync & templates|Reporting dashboards","/images/pipedrive.svg"),
+ ("Linear","Developer Tools","$10","/user/month","https://linear.app/","linear.app","Li","#5e6ad2","Issue Tracking","Fast, keyboard-first issue tracking for product teams — cycles, projects and roadmaps without the bloat.","Keyboard-first issue tracking|Cycles & project roadmaps|GitHub integration|Free plan with 250 issues","/images/linear.svg"),
+ ("Vercel","Developer Tools","$20","/user/month","https://vercel.com/","vercel.com","Ve","#000000","Deployment","Deploy websites and web apps to a global edge network — preview every change before it goes live.","Git-push deployments|Preview URLs for every change|Global edge network|Custom domains & SSL","/images/vercel.svg"),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -70,6 +80,16 @@ EDITOR = {
  "QuickBooks Online": (4.7, "Small business accounting", "The standard most accountants use|Strong reporting|Scales to 25 users"),
  "Zapier": (4.7, "Automating busywork", "Connects almost everything|No-code automation|Huge template library"),
  "Airtable": (4.6, "Flexible team databases", "Spreadsheet-simple, database-powerful|Great automations|Free plan to try"),
+ "Claude": (4.8, "Writing, analysis & coding", "Excellent with long documents|Careful, clear reasoning|Claude Code included on Pro"),
+ "Perplexity": (4.7, "Research with sources", "Every answer cites sources|Fast web research|Multiple models in one plan"),
+ "Trello": (4.6, "Simple visual projects", "Easiest board tool to learn|Generous free plan|Cheap Standard plan"),
+ "Calendly": (4.7, "Booking client meetings", "Ends scheduling email chains|Reliable reminders|Free plan to start"),
+ "Typeform": (4.6, "Lead forms & surveys", "Forms people finish|Beautiful design out of the box|Smart logic jumps"),
+ "Miro": (4.6, "Workshops & planning", "Huge template library|Great for remote workshops|Free plan for 3 boards"),
+ "Google Workspace": (4.8, "Small team email & docs", "Gmail on your own domain|Docs and Drive everyone knows|Fair $7 starting price"),
+ "Pipedrive": (4.6, "Sales teams & pipelines", "Visual pipeline anyone understands|Strong activity reminders|Fair entry price"),
+ "Linear": (4.7, "Product & engineering teams", "Very fast to use|Clean cycles and roadmaps|Great GitHub integration"),
+ "Vercel": (4.7, "Deploying web apps", "Preview every change|Fast global hosting|Simple Git workflow"),
 }
 def stars(r):
     full = int(round(r))
@@ -112,7 +132,7 @@ def card(p):
 def nav(active=""):
     links = [("Home","/"),("Blog","/blog"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
     items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}</a>' for t,h in links)
-    return f'''<header><div class="topbar">30 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    return f'''<header><div class="topbar">40 hand-picked SaaS &amp; AI tools — compared honestly • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
@@ -150,11 +170,11 @@ CAT_IMG = {"AI Tools":"/images/openai.svg","Productivity":"/images/notion.svg","
 CAT_GUIDE = {"AI Tools": ("/blog/best-ai-tools-small-business-2026", "best AI tools for small business"), "Productivity": ("/blog/best-project-management-tools-compared", "best project management tools"), "Marketing & SEO": ("/blog/best-seo-tools-beginners", "best SEO tools for beginners"), "Design": ("/blog/best-design-tools-non-designers", "best design tools for non-designers"), "Business & CRM": ("/blog/best-crm-software-small-business", "best CRM software for small business"), "Developer Tools": ("/blog", "SaaSChoice blog")}
 cat_cards = "".join(f'''<a class="cat-card" href="#products" onclick="filterCat('{c}')"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" loading="lazy"><h3>{c}</h3><p>{CAT_DESC[c]}</p><p class="cat-guide">Guide: <a href="{CAT_GUIDE[c][0]}"><strong>{CAT_GUIDE[c][1]}</strong></a></p><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a>''' for c in CATS)
 home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ The best SaaS &amp; AI tools — compared in one place</span>
-<h1>Find the best <u>software</u> for your business.</h1><p>Search 30 hand-picked SaaS, AI tools and digital products — with honest prices, editor's ratings, pros and direct links to the official sellers. No fake checkout, no fake reviews.</p>
+<h1>Find the best <u>software</u> for your business.</h1><p>Search 40 hand-picked SaaS, AI tools and digital products — with honest prices, editor's ratings, pros and direct links to the official sellers. No fake checkout, no fake reviews.</p>
 <div class="search-box"><input id="search" type="search" placeholder="Search software — try \'Notion\', \'AI writing\' or \'SEO\'…" aria-label="Search software"><button onclick="doSearch()">Search</button></div>
 <div class="popular-searches">Popular: <button onclick="quickSearch('AI')">AI Tools</button><button onclick="quickSearch('Notion')">Notion</button><button onclick="quickSearch('Canva')">Canva</button><button onclick="quickSearch('SEO')">SEO</button><button onclick="quickSearch('CRM')">CRM</button></div>
 <div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
-<div class="stats"><div><strong>30</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
+<div class="stats"><div><strong>40</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
 <div class="hero-card"><img class="hero-pic" src="/images/openai.svg" alt="ChatGPT Plus product image"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
 <section class="hero-trust"><div class="wrap">✓ Editorially reviewed &nbsp;•&nbsp; Updated 10 December 2026 &nbsp;•&nbsp; Every rating is our editors' own — no fake reviews &nbsp;•&nbsp; <a href="/affiliate-disclosure"><strong>How we earn commission</strong></a></div></section>
 <section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Start with what you need — every product links straight to its official site.</p><div class="cats">{cat_cards}</div></section>
@@ -226,13 +246,13 @@ Premium affiliate marketplace for SaaS, AI tools and digital products. Static si
 Buy Now buttons currently link directly to each product's OFFICIAL site (no affiliate IDs yet — the owner has no affiliate IDs yet).
 To monetise: enrol in each seller's affiliate programme (e.g. Notion, Canva, Semrush, HubSpot, Systeme.io, Shopify) and replace the `href` in `index.html` with your tracked affiliate URL. Do NOT invent affiliate IDs.
 
-## Products (30)
-AI Tools: ChatGPT Plus, Jasper AI, Midjourney, Grammarly
-Productivity: Notion, Todoist, Slack, Monday.com, Asana, ClickUp
-Marketing & SEO: Semrush, Systeme.io, Mailchimp, Ahrefs, Buffer
-Design: Canva Pro, Adobe Creative Cloud, Figma, Wix, Squarespace
-Business & CRM: HubSpot, Zoom Workplace, Shopify, Zendesk, FreshBooks, QuickBooks Online
-Developer Tools: GitHub Copilot, Hostinger, Zapier, Airtable
+## Products (40)
+AI Tools: ChatGPT Plus, Jasper AI, Midjourney, Grammarly, Claude, Perplexity
+Productivity: Notion, Todoist, Slack, Monday.com, Asana, ClickUp, Trello, Calendly
+Marketing & SEO: Semrush, Systeme.io, Mailchimp, Ahrefs, Buffer, Typeform
+Design: Canva Pro, Adobe Creative Cloud, Figma, Wix, Squarespace, Miro
+Business & CRM: HubSpot, Zoom Workplace, Shopify, Zendesk, FreshBooks, QuickBooks Online, Google Workspace, Pipedrive
+Developer Tools: GitHub Copilot, Hostinger, Zapier, Airtable, Linear, Vercel
 
 ## Deploy
 - GitHub: Sohail5562/saaschoice-shop

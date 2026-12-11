@@ -373,12 +373,123 @@ POSTS += [
 },
 ]
 
+POSTS += [
+{
+"slug": "notion-alternatives",
+"title": "7 Free Notion Alternatives That Actually Work",
+"meta": "7 free Notion alternatives that actually work in 2026: ClickUp, Todoist, Asana, Monday, Obsidian, Trello and Evernote compared on free plans and price.",
+"category": "Productivity", "image": "/images/notion.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
+"excerpt": "Notion is powerful, but it is not the only free workspace. Seven genuinely free alternatives — from ClickUp to Obsidian — and which one fits your work.",
+"body": """
+<p>Notion is a brilliant tool, and its free plan is genuinely usable. But it is not right for everyone. Some people find it slow, some find the blank page intimidating, and some just want a simple to-do list or a visual board instead of a workspace they have to build themselves.</p>
+<p>The good news is that you do not have to pay to leave Notion. Every tool below has a free plan that works for real daily use, not a short trial dressed up as free. Five are products we list at SaaSChoice.shop, including <a href="https://clickup.com/">ClickUp</a> from $7 per user per month, <a href="https://todoist.com/">Todoist</a> from $4, <a href="https://trello.com/">Trello</a> from $5, <a href="https://asana.com/">Asana</a> from $10.99 and <a href="https://monday.com/">Monday.com</a> from $9. Prices change, so check the current price before you buy.</p>
+<h2>At a glance: 7 free Notion alternatives</h2>
+<table><tr><th>Tool</th><th>Free plan</th><th>Paid plans from</th><th>Best for</th></tr>
+<tr><td>ClickUp</td><td>Yes — generous free plan</td><td>$7/user/month</td><td>All-in-one workspace on a budget</td></tr>
+<tr><td>Todoist</td><td>Yes — 5 active projects</td><td>$4/user/month</td><td>Simple, fast to-do lists</td></tr>
+<tr><td>Trello</td><td>Yes — up to 10 boards</td><td>$5/user/month</td><td>Simple visual boards</td></tr>
+<tr><td>Asana</td><td>Yes — Personal plan</td><td>$10.99/user/month</td><td>Structured team projects</td></tr>
+<tr><td>Monday.com</td><td>Yes — up to 2 seats</td><td>$9/user/month</td><td>Visual boards and workflows</td></tr>
+<tr><td>Obsidian</td><td>Yes — full app free</td><td>$4/month for Sync</td><td>Private, local notes you own</td></tr>
+<tr><td>Evernote</td><td>Yes — but very limited</td><td>About $8.25/month billed annually</td><td>Web clipping and scanned notes</td></tr></table>
+<h2>1. ClickUp — the closest free replacement for Notion</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/clickup.svg" alt="ClickUp logo" loading="lazy"><figcaption>ClickUp — tasks, docs, goals and chat in one free workspace.</figcaption></figure>
+<p>If you want Notion's all-in-one feeling without the learning curve, ClickUp is the honest first try. Tasks, docs, goals and chat live in one workspace, and the free plan is generous rather than a stripped-down demo. Paid plans start at $7 per user per month, below Notion at $10, and our Editor's rating is 4.6. If your complaint is the price rather than the idea, ClickUp answers it directly. It also features in our <a href="/blog/best-project-management-tools-compared"><strong>best project management tools</strong></a> guide for small teams on a budget.</p>
+<div class="post-cta"><p><strong>ClickUp — free to start, Unlimited from $7/user/month.</strong> Tasks, docs and goals in one place. Editor's rating 4.6 on SaaSChoice.shop.</p><a class="btn buy" href="https://clickup.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>2. Todoist — for people who just want the list</h2>
+<p>Notion asks you to design a system. Todoist asks you to type a task and press enter. That is the whole difference, and for many people it is the right one. Natural-language due dates, recurring tasks, labels and filters keep work moving, and the apps open fast on every device. The free plan covers five active personal projects; Pro is $4 per user per month, and our Editor's rating is 4.7. It will not replace databases or wikis, and it does not try to. Pair it with a notes app and you get a faster daily setup for about half the price. Our <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business</strong></a> guide makes the same point: simple tools often beat clever ones.</p>
+<h2>3. Trello — the simplest board on the internet</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/trello.svg" alt="Trello logo" loading="lazy"><figcaption>Trello — boards, lists and cards that anyone can learn in minutes.</figcaption></figure>
+<p>Trello is what you use when a project is really three columns: to do, doing, done. Boards, lists and cards, drag and drop, and automations that move cards for you. The free plan allows up to ten boards per workspace, which covers a freelancer or a small team easily. Standard is $5 per user per month, and our Editor's rating is 4.6. Nobody needs a tutorial to use Trello. The limit is scale: past a dozen boards, you will want stronger search and structure. As a first step away from Notion's complexity, though, it is the easiest switch you can make.</p>
+<div class="post-cta"><p><strong>Trello — free to start, Standard from $5/user/month.</strong> Simple visual boards for any project. Editor's rating 4.6 on SaaSChoice.shop.</p><a class="btn buy" href="https://trello.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>4. Asana — structure for a small team</h2>
+<p>Asana is what you reach for when work has owners, deadlines and dependencies, and a shared page is no longer enough. Its free Personal plan covers a small team, with list, board, timeline and calendar views. Paid plans start at $10.99 per user per month, the highest price here, but many small teams can live on the free tier. Our Editor's rating is 4.6. Compared with Notion, Asana is more opinionated: tasks have assignees and due dates by default, so less drifts. Read our <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> guide for the same lesson applied to customer work — structure first, flexibility second.</p>
+<h2>5. Monday.com — the visual one</h2>
+<p>Some people think in boards, not pages. Monday.com turns work into colored boards, timelines and dashboards that make sense at a glance, without building a database first. The free plan covers up to two seats, so a freelancer or a pair can run on it for nothing. Paid plans start at $9 per user per month, and our Editor's rating is 4.6. The catch is that seat limit: a team of five pays from day one, where ClickUp's free plan may still cost nothing. If visual planning is your style, compare it with the tools in our <a href="/blog/best-design-tools-non-designers"><strong>best design tools for non-designers</strong></a> guide.</p>
+<h2>6. Obsidian — the free notes app you actually own</h2>
+<p>Obsidian stores notes as plain Markdown files on your own device. There is no required account and no vendor holding your work hostage. The app is free for personal and commercial use, and the paid extra most people need is Sync at $4 a month. You get linked notes, a graph view and a large plugin library. What you do not get is team collaboration. If your Notion is mainly a second brain for one person, Obsidian is lighter, faster and free. We compare the two directly in <a href="/blog/notion-vs-obsidian"><strong>Notion vs Obsidian</strong></a>, and you can download Obsidian from <a href="https://obsidian.md/">obsidian.md</a>.</p>
+<h2>7. Evernote — powerful notes, weak free plan</h2>
+<p>Evernote still does web clipping, document scanning and search inside PDFs very well. Its free plan, however, is now the weakest here: one device, one notebook and 50 notes. That is enough to test the app, not to live in it. Personal is about $8.25 a month billed annually, so it only makes sense if you specifically need its capture and search. For most people switching to save money, Obsidian or ClickUp is the better direction. Before paying for any writing or notes tool, see our <a href="/blog/chatgpt-vs-jasper-vs-midjourney"><strong>ChatGPT vs Jasper vs Midjourney</strong></a> comparison.</p>
+<h2>How to choose</h2>
+<p>First, are you leaving Notion, or leaving the price? If it is the price, ClickUp's free plan or Todoist at $4 solves it. If it is Notion itself — the setup, the slowness, the blank page — Obsidian or Trello is the bigger and better change.</p>
+<p>Second, is this for one person or a team? Solo users should look at Obsidian for notes, Todoist for tasks and Trello for boards. Teams should start with ClickUp or Asana, and check seat limits before committing, because that is where free stops being free. Our <a href="/blog/slack-vs-teams"><strong>Slack vs Microsoft Teams</strong></a> comparison makes a similar point about chat: pick the tool that matches the work.</p>
+<p>Third, what does your Notion actually hold? Notes point to Obsidian. Projects with deadlines point to Asana, Trello or Monday.com. A bit of everything points to ClickUp. For traffic and marketing after the switch, our <a href="/blog/best-seo-tools-beginners"><strong>best SEO tools for beginners</strong></a> guide is a useful next read.</p>
+<p>Keep exploring on the <a href="/blog"><strong>SaaSChoice blog</strong></a>, learn how we choose tools on our <a href="/about"><strong>About Us</strong></a> page, read our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>, or <a href="/contact"><strong>contact us</strong></a> with a suggestion.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>Is there a completely free Notion alternative?</h3>
+<p>Yes. Obsidian is free for personal and commercial use, with optional Sync at $4 a month. ClickUp, Todoist, Trello, Asana and Monday.com also have free plans, each with different limits.</p>
+<h3>Which free Notion alternative is best for a small team?</h3>
+<p>ClickUp is the safest start because its free plan covers tasks, docs and goals without a two-seat cap. Asana is better when strict timelines and ownership matter most.</p>
+<h3>Is Obsidian really free?</h3>
+<p>Yes. The app is free, and your notes remain plain Markdown files on your device. You pay only for optional services such as Sync.</p>
+<h3>Why is Evernote's free plan so limited?</h3>
+<p>Evernote reduced it to one device, one notebook and 50 notes. It works as a trial, but most people will outgrow it quickly.</p>
+</div>
+<p><strong>Bottom line:</strong> start with ClickUp if you want one free tool that does most of what Notion does. Choose Obsidian if you only need notes. Compare all our <a href="/#products"><strong>Productivity tools</strong></a> and browse <a href="/#products"><strong>all products</strong></a> on SaaSChoice.shop before you decide.</p>
+"""
+},
+{
+"slug": "notion-vs-obsidian",
+"title": "Notion vs Obsidian: Which Notes App Wins in 2026?",
+"meta": "Notion vs Obsidian compared for 2026: price, free plans, collaboration, offline notes, databases and privacy, so you pick the right notes app first time.",
+"category": "Productivity", "image": "/images/notion.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
+"excerpt": "Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose between them without paying for the wrong one.",
+"body": """
+<p>Notion vs Obsidian sounds like a fair fight, but the two tools were built for different jobs. Notion is a shared workspace for docs, wikis, databases and projects. Obsidian is a personal notebook that stores plain Markdown files on your own device. Choosing well starts with admitting which job you actually need done.</p>
+<p>Price makes the contrast sharper. Notion is one of the tools we list at SaaSChoice.shop, from $10 per user per month, with a usable free plan. Obsidian's app is free for personal and commercial use, and its optional Sync service is $4 a month billed annually. Check current prices before you buy, because both companies can change plans and limits.</p>
+<h2>At a glance: Notion vs Obsidian</h2>
+<table><tr><th></th><th>Notion</th><th>Obsidian</th></tr>
+<tr><td>Free plan</td><td>Yes — personal use with limits</td><td>Yes — full app free</td></tr>
+<tr><td>Paid plans from</td><td>$10/user/month</td><td>$4/month for optional Sync</td></tr>
+<tr><td>Where notes live</td><td>Notion cloud</td><td>Local Markdown files you control</td></tr>
+<tr><td>Collaboration</td><td>Real-time team editing</td><td>Personal first; sharing is limited</td></tr>
+<tr><td>Databases and projects</td><td>Built in</td><td>Plugins, not the core product</td></tr>
+<tr><td>Best for</td><td>Teams, wikis and project hubs</td><td>Private notes and a second brain</td></tr></table>
+<h2>1. Notion — the better team workspace</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/notion.svg" alt="Notion logo" loading="lazy"><figcaption>Notion — docs, wikis, databases and projects in one shared workspace.</figcaption></figure>
+<p>Notion wins when other people need to read, edit and act on the same information. A team can keep its handbook, content calendar, project tracker and meeting notes in one place, then link those pages together. Databases turn a page into a tracker with owners, dates and status. Comments and real-time editing make it feel like a shared office rather than a folder of files.</p>
+<p>That power has a cost beyond the subscription. A blank Notion workspace needs setup, and a team without agreed templates can build a tidy-looking mess. Someone should own the structure: one database for projects, one home for docs, and clear rules for where new pages go. Done well, it replaces several tools. Done badly, it becomes another place to search. Our <a href="/blog/best-project-management-tools-compared"><strong>best project management tools</strong></a> guide explains where Notion fits beside Todoist and Slack.</p>
+<div class="post-cta"><p><strong>Notion — free to start, paid plans from $10/user/month.</strong> Docs, wikis and databases in one workspace. Editor's rating 4.8 on SaaSChoice.shop.</p><a class="btn buy" href="https://www.notion.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>2. Obsidian — the better private notebook</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/obsidian.svg" alt="Obsidian logo" loading="lazy"><figcaption>Obsidian — local Markdown notes, linked ideas and no required account.</figcaption></figure>
+<p>Obsidian wins when the notes are yours and you want to keep them that way. Every note is a Markdown file in a folder on your device, so you can open it in another editor, back it up your way and leave without an export project. Linked notes and the graph view help ideas connect over time, which is why writers, researchers and developers like it as a second brain.</p>
+<p>The trade-off is collaboration. Obsidian is not a team wiki, and it does not try to be one. Plugins can add boards, calendars and database-like views, but each plugin is another choice to maintain. If your main need is personal thinking, that flexibility is a strength. If five teammates must update the same project page every day, it becomes friction. Download it from <a href="https://obsidian.md/">obsidian.md</a> and test it with real notes before moving everything.</p>
+<h2>Price: free does not mean the same thing</h2>
+<p>Obsidian is cheaper in the simplest sense: the app costs nothing, and Sync is optional. Many people can use it for years without paying. Notion's free plan is also useful, especially for one person, but team features and higher limits push growing teams toward $10 per user per month. For a team of ten, that is $100 a month before any other software.</p>
+<p>Do not compare only the subscription, though. Compare the whole stack. If Notion replaces your wiki, project tracker and shared docs, $10 per user may be fair. If you only need private notes, paying for a team workspace is waste. Our <a href="/blog/notion-alternatives"><strong>Notion alternatives</strong></a> guide lists other free options, including ClickUp, Todoist and Trello, for people whose problem is price rather than notes.</p>
+<h2>Collaboration, offline work and ownership</h2>
+<p>For collaboration, Notion is the clear winner. Permissions, comments, mentions and shared databases are built for teams. Obsidian can share a vault through sync tools or version control, but that is a workaround, not a polished team product.</p>
+<p>For offline work and ownership, Obsidian wins just as clearly. Your files are already on your device, so a plane, a cabin or a broken internet connection does not lock you out of your own notes. With Notion, you depend more on the cloud and on export quality when you leave. Neither approach is morally better; they simply protect different things. Teams need shared truth. Individuals often need control and speed.</p>
+<p>This is the same pattern we see in <a href="/blog/slack-vs-teams"><strong>Slack vs Microsoft Teams</strong></a>: the best tool depends on the work and the stack you already pay for, not on the longest feature list.</p>
+<p>Migration deserves a thought before you commit either way. Moving from Notion to Obsidian means exporting pages and cleaning up links, attachments and databases that do not translate neatly into Markdown. Moving the other way means turning private notes into shared pages with permissions and owners. Neither move is impossible, but both take an afternoon of honest tidying. That is another reason to test with a small, real set of notes first: ten pages you use every week will tell you more than a feature checklist, and they are easy to move back if the new home feels wrong.</p>
+<h2>Which one should you choose?</h2>
+<p>Choose Notion if a team will use it together, if you need databases and project views, or if clients and teammates must find information without asking you. Choose Obsidian if the notes are personal, if privacy and offline access matter, or if you want a free tool you can keep for a decade without a subscription.</p>
+<p>Some people use both, and that can be sensible. Obsidian holds private thinking and drafts. Notion holds the shared handbook and project hub. The mistake is forcing one tool to do both jobs badly. Start with the job that hurts most today, use the free plan for two weeks, and only then pay.</p>
+<p>For the wider stack, read our <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business</strong></a>, <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a>, <a href="/blog/best-seo-tools-beginners"><strong>best SEO tools for beginners</strong></a>, <a href="/blog/best-design-tools-non-designers"><strong>best design tools for non-designers</strong></a> and <a href="/blog/chatgpt-vs-jasper-vs-midjourney"><strong>ChatGPT vs Jasper vs Midjourney</strong></a> guides.</p>
+<p>Keep exploring on the <a href="/blog"><strong>SaaSChoice blog</strong></a>, learn how we choose tools on our <a href="/about"><strong>About Us</strong></a> page, read our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>, or <a href="/contact"><strong>contact us</strong></a> with a suggestion.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>Is Obsidian really free?</h3>
+<p>Yes. The app is free for personal and commercial use. Sync and Publish are optional paid services, and Sync starts at $4 a month billed annually.</p>
+<h3>Is Notion better than Obsidian for teams?</h3>
+<p>Yes. Notion has real-time collaboration, permissions, comments and databases built in. Obsidian is designed first for one person's notes.</p>
+<h3>Can I use Notion and Obsidian together?</h3>
+<p>Yes. A common setup is Obsidian for private notes and drafts, and Notion for shared team pages and project tracking.</p>
+<h3>Which app is better offline?</h3>
+<p>Obsidian, because your notes are local Markdown files. Notion is cloud-first, so offline use is more limited.</p>
+</div>
+<p><strong>Bottom line:</strong> pick Notion for a shared team workspace, and Obsidian for private notes you own. Compare our <a href="/#products"><strong>Productivity tools</strong></a> and browse <a href="/#products"><strong>all products</strong></a> on SaaSChoice.shop before you decide.</p>
+"""
+},
+]
+
 def post_page(p):
     others = [q for q in POSTS if q["slug"] != p["slug"]][:3]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
     body = f'''<main class="wrap prose post-body">
 <img class="post-hero-img" src="{p["image"]}" alt="{p["title"]} featured image">
-<p style="text-align:center"><span class="post-cat">{p["category"]}</span> • 10 December 2026 • {p["read"]} • By SaaSChoice Editors</p>
+<p style="text-align:center"><span class="post-cat">{p["category"]}</span> • {p.get("date","10 December 2026")} • {p["read"]} • By SaaSChoice Editors</p>
 <h1>{p["title"]}</h1>
 <p><em>{p["excerpt"]}</em></p>
 {p["body"]}
@@ -390,14 +501,14 @@ def main():
     os.makedirs(os.path.join(OUT, "blog"), exist_ok=True)
     cards = ""
     for p in POSTS:
-        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="{p["image"]}" alt="{p["title"]} featured image" loading="lazy"><div><span class="post-cat">{p["category"]}</span><h3><strong>{p["title"]}</strong></h3><p>{p["excerpt"]}</p><span class="post-meta">10 Dec 2026 • {p["read"]} • SaaSChoice Editors</span></div></a>'''
+        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="{p["image"]}" alt="{p["title"]} featured image" loading="lazy"><div><span class="post-cat">{p["category"]}</span><h3><strong>{p["title"]}</strong></h3><p>{p["excerpt"]}</p><span class="post-meta">{p.get("date_short","10 Dec 2026")} • {p["read"]} • SaaSChoice Editors</span></div></a>'''
     index_body = f'''<main class="wrap"><section class="blog-hero"><h1>The SaaSChoice Blog</h1><p class="sub">Practical guides to help you choose the right software — honest prices, real use cases, no fake reviews.</p></section><div class="blog-grid">{cards}</div></main>'''
     open(os.path.join(OUT, "blog.html"), "w").write(S.page("Blog — SaaS & AI Tool Guides", "The SaaSChoice blog: practical guides to the best SaaS, AI tools and software for small business.", index_body, "blog.html"))
     for p in POSTS:
         open(os.path.join(OUT, "blog", p["slug"] + ".html"), "w").write(post_page(p))
     # Regenerate sitemap with blog URLs (indexable — no noindex anywhere)
     urls = [("", "1.0"), ("blog", "0.9"), ("about", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)
     for p in POSTS:
