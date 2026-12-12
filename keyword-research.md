@@ -279,8 +279,10 @@ Queue position after 2026-12-11: HubSpot Alternatives is live (verified 2026-12-
 |---|---|---|---|---|---|
 | 9:00 AM (Article 1) | zapier alternatives | 590 | 0 | /blog/zapier-alternatives | Published in this run |
 | 2:10 PM (Article 2) | asana alternatives | 390–1,600 (tools disagree) | 1–28 | /blog/asana-alternatives | Published in this run |
-| 4:00 PM (Article 3) | slack alternative | 1,000 | 2 | /blog/slack-alternatives | Queued for article-3 job |
+| 4:00 PM (Article 3) | slack alternative | 1,000 | 2 | /blog/slack-alternatives | Published in this run |
 
 Competitor note (checked 2026-12-12): B2B SaaS keyword difficulty distribution (50,000 keywords, DataForSEO sample, early 2026) — KD <20 long tail is where new/indie sites win; "alternatives" comparison queries sit in the lower-KD band. This supports staying on the alternatives queue rather than head terms. Source: https://the-seo-autopilot.com/en/stats/b2b-saas-keyword-difficulty-distribution
 
 Guest-post/backlink research note: no outreach sent (user approval required). Directory targets from earlier plan (G2, Capterra, SaaSHub listings) remain research-only until approved.
+
+Next in queue after 2026-12-12: Monday vs Asana (/blog/monday-vs-asana), then zoom alternative (/blog/zoom-alternatives).
