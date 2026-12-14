@@ -181,3 +181,53 @@ footer{background:#071426;color:#b9c9da;margin-top:40px;border-top:5px solid var
 .related{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
 @media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.blog-grid{grid-template-columns:1fr}.blog-hero h1{font-size:30px}}
+.breadcrumb{margin:22px 0 6px;color:#64748b;font-size:14px}.breadcrumb a{color:#2563eb;text-decoration:none}
+
+/* --- mobile + speed pass 2026-12-14 --- */
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{overflow-x:hidden}
+img{max-width:100%;height:auto}
+.product-pic,.cat-img,.hero-pic,.post-hero-img,.post-inline-img{height:auto}
+.card,.post-card,.cat-card{content-visibility:auto;contain-intrinsic-size:auto 520px}
+.post-card{contain-intrinsic-size:auto 380px}
+.menu{min-width:44px;min-height:44px}
+.chip,.popular-searches button{min-height:44px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+@media(max-width:768px){
+  .wrap{padding:0 16px}
+  h2{font-size:26px;margin-top:40px}
+  .hero{padding:36px 0 32px}
+  .hero p{font-size:16px}
+  .stats{gap:18px;flex-wrap:wrap}
+  .stats strong{font-size:23px}
+  .search-box button{padding:0 16px;min-height:52px}
+  .hero-cta .btn{flex:1 1 100%;min-height:50px}
+  .trust{padding:26px 20px}
+  .prose{margin:20px auto 40px;padding:22px 18px}
+  .prose h1{font-size:28px;line-height:1.2}
+  .post-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:normal}
+  .post-body th,.post-body td{min-width:110px}
+  nav a{padding:12px 4px;min-height:44px}
+  .foot a{padding:8px 0}
+  .foot{padding:36px 16px 20px;gap:22px}
+  form input,form select,form textarea{font-size:16px;min-height:48px}
+  .btn{min-height:48px}
+  .breadcrumb{overflow-wrap:anywhere}
+}
+@media(max-width:480px){
+  .brand{font-size:19px;gap:7px}
+  .mark{width:34px;height:34px}
+  .topbar{font-size:12px;padding:7px 10px}
+  .nav{height:60px;gap:12px}
+  nav{top:60px}
+  .hero h1{font-size:29px}
+  .pill{display:inline-block}
+  .stats{gap:14px}
+  .foot{grid-template-columns:1fr 1fr}
+  .card h3,.cat,.rating,.bestfor,.desc,.pros,.feats,.feats-title{margin-left:16px;margin-right:16px}
+  .price{margin-left:16px;margin-right:16px}
+  .card .btn.buy,.card .btn.ghost{margin-left:16px;margin-right:16px;width:calc(100% - 32px)}
+  .post-card img{height:120px;padding:16px}
+  .blog-hero{padding:32px 0 4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

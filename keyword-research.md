@@ -286,3 +286,40 @@ Competitor note (checked 2026-12-12): B2B SaaS keyword difficulty distribution (
 Guest-post/backlink research note: no outreach sent (user approval required). Directory targets from earlier plan (G2, Capterra, SaaSHub listings) remain research-only until approved.
 
 Next in queue after 2026-12-12: Monday vs Asana (/blog/monday-vs-asana), then zoom alternative (/blog/zoom-alternatives).
+
+---
+
+## 9. DAILY REFRESH 2026-12-13 — today's 3 article topics
+
+Queue position after 2026-12-12: 13 blog posts live, 43 products, sitemap 20 URLs (verified locally and live 2026-12-13 morning; homepage, /blog, sitemap, robots all 200, no noindex). Today's three articles, from the 2026-12-11 quick-win queue (volumes/KD from that dated research — DataForSEO US Oct 2026 via RankFly; not re-invented today):
+
+| Slot | Keyword | Volume/mo | KD | Slug | Status |
+|---|---|---|---|---|---|
+| 9:00 AM (Article 1) | Monday vs Asana | 1,600 | 5 | /blog/monday-vs-asana | Published in this run |
+| 2:10 PM (Article 2) | zoom alternative | 1,300 | 6 | /blog/zoom-alternatives | Published in this run |
+| 4:00 PM (Article 3) | trello vs asana | 480 | 13 | /blog/trello-vs-asana | Published in this run (Zoom Alternatives, built earlier today, was found 404 live and was deployed in the same Article 3 deployment — all 3 articles verified 200, blog 16 posts, sitemap 23 URLs) |
+
+Price verification 2026-12-13 (web search, vendor pricing pages as reported Nov–Dec 2026): Monday.com Basic $9/seat/mo billed annually ($12 monthly), Standard $12 ($14 monthly), 3-seat minimum, no automations on Basic, 250/month on Standard; Asana Starter $10.99/user/mo billed annually ($13.49 monthly), Advanced $24.99 ($30.49 monthly), timeline + unlimited automations on Starter. Site product prices ($9 Monday, $10.99 Asana) already match — no product price change needed.
+
+Competitor note: Monday-vs-Asana SERP is dominated by comparison/review sites rechecking vendor pricing monthly — freshness and exact seat math are the differentiator for a small site, so the article leads with real 10-person and 4-person totals rather than headline prices.
+
+Next in queue after 2026-12-13: clickup vs asana (1,300/mo, KD 15), then onboarding checklist (1,600/mo, KD 17).
+
+---
+
+## 10. DAILY REFRESH 2026-12-14 — four articles today (new schedule)
+
+User order 2026-12-14: four articles daily (8:50 AM, 11:50 AM, 2:50 PM, 4:50 PM PKT). Queue from §7 quick-win research (volumes/KD dated 2026-12-11, not re-invented):
+
+| Slot | Keyword | Volume/mo | KD | Slug | Status |
+|---|---|---|---|---|---|
+| 8:50 AM (Article 1) | clickup vs asana | 1,300 | 15 | /blog/clickup-vs-asana | Published in this run |
+| 11:50 AM (Article 2) | onboarding checklist | 1,600 | 17 | /blog/employee-onboarding-checklist | Queued |
+| 2:50 PM (Article 3) | best AI tools under $20 | est. 10–100 | very low (estimate) | /blog/best-ai-tools-under-20 | Queued |
+| 4:50 PM (Article 4) | chatgpt vs claude | est. 1,000–10,000 | not verified | /blog/chatgpt-vs-claude | Queued — Search Console already showed impressions for this slug Dec 13 |
+
+Price verification 2026-12-14 (web search, vendor pricing as reported Dec 2026): ClickUp renamed entry plan Unlimited $7 → Core $9/user/mo billed annually ($12 monthly), Business $17 ($25 monthly), Free Forever unlimited members/60 MB/5 Spaces/100 automations — sources checked Dec 10, 2026 pricing page reports. Asana Starter $10.99 billed annually ($13.49 monthly), Advanced $24.99, seat steps past 5. Site updated: ClickUp product $7 → $9 everywhere (homepage, product page, category, 5 older articles).
+
+Competitor note: ClickUp-vs-Asana SERP comparison pages still quoting ClickUp $7 are stale after the Core rename — freshness on the new plan name/price is the differentiator; article leads with that change plus seat-step math.
+
+Next after today: trello alternatives (1,900/mo, KD 31), jira alternatives (1,900/mo, KD 34), google workspace vs microsoft 365 (estimate).

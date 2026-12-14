@@ -1,1 +1,145 @@
-{"$schema":"https://schemas.vercel.com/schema.json","cleanUrls":false,"redirects":[{"destination":"/","permanent":true,"source":"/index.html"},{"destination":"/about","permanent":true,"source":"/about.html"},{"destination":"/blog","permanent":true,"source":"/blog.html"},{"destination":"/blog/:slug","permanent":true,"source":"/blog/:slug.html"},{"destination":"/contact","permanent":true,"source":"/contact.html"},{"destination":"/privacy","permanent":true,"source":"/privacy.html"},{"destination":"/terms","permanent":true,"source":"/terms.html"},{"destination":"/affiliate-disclosure","permanent":true,"source":"/affiliate-disclosure.html"}],"rewrites":[{"destination":"/about.html","source":"/about"},{"destination":"/blog.html","source":"/blog"},{"destination":"/blog/:slug.html","source":"/blog/:slug"},{"destination":"/contact.html","source":"/contact"},{"destination":"/privacy.html","source":"/privacy"},{"destination":"/terms.html","source":"/terms"},{"destination":"/affiliate-disclosure.html","source":"/affiliate-disclosure"}]}
+{
+ "$schema": "https://schemas.vercel.com/schema.json",
+ "cleanUrls": false,
+ "redirects": [
+  {
+   "destination": "/",
+   "permanent": true,
+   "source": "/index.html"
+  },
+  {
+   "destination": "/about",
+   "permanent": true,
+   "source": "/about.html"
+  },
+  {
+   "destination": "/blog",
+   "permanent": true,
+   "source": "/blog.html"
+  },
+  {
+   "destination": "/blog/:slug",
+   "permanent": true,
+   "source": "/blog/:slug.html"
+  },
+  {
+   "destination": "/contact",
+   "permanent": true,
+   "source": "/contact.html"
+  },
+  {
+   "destination": "/privacy",
+   "permanent": true,
+   "source": "/privacy.html"
+  },
+  {
+   "destination": "/terms",
+   "permanent": true,
+   "source": "/terms.html"
+  },
+  {
+   "destination": "/affiliate-disclosure",
+   "permanent": true,
+   "source": "/affiliate-disclosure.html"
+  },
+  {
+   "destination": "/category/:slug",
+   "permanent": true,
+   "source": "/category/:slug.html"
+  },
+  {
+   "destination": "/product/:slug",
+   "permanent": true,
+   "source": "/product/:slug.html"
+  }
+ ],
+ "rewrites": [
+  {
+   "destination": "/about.html",
+   "source": "/about"
+  },
+  {
+   "destination": "/blog.html",
+   "source": "/blog"
+  },
+  {
+   "destination": "/blog/:slug.html",
+   "source": "/blog/:slug"
+  },
+  {
+   "destination": "/contact.html",
+   "source": "/contact"
+  },
+  {
+   "destination": "/privacy.html",
+   "source": "/privacy"
+  },
+  {
+   "destination": "/terms.html",
+   "source": "/terms"
+  },
+  {
+   "destination": "/affiliate-disclosure.html",
+   "source": "/affiliate-disclosure"
+  },
+  {
+   "destination": "/category/:slug.html",
+   "source": "/category/:slug"
+  },
+  {
+   "destination": "/product/:slug.html",
+   "source": "/product/:slug"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/images/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/style.min.css",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/app.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/favicon.svg",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=604800"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ]
+}
