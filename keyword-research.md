@@ -314,8 +314,8 @@ User order 2026-12-14: four articles daily (8:50 AM, 11:50 AM, 2:50 PM, 4:50 PM 
 | Slot | Keyword | Volume/mo | KD | Slug | Status |
 |---|---|---|---|---|---|
 | 8:50 AM (Article 1) | clickup vs asana | 1,300 | 15 | /blog/clickup-vs-asana | Published in this run |
-| 11:50 AM (Article 2) | onboarding checklist | 1,600 | 17 | /blog/employee-onboarding-checklist | Queued |
-| 2:50 PM (Article 3) | best AI tools under $20 | est. 10–100 | very low (estimate) | /blog/best-ai-tools-under-20 | Queued |
+| 11:50 AM (Article 2) | onboarding checklist | 1,600 | 17 | /blog/employee-onboarding-checklist | Published in this run |
+| 2:50 PM (Article 3) | best AI tools under $20 | est. 10–100 | very low (estimate) | /blog/best-ai-tools-under-20 | Published in this run |
 | 4:50 PM (Article 4) | chatgpt vs claude | est. 1,000–10,000 | not verified | /blog/chatgpt-vs-claude | Queued — Search Console already showed impressions for this slug Dec 13 |
 
 Price verification 2026-12-14 (web search, vendor pricing as reported Dec 2026): ClickUp renamed entry plan Unlimited $7 → Core $9/user/mo billed annually ($12 monthly), Business $17 ($25 monthly), Free Forever unlimited members/60 MB/5 Spaces/100 automations — sources checked Dec 10, 2026 pricing page reports. Asana Starter $10.99 billed annually ($13.49 monthly), Advanced $24.99, seat steps past 5. Site updated: ClickUp product $7 → $9 everywhere (homepage, product page, category, 5 older articles).
@@ -323,3 +323,32 @@ Price verification 2026-12-14 (web search, vendor pricing as reported Dec 2026):
 Competitor note: ClickUp-vs-Asana SERP comparison pages still quoting ClickUp $7 are stale after the Core rename — freshness on the new plan name/price is the differentiator; article leads with that change plus seat-step math.
 
 Next after today: trello alternatives (1,900/mo, KD 31), jira alternatives (1,900/mo, KD 34), google workspace vs microsoft 365 (estimate).
+
+Price verification 2026-12-14 (Article 2, web search Dec 2026 vendor pricing reports): Notion Plus $10/member/mo billed annually ($12 monthly), Slack Pro $7.25/user/mo billed annually ($8.75 monthly), Google Workspace Starter $7/user/mo annual commitment, ClickUp Core $9, Asana Starter $10.99 — all match site product prices, no product change needed. Blog 18 posts, 47 products, sitemap 82 URLs.
+
+Price verification 2026-12-14 (Article 3, web search Dec 2026 vendor pricing reports): ElevenLabs Starter $6/mo ($5 annual), Midjourney Basic $10/mo ($96/yr, no free plan), Grammarly Pro $12/mo billed annually ($30 monthly), Leonardo Essential $12/mo ($10 annual), Runway Standard $12 annual, Descript Hobbyist $16 annual — all match site product prices, no product change needed. ChatGPT Plus/Claude Pro exactly $20, excluded from under-$20 list honestly. Blog 19 posts, sitemap 112 URLs, Vercel production READY, article verified live 200 no noindex. Indexing: sitemap updated for Google re-read; no separate Search Console request this run (daily quota already used by earlier articles today).
+
+---
+
+## 11. DAILY NEW KEYWORDS 2026-12-14 — low competition, higher traffic, buyer intent
+
+User order 2026-12-14: daily new keywords related to site, low competition, high traffic. Checked against this file and live blog slugs (19 posts) — none below duplicates an existing keyword/post. Volumes/KD are third-party estimates, tools disagree; label preserved, confirm in Keyword Planner/Search Console before quoting. Queue for daily 4 articles after today's Article 4 (chatgpt vs claude) and existing trello/jira alternatives queue — interleave highest buyer intent first.
+
+| Rank | Keyword | Volume/mo | KD | Source (checked 2026-12-14) | Intent / products | Article title / slug |
+|---|---|---|---|---|---|---|
+| 1 | email marketing for small business | 1,600 | 4 | Semrush US via SaaSGoodies email-marketing table | Commercial — Kit, Brevo, Mailchimp, Systeme.io | Email Marketing for Small Business: Tools & Costs in 2026 — /blog/email-marketing-for-small-business |
+| 2 | mailchimp alternatives | 1,000 | 8 (another source KD 22) | Semrush US via SaaSGoodies; ICP Keywords Dec 5 2026 run KD 22 | Commercial — Kit, Brevo, Systeme.io | Best Mailchimp Alternatives in 2026 (Cheaper & Free) — /blog/mailchimp-alternatives |
+| 3 | quickbooks alternatives | 2,900 | Not verified — est. medium | Google Ads US via DataForSEO Oct 1 2026 (The Niche Guru / byclaire) | Commercial — Xero, FreshBooks, QuickBooks | Best QuickBooks Alternatives for Small Business — /blog/quickbooks-alternatives |
+| 4 | typeform alternatives | ~2,000 (example figure) | Not verified — est. low-medium | RevPages SaaS keywords guide Nov 2026 worked example | Commercial — Tally, Typeform, SurveyMonkey | Best Typeform Alternatives in 2026 (Free & Cheaper) — /blog/typeform-alternatives |
+| 5 | best crm for realtors | 1,300 | 19 | ICP Keywords live run Nov 18 2026 | Commercial — HubSpot, Zoho CRM, Pipedrive | Best CRM for Realtors in 2026 — /blog/best-crm-for-realtors |
+| 6 | best newsletter platform | 720 | 15 | Semrush US via SaaSGoodies | Commercial — Kit, Brevo, Systeme.io | Best Newsletter Platform for Creators in 2026 — /blog/best-newsletter-platform |
+| 7 | calendly alternative | 500 | 8 | Ahrefs US Sep 2026 via meetergo partner kit | Commercial — Cal.com, Calendly | Best Calendly Alternatives in 2026 (Free Options) — /blog/calendly-alternatives |
+| 8 | prowritingaid vs grammarly | 480 | 0 | Shipsite Radar evidence snapshot Nov 6 2026 | Commercial — Grammarly | ProWritingAid vs Grammarly: Which Editor Wins? — /blog/prowritingaid-vs-grammarly |
+| 9 | descript alternatives | 320 | 15 | Semrush US Nov 2026 via CJ Digitals 55-keyword sample | Commercial — Descript, Otter.ai, Loom | Best Descript Alternatives for Creators — /blog/descript-alternatives |
+| 10 | cal.com vs calendly | 200 | 2 | Ahrefs US Sep 2026 via meetergo partner kit | Commercial — Cal.com, Calendly | Cal.com vs Calendly: Pricing & Free Plans Compared — /blog/cal-com-vs-calendly |
+
+Also found, reserve queue: otter ai alternatives (390/mo, KD 30, Semrush Nov 2026 via CJ Digitals), convertkit vs mailchimp (210/mo, KD 2) / kit vs mailchimp (90/mo, KD 0) — Semrush via SaaSGoodies, salesforce alternatives (480/mo DataForSEO Oct 2026, CPC $63.82; another source 1,900/mo KD 48 — tools disagree, use small-business long-tail angle).
+
+Daily rule confirmed in cron `saaschoice-daily-tasks` (8:50 AM PKT): step 1 keyword research high-traffic low-competition, update this file, pick 4 topics. No schedule change needed 2026-12-14.
+
+Sources: https://saasgoodies.com/saas-keyword-research/ ; https://cjdigitals.com/resources/blogs/saas-content-marketing/ ; https://thenicheguru.com/niche-investigation/b2b-saas-niche-report/ ; https://help.meetergo.com/en/partners/marketing-kit ; https://www.shipsite.ai/radar/144-prowritingaid ; http://icpkeywords.com/blog/ahrefs-vs-se-ranking ; https://revpages.ai/guides/best-keywords-for-saas

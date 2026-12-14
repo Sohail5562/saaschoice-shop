@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
-"""Build SaaSChoice.shop static site. Affiliate links = official product sites (no affiliate IDs yet)."""
+"""Build SaaSChoice.shop static site. Systeme.io uses the active affiliate link; other Buy/Try links go to official product sites until programmes approve us."""
 import os, json, re
 OUT = os.path.dirname(os.path.abspath(__file__))
+GA_MEASUREMENT_ID = "G-JRH20YBNVS"
+GA_SNIPPET = (
+    f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>'
+    '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+    f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');</script>"
+)
 
 PRODUCTS = [
  # name, category, price, price_note, url, logo_domain, monogram, color, tag, desc, features
@@ -13,7 +19,7 @@ PRODUCTS = [
  ("Slack","Productivity","$7.25","/user/month","https://slack.com/","slack.com","Sl","#4a154b","Team Chat","Team messaging that replaces email — channels, huddles, file sharing and 2,600+ app integrations in one place.","Channels & direct messages|Voice & video huddles|2,600+ integrations|Unlimited message history on Pro","/images/slack.svg"),
  ("Semrush","Marketing & SEO","$139.95","/month","https://www.semrush.com/","semrush.com","Se","#ff642d","Pro SEO","The all-in-one SEO and marketing toolkit: keyword research, site audits, competitor analysis and content marketing.","Keyword & competitor research|Site audit & rank tracking|Content marketing toolkit|55+ tools in one suite","/images/semrush.svg"),
  ("HubSpot","Business & CRM","Free","starter $20/mo","https://www.hubspot.com/","hubspot.com","Hu","#ff5c35","Free CRM","Free CRM plus marketing, sales and service hubs — grow your business with email, landing pages and automation.","Free CRM & contact management|Email marketing & automation|Landing pages & forms|Sales pipeline & reporting","/images/hubspot.svg"),
- ("Systeme.io","Marketing & SEO","$27","/month","https://systeme.io/","systeme.io","Sy","#1e40af","All-in-One","Build funnels, sell courses, send emails and run affiliates — the all-in-one platform for online businesses, free to start.","Sales funnels & websites|Email marketing automation|Online courses & memberships|Affiliate programme manager","/images/systeme.svg"),
+ ("Systeme.io","Marketing & SEO","$17","/month Startup; free plan","https://systeme.io/?sa=sa028884184779a15ca1405d4abaa93bc6eb053936","systeme.io","Sy","#1e40af","All-in-One","Build funnels, sell courses, send emails and run affiliates — the all-in-one platform for online businesses, free to start.","Sales funnels & websites|Email marketing automation|Online courses & memberships|Affiliate programme manager","/images/systeme.svg"),
  ("Canva Pro","Design","$15","/month","https://www.canva.com/","canva.com","Ca","#00c4cc","Design Favorite","Design anything in minutes — social posts, presentations, logos and videos — with 600k+ templates and AI tools.","600k+ templates & 100M+ assets|Magic Studio AI tools|Brand Kit & team sharing|One-click resize (Magic Resize)","/images/canva.svg"),
  ("Adobe Creative Cloud","Design","$59.99","/month","https://www.adobe.com/creativecloud.html","adobe.com","Ad","#fa0f00","Pro Design","Photoshop, Illustrator, Premiere Pro and 20+ creative apps, plus Adobe Firefly AI and 100GB of cloud storage.","20+ apps incl. Photoshop & Illustrator|Adobe Firefly generative AI|100GB cloud storage|Fonts, stock & Behance Pro","/images/adobe.svg"),
  ("Figma","Design","$15","/editor/month","https://www.figma.com/","figma.com","Fi","#1e1e1e","Design Teams","Collaborative design in the browser — UI design, prototyping and whiteboarding, loved by product teams everywhere.","Real-time collaborative design|Prototyping & Dev Mode|FigJam whiteboarding|Huge community plugin library","/images/figma.svg"),
@@ -48,6 +54,39 @@ PRODUCTS = [
  ("Make","Developer Tools","$9","/month billed annually","https://www.make.com/","make.com","Mk","#6d00cc","Automation","Visual automation scenarios that connect your apps — a lower-cost Zapier alternative with 10,000 credits on Core.","Visual scenario builder|10,000 credits on Core|Unlimited scenarios on paid plans|Free plan with 1,000 credits","/images/make.svg"),
  ("n8n","Developer Tools","€20","/month billed annually","https://n8n.io/","n8n.io","n8","#ea4b71","Automation","Workflow automation you can run in the cloud or self-host for free — priced per execution, not per step.","Free self-hosted Community Edition|2,500 executions on Starter|Unlimited users and workflows|AI workflow nodes","/images/n8n.svg"),
  ("IFTTT","Developer Tools","$4.99","/month","https://ifttt.com/","ifttt.com","If","#111827","Automation","Simple if-this-then-that Applets for apps and smart devices — the cheapest way to automate everyday tasks.","Unlimited Applets on every plan|5,000 credits on Starter|Smart-home and app services|Free plan with 1,000 credits","/images/ifttt.svg"),
+ ("Obsidian","Productivity","Free","app; Sync $4/user/month billed annually","https://obsidian.md/","obsidian.md","Ob","#7c3aed","Free Notes","A private notes app that stores everything as plain Markdown files on your own device — no account needed to start.","Local Markdown files you own|Linked notes & graph view|Large plugin library|Optional Sync & Publish","/images/obsidian.svg"),
+ ("Tally","Marketing & SEO","Free","Pro $29/month","https://tally.so/","tally.so","Ta","#111827","Free Forms","A simple form builder with unlimited forms and submissions on the free plan — good for waitlists, surveys and lead capture.","Unlimited forms & submissions (fair use)|Conditional logic & file uploads|Payment collection|Integrations & exports","/images/tally.svg"),
+ ("Cal.com","Productivity","Free","Teams $12/user/month billed annually","https://cal.com/","cal.com","Cal","#111827","Free Scheduling","Open-source scheduling with unlimited event types and calendars for one user — a generous Calendly alternative.","Unlimited event types & calendars|Email & SMS notifications|Stripe & PayPal payments|100+ integrations","/images/calcom.svg"),
+ ("Brevo","Marketing & SEO","$9","/month","https://www.brevo.com/","brevo.com","Br","#0b996e","Email & CRM","Email, SMS and CRM in one place, priced by emails sent rather than contacts stored — with a free plan to start.","300 free emails a day|Email & SMS campaigns|CRM & automation|Transactional email","/images/brevo.svg"),
+ ("ElevenLabs","AI Tools","$6","/month Starter; free plan","https://elevenlabs.io/","elevenlabs.io","El","#111111","AI Voice","Turn text into natural-sounding speech for videos, podcasts and audiobooks, with voice cloning on paid plans.","Text-to-speech in many languages|Instant voice cloning on Starter|Sound effects & dubbing tools|API for apps and workflows","/images/elevenlabs.svg"),
+ ("Leonardo AI","AI Tools","$12","/month Essential; free plan","https://leonardo.ai/","leonardo.ai","Le","#7c3aed","AI Images","Create and edit AI images and video with a choice of models, style controls and private generations on paid plans.","150 free fast tokens a day|80+ models on Essential|Private creations on paid plans|Image editing & upscaling","/images/leonardo.svg"),
+ ("Runway","AI Tools","$12","/month billed annually; free plan","https://runway.com/","runway.com","Rw","#000000","AI Video","Generate and edit AI video from text or images, with camera controls and upscaling for creators and marketing teams.","Text-to-video generation|Image-to-video & editing tools|4K upscaling on Standard|No watermarks on paid plans","/images/runway.svg"),
+ ("Descript","AI Tools","$16","/person/month billed annually; free plan","https://www.descript.com/","descript.com","De","#6c5ce7","Video Editing","Edit video and podcasts by editing the transcript — delete a word and the clip cuts itself.","Text-based video editing|Automatic transcription|AI voice & filler-word removal|Screen recording & captions","/images/descript.svg"),
+ ("Otter.ai","Productivity","$8.33","/user/month billed annually; free plan","https://otter.ai/","otter.ai","Ot","#1a73e8","Meeting Notes","An AI notetaker that joins Zoom, Teams and Meet calls, then writes transcripts, summaries and action items.","Live meeting transcription|AI summaries & action items|Searchable conversation history|Zoom, Teams & Meet support","/images/otter.svg"),
+ ("Loom","Productivity","$15","/user/month billed annually; free plan","https://www.loom.com/","loom.com","Lo","#625df5","Video Messages","Record your screen and camera to explain anything in a short video instead of booking another meeting.","Screen & camera recording|Shareable video links|Transcripts & comments|AI summaries on Business + AI","/images/loom.svg"),
+ ("Kit","Marketing & SEO","Free","Creator from $39/month","https://kit.com/","kit.com","Ki","#f45d22","Creator Email","Email marketing built for creators — grow a list, send broadcasts and sell digital products from one account.","Free up to 10,000 subscribers|Forms & landing pages|Automations on Creator|Sell products & subscriptions","/images/kit.svg"),
+ ("ActiveCampaign","Marketing & SEO","$15","/month billed yearly, 1,000 contacts","https://www.activecampaign.com/","activecampaign.com","Ac","#356ae6","Email Automation","Email marketing with deep multi-step automations that react to clicks, purchases and site visits.","Multi-step automation builder|950+ automation recipes|Email templates & forms|Shopify & WooCommerce integrations","/images/activecampaign.svg"),
+ ("Webflow","Design","$15","/month billed yearly; free plan","https://webflow.com/","webflow.com","Wf","#4353ff","Website Builder","Design and publish professional websites visually, with a CMS, hosting and clean code under the hood.","Visual design canvas|CMS on Premium plan|Hosting & custom domain|SEO controls built in","/images/webflow.svg"),
+ ("Framer","Design","$10","/month billed yearly; free plan","https://www.framer.com/","framer.com","Fm","#0055ff","Website Builder","Design and publish fast marketing sites and portfolios on a free-form canvas, no code required.","Free-form design canvas|CMS & hosting included|AI page generation help|Custom domain on paid plans","/images/framer.svg"),
+ ("Zoho CRM","Business & CRM","Free","Standard $14/user/month billed annually","https://www.zoho.com/crm/","zoho.com","Zo","#e42527","Free CRM","A full CRM for leads, deals and follow-ups that stays free for up to three users, with fair paid pricing after that.","Free for up to 3 users|Leads, deals & pipelines|Workflow automation|Mobile apps included","/images/zoho.svg"),
+ ("Freshdesk","Business & CRM","$19","/agent/month billed annually","https://www.freshworks.com/freshdesk/","freshworks.com","Fd","#0f7b6c","Customer Support","Help-desk ticketing, a shared inbox and a knowledge base for support teams that have outgrown a shared email address.","Ticketing & shared inbox|Customer portal & knowledge base|Automations & reports|Freddy AI agent sessions","/images/freshdesk.svg"),
+ ("Microsoft 365","Business & CRM","$7","/user/month billed annually","https://www.microsoft.com/en-us/microsoft-365/business","microsoft.com","M365","#d83b01","Office Suite","Outlook email on your domain, Teams, OneDrive and Word, Excel and PowerPoint for small teams.","Custom-domain Outlook email|Teams chat & meetings|1 TB OneDrive per user|Word, Excel & PowerPoint","/images/microsoft365.svg"),
+ ("Supabase","Developer Tools","$25","/month Pro; free plan","https://supabase.com/","supabase.com","Su","#3ecf8e","Backend & Database","An open-source backend with Postgres database, auth, storage and edge functions — generous free tier for prototypes.","Postgres database & APIs|Authentication & file storage|Edge functions & realtime|Free tier for 2 projects","/images/supabase.svg"),
+ ("Salesforce","Business & CRM","$25","/user/month Starter Suite","https://www.salesforce.com/","salesforce.com","Sf","#00a1e0","CRM Leader","The CRM most large sales teams standardize on — accounts, pipeline, marketing and service in one platform that scales far beyond a spreadsheet.","Sales pipeline & forecasting|Marketing email & lead scoring|Service cases & support tools|Huge app and integration ecosystem","/images/salesforce.svg"),
+ ("Kajabi","Marketing & SEO","$143","/month billed yearly Basic; $179 monthly","https://kajabi.com/","kajabi.com","Ka","#5a2d81","Courses & Coaching","Sell courses, coaching and memberships with your website, email and checkout in one account — no separate plugins to maintain.","Courses, coaching & communities|Website, funnels & checkout|Unlimited email sends on Basic|2,500 contacts on Basic","/images/kajabi.svg"),
+ ("Teachable","Marketing & SEO","$29","/month billed yearly Starter; $39 monthly","https://teachable.com/","teachable.com","Te","#1b4942","Online Courses","Turn lessons into a paid online school with checkout, student management and certificates handled for you.","Course builder & student pages|Checkout & payment handling|Quizzes and certificates|7.5% fee on Starter, 0% on Builder","/images/teachable.svg"),
+ ("ClickFunnels","Marketing & SEO","$81","/month billed yearly Launch; $97 monthly","https://www.clickfunnels.com/","clickfunnels.com","Cf","#1d4ed8","Sales Funnels","Build landing pages, order forms and follow-up emails as one funnel, aimed at turning ad clicks into buyers.","Drag-and-drop funnel builder|Order forms & upsells|Email follow-up built in|10,000 contacts on Launch","/images/clickfunnels.svg"),
+ ("Surfer SEO","Marketing & SEO","$49","/month billed yearly Discovery; $59 monthly","https://surferseo.com/","surferseo.com","Su","#0ea47a","Content SEO","Score a draft against the pages already ranking for your keyword, with term and structure suggestions as you write.","Content Editor with live score|Keyword and topic research|AI writing and humanizer tools|120 documents a year on Discovery","/images/surfer-seo.svg"),
+ ("1Password","Productivity","$3.99","/month billed yearly Individual","https://1password.com/","1password.com","1P","#1a8cff","Password Manager","Store passwords, cards and secure notes in one vault that autofills on every device, with breach alerts built in.","Unlimited passwords on all devices|Autofill in browsers and apps|Watchtower breach monitoring|Shared vaults for families and teams","/images/1password.svg"),
+ ("NordVPN","Productivity","$2.99","/month on 2-year Basic intro, billed upfront; renews $139.08/year","https://nordvpn.com/","nordvpn.com","Nv","#4687ff","VPN Privacy","Encrypt your connection on public Wi-Fi and route traffic through servers in dozens of countries, on up to 10 devices at once.","Fast servers worldwide|10 simultaneous devices|Threat Protection malware blocking|30-day money-back guarantee","/images/nordvpn.svg"),
+ ("Dropbox","Productivity","$9.99","/month billed yearly Plus 2 TB; $11.99 monthly","https://www.dropbox.com/","dropbox.com","Db","#0061ff","Cloud Storage","Sync and share files across Windows, Mac, Linux and phones, with big-file transfers and 30 days to undo mistakes.","2 TB storage on Plus|Unlimited connected devices|Transfers up to 50 GB|30-day file recovery","/images/dropbox.svg"),
+ ("Intercom","Business & CRM","$29","/seat/month billed annually Essential; Fin $0.99/outcome","https://www.intercom.com/","intercom.com","Ic","#1f8ded","Customer Messaging","Live chat, a shared support inbox and an AI agent that resolves common questions before a human has to step in.","Messenger live chat|Shared inbox & ticketing|Fin AI agent per outcome|Help center included","/images/intercom.svg"),
+ ("SurveyMonkey","Marketing & SEO","$39","/month billed annually Advantage","https://www.surveymonkey.com/","surveymonkey.com","Sm","#00bf6f","Surveys & Feedback","Run customer, employee and market surveys from ready templates, then analyze answers without a spreadsheet marathon.","Large survey template library|15,000 responses a year on Advantage|Skip logic and data exports|NPS and satisfaction tracking","/images/surveymonkey.svg"),
+ ("DocuSign","Business & CRM","$10","/month billed annually Personal; 5 envelopes/month","https://www.docusign.com/","docusign.com","Ds","#4c00ff","E-Signatures","Send contracts for legally binding e-signature and track who has opened, signed or stalled — no printing or scanning.","Legally binding e-signatures|5 envelopes a month on Personal|Signer reminders and audit trail|Templates on Standard and up","/images/docusign.svg"),
+ ("PandaDoc","Business & CRM","$19","/seat/month billed annually Starter","https://www.pandadoc.com/","pandadoc.com","Pd","#248567","Proposals & Docs","Build proposals and quotes with pricing tables, then collect the signature in the same document instead of emailing PDFs.","Proposal and quote builder|Pricing tables in documents|E-signature and tracking|Free plan for 5 documents a month","/images/pandadoc.svg"),
+ ("Xero","Business & CRM","$27","/month Early","https://www.xero.com/","xero.com","Xe","#13b5ea","Accounting","Cloud accounting with bank feeds, invoicing and reports, and unlimited users on every plan so your accountant can just log in.","Unlimited users on all plans|Bank reconciliation feeds|Invoicing and bill tracking|Reports your accountant will like","/images/xero.svg"),
+ ("Gusto","Business & CRM","$49","/month + $6/person Simple","https://gusto.com/","gusto.com","Gu","#f45d48","Payroll & HR","Run US payroll with tax filing handled for you, plus benefits, time tracking and HR paperwork in the same place.","Full-service US payroll|Automatic tax filing|Benefits and 401(k) options|Employee self-service portal","/images/gusto.svg"),
+ ("Deel","Business & CRM","$49","/contractor/month; EOR from $599/employee/month","https://www.deel.com/","deel.com","De","#15357a","Global Hiring","Hire and pay contractors or full-time employees in other countries without opening a local company first.","Contractor payments worldwide|Employer of Record in 100+ countries|Localized contracts included|Payroll and compliance handled","/images/deel.svg"),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -96,7 +135,120 @@ EDITOR = {
  "Make": (4.6, "Visual automation on a budget", "Much cheaper per run than Zapier|Visual scenario builder|Generous free plan"),
  "n8n": (4.6, "Technical teams and self-hosting", "Free self-hosted edition|Priced per execution, not per step|Unlimited users"),
  "IFTTT": (4.5, "Simple personal automations", "Cheapest paid automation|Unlimited Applets|Great for smart devices"),
+ "Obsidian": (4.7, "Private notes you own", "App is free, no account needed|Plain Markdown files|Huge plugin library"),
+ "Tally": (4.6, "Forms, waitlists & surveys", "Unlimited forms and submissions free|Logic and file uploads included|Simple to build"),
+ "Cal.com": (4.6, "Solo scheduling & bookings", "Unlimited event types free|Payments built in|Open source"),
+ "Brevo": (4.6, "Email lists on a budget", "300 free emails a day|Priced by sends, not contacts|SMS and CRM included"),
+ "ElevenLabs": (4.7, "Voiceovers & narration", "Very natural AI voices|Cheap $6 commercial plan|Strong dubbing tools"),
+ "Leonardo AI": (4.6, "AI images & concept art", "Daily free tokens|Many models in one place|Private paid generations"),
+ "Runway": (4.6, "AI video creation", "Leading AI video models|Camera and motion controls|4K upscaling on Standard"),
+ "Descript": (4.6, "Podcasts & talking-head video", "Edit video like a document|Fast transcription|Captions in minutes"),
+ "Otter.ai": (4.6, "Meeting transcripts & notes", "Generous 300 free minutes|Joins your calls for you|Searchable history"),
+ "Loom": (4.7, "Async updates & walkthroughs", "Fastest way to explain on video|Free plan to start|Transcripts included"),
+ "Kit": (4.6, "Creators & newsletters", "Free to 10,000 subscribers|Sell products in the same account|Simple forms and pages"),
+ "ActiveCampaign": (4.6, "Serious email automation", "Deepest automations in its class|Recipes for common flows|Strong ecommerce triggers"),
+ "Webflow": (4.7, "Professional marketing sites", "Designer-grade control|Clean, fast hosting|Powerful CMS on Premium"),
+ "Framer": (4.6, "Portfolios & landing pages", "Fast to design and publish|Generous free plan|Built-in CMS and hosting"),
+ "Zoho CRM": (4.5, "Small sales teams on a budget", "Free for 3 users|Fair per-user pricing|Part of the Zoho suite"),
+ "Freshdesk": (4.6, "Small support teams", "Solid ticketing at a fair price|Knowledge base included|AI agent sessions available"),
+ "Microsoft 365": (4.7, "Teams that live in Office files", "Word, Excel & Outlook included|1 TB storage per user|Teams meetings built in"),
+ "Supabase": (4.7, "App backends & prototypes", "Real Postgres, not a toy database|Auth and storage included|Generous free tier"),
+ "Salesforce": (4.7, "Sales teams that will scale", "The CRM standard for large teams|Deep reporting and forecasting|Huge integration ecosystem"),
+ "Kajabi": (4.6, "Course creators & coaches", "Everything in one account|No transaction fee on sales|Strong community features"),
+ "Teachable": (4.5, "First online courses", "Simple course setup|Checkout handled for you|Certificates included"),
+ "ClickFunnels": (4.5, "Funnels & paid traffic", "Funnel, checkout and email together|Proven templates|Upsells built in"),
+ "Surfer SEO": (4.6, "Content teams chasing rankings", "Clear live content score|Practical term suggestions|AI search tracking on higher plans"),
+ "1Password": (4.8, "Passwords for people & teams", "Polished apps everywhere|Breach monitoring included|Shared vaults done well"),
+ "NordVPN": (4.6, "Privacy on public Wi-Fi", "Fast, reliable servers|10 devices at once|Clear renewal pricing to check"),
+ "Dropbox": (4.6, "File sync & big transfers", "Sync that just works|50 GB transfers on Plus|Works on Linux too"),
+ "Intercom": (4.6, "Support with AI deflection", "Best-in-class live chat|Fin resolves routine questions|Clean shared inbox"),
+ "SurveyMonkey": (4.5, "Customer & employee surveys", "Templates for every survey type|Solid analysis tools|Recognized, trusted brand"),
+ "DocuSign": (4.6, "Contracts & signatures", "Signers trust the name|Clear audit trail|Reminders reduce chasing"),
+ "PandaDoc": (4.6, "Proposals that close", "Pricing tables in the document|Signature in the same flow|Free plan to test"),
+ "Xero": (4.6, "Small business accounting", "Unlimited users included|Clean bank reconciliation|Accountants know it well"),
+ "Gusto": (4.7, "US payroll without headaches", "Tax filing handled for you|Benefits in the same account|Employees manage their own details"),
+ "Deel": (4.6, "Hiring across borders", "No local entity needed for EOR|Contractors paid in local currency|Compliance handled by Deel"),
 }
+
+# Free plan / free trial terms, checked December 2026 against vendor pricing pages and
+# current pricing guides. Labelled honestly: a free plan never expires; a trial does.
+# Midjourney and Hostinger have neither, so they are deliberately absent.
+FREE = {
+ "ChatGPT Plus": ("Free Plan","Free ChatGPT plan with everyday text chats and web search; uploads, images and voice are limited. Plus adds higher limits."),
+ "Jasper AI": ("Free Trial","7-day free trial of the paid plan; no permanent free plan."),
+ "Notion": ("Free Plan","Free for solo use with unlimited blocks, 5 MB file uploads and 7-day page history. Team workspaces hit a block limit."),
+ "Todoist": ("Free Plan","Free Beginner plan with 5 personal projects and 3 filter views."),
+ "Slack": ("Free Plan","Free plan keeps 90 days of message history and up to 10 apps."),
+ "Semrush": ("Free Trial","Limited free reports, plus a 7-day trial of paid plans (card required)."),
+ "HubSpot": ("Free Plan","Free CRM for up to 2 users and 1,000 contacts, with 2,000 marketing emails a month."),
+ "Systeme.io": ("Free Plan","Free plan with 2,000 contacts, 3 sales funnels, 1 course (up to 500 students) and unlimited email sends; no card required. Paid Startup is $17/month, Webinar $47/month and Unlimited $97/month."),
+ "Canva Pro": ("Free Plan","Free Canva plan with templates and 5 GB storage; Pro adds premium assets, Brand Kit and more AI."),
+ "Adobe Creative Cloud": ("Free Trial","7-day free trial; card required and billing starts unless you cancel."),
+ "Figma": ("Free Plan","Free Starter plan with unlimited drafts and limited AI credits; team files are limited."),
+ "Zoom Workplace": ("Free Plan","Free Basic plan: meetings up to 40 minutes with up to 100 participants."),
+ "Shopify": ("Free Trial","3-day free trial with no card required, then a promotional $1/month offer on selected plans."),
+ "GitHub Copilot": ("Free Plan","Copilot Free with 2,000 code completions a month and limited chat; no card required."),
+ "Grammarly": ("Free Plan","Free spelling and grammar checks, tone feedback and 100 AI prompts a month."),
+ "Monday.com": ("Free Plan","Free plan for up to 2 seats and 3 boards."),
+ "Asana": ("Free Plan","Free Personal plan for up to 2 users with unlimited tasks and projects."),
+ "ClickUp": ("Free Plan","Free Forever plan with unlimited members and tasks; storage is capped at 60 MB."),
+ "Mailchimp": ("Free Plan","Free plan for 250 contacts and 500 email sends a month."),
+ "Ahrefs": ("Free Plan","Ahrefs Free account for websites you verify you own; competitor research needs a paid plan."),
+ "Buffer": ("Free Plan","Free plan for 3 social channels with 10 scheduled posts per channel."),
+ "Wix": ("Free Plan","Free website on a Wix subdomain with Wix branding; a custom domain needs a paid plan."),
+ "Squarespace": ("Free Trial","14-day free trial, no credit card required; no permanent free plan."),
+ "Zendesk": ("Free Trial","14-day free trial, no card required."),
+ "FreshBooks": ("Free Trial","30-day free trial, no card required."),
+ "QuickBooks Online": ("Free Trial","30-day free trial. A very limited US free plan (1 user, 2 invoices a month) may also be available."),
+ "Zapier": ("Free Plan","Free plan with 100 tasks a month on two-step Zaps."),
+ "Airtable": ("Free Plan","Free plan with 1,000 records per base and up to 5 editors."),
+ "Claude": ("Free Plan","Free plan with web search and up to 5 Projects; usage is capped in 5-hour and weekly windows."),
+ "Perplexity": ("Free Plan","Free basic searches with citations, plus 3 Pro Searches a day."),
+ "Trello": ("Free Plan","Free plan with up to 10 boards and 10 collaborators per Workspace."),
+ "Calendly": ("Free Plan","Free plan with 1 event type and 1 calendar connection."),
+ "Typeform": ("Free Plan","Free plan with unlimited forms but only 10 responses a month."),
+ "Miro": ("Free Plan","Free plan with 3 editable boards and unlimited team members."),
+ "Google Workspace": ("Free Trial","14-day free trial; card required and billing starts unless you cancel."),
+ "Pipedrive": ("Free Trial","14-day free trial, no credit card required."),
+ "Linear": ("Free Plan","Free plan with unlimited members, 2 teams and 250 issues."),
+ "Vercel": ("Free Plan","Free Hobby plan for personal, non-commercial projects; commercial use needs Pro."),
+ "Make": ("Free Plan","Free plan with 1,000 credits a month."),
+ "n8n": ("Free Plan","Free self-hosted Community Edition (you run the server); n8n Cloud has a 14-day trial."),
+ "IFTTT": ("Free Plan","Free plan with 1,000 credits a month and unlimited Applets; checks run hourly."),
+ "Obsidian": ("Free Plan","The app is free for personal and commercial use; optional Sync is $4/user/month billed annually."),
+ "Tally": ("Free Plan","Free plan with unlimited forms and submissions under fair use."),
+ "Cal.com": ("Free Plan","Free for one user with unlimited event types, calendars and bookings."),
+ "Brevo": ("Free Plan","Free plan sends up to 300 emails a day."),
+ "ElevenLabs": ("Free Plan","Free plan with 10,000 credits a month (about 10 minutes of speech) and no commercial license. Starter at $6/month adds the commercial license."),
+ "Leonardo AI": ("Free Plan","Free plan with 150 fast tokens a day that reset daily; free creations are public. Essential is $12/month."),
+ "Runway": ("Free Plan","Free plan with 125 one-time credits that do not refill, watermarked exports and 5 GB storage. Standard is $12/month billed annually."),
+ "Descript": ("Free Plan","Free plan with 60 media minutes a month, 100 one-time AI credits and watermarked 720p exports. Hobbyist is $16/person/month billed annually."),
+ "Otter.ai": ("Free Plan","Free Basic plan with 300 transcription minutes a month and a 30-minute cap per conversation. Pro is $8.33/user/month billed annually."),
+ "Loom": ("Free Plan","Free Starter plan with 25 videos per person, 5 minutes per recording and up to 720p. Business is $15/user/month billed annually ($18 monthly)."),
+ "Kit": ("Free Plan","Free plan for up to 10,000 subscribers with unlimited broadcasts, but no automations or sequences and Kit branding stays. Creator starts at $39/month."),
+ "ActiveCampaign": ("Free Trial","14-day free trial, no credit card required; there is no permanent free plan. Starter is $15/month billed yearly for 1,000 contacts."),
+ "Webflow": ("Free Plan","Free Starter site on a webflow.io address with 2 static pages and 50 form submissions. Basic with a custom domain is $15/month billed yearly."),
+ "Framer": ("Free Plan","Free plan on a Framer subdomain with a Made in Framer banner. Basic with a custom domain is $10/month billed yearly."),
+ "Zoho CRM": ("Free Plan","Free edition for up to 3 users with 5,000 records and one pipeline; no mass email. Standard is $14/user/month billed annually."),
+ "Freshdesk": ("Free Trial","14-day trial of the Enterprise plan, plus a 6-month Free Program for up to 2 agents — there is no permanent free plan. Growth is $19/agent/month billed annually."),
+ "Microsoft 365": ("Free Trial","One-month free trial of the Business plans for up to 25 users; a card is required and it becomes paid unless you cancel. Business Basic is $7/user/month billed annually."),
+ "Supabase": ("Free Plan","Free plan with 2 active projects, a 500 MB database per project and 50,000 monthly active users; projects pause after a week idle. Pro is $25/month."),
+ "Salesforce": ("Free Plan","Free Suite for up to 2 users; Starter Suite is $25/user/month with a free trial."),
+ "Kajabi": ("Free Trial","14-day free trial; no permanent free plan. Basic is $143/month billed yearly."),
+ "Teachable": ("Free Trial","7-day free trial; no permanent free plan. Starter is $29/month billed yearly plus a 7.5% transaction fee."),
+ "ClickFunnels": ("Free Trial","Free trial available; no permanent free plan. Launch is $81/month billed yearly."),
+ "Surfer SEO": ("Free Trial","7-day trial of the Pro plan for new accounts; Discovery is $49/month billed yearly."),
+ "1Password": ("Free Trial","14-day free trial; no permanent free plan. Individual is $3.99/month billed yearly."),
+ "Dropbox": ("Free Plan","Free Basic plan with 2 GB storage on up to 3 devices. Plus with 2 TB is $9.99/month billed yearly."),
+ "Intercom": ("Free Trial","14-day free trial; Essential is $29/seat/month billed annually, plus $0.99 per Fin AI outcome."),
+ "SurveyMonkey": ("Free Plan","Free Basic plan with 10 questions per survey. Advantage is $39/month billed annually."),
+ "DocuSign": ("Free Trial","30-day free trial; Personal is $10/month billed annually with 5 envelopes a month."),
+ "PandaDoc": ("Free Plan","Free plan with 5 documents a month. Starter is $19/seat/month billed annually."),
+ "Xero": ("Free Trial","30-day free trial; Early is $27/month with unlimited users."),
+}
+def free_info(name):
+    return FREE.get(name)
+
 def stars(r):
     full = int(round(r))
     return "★"*full + "☆"*(5-full)
@@ -144,32 +296,36 @@ def itemlist(name, items):
 
 CSS = open(os.path.join(OUT,"_style.css")).read() if os.path.exists(os.path.join(OUT,"_style.css")) else ""
 
-def card(p):
+def card(p, show_terms=True, compact=False):
     name,cat,price,note,url,dom,mono,color,tag,desc,feats,img = p
     fl = "".join(f"<li>{f}</li>" for f in feats.split("|"))
     rating,bestfor,pros = EDITOR[name]
     pl = "".join(f"<li>{x}</li>" for x in pros.split("|"))
+    fi = free_info(name)
+    free_badge = f'<span class="free-badge">{fi[0]}</span>' if fi else ""
+    free_terms = f'<p class="free-terms">{fi[1]}</p>' if fi and show_terms else ""
+    try_label = "Try Now Free →" if fi and fi[0]=="Free Plan" else "Start Free Trial →"
+    primary = (f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{try_label}</a>' if fi else f'<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>')
     return f'''<article class="card" data-cat="{cat}">
-      <div class="product-img"><img class="product-pic" src="{img}" alt="{name}" width="92" height="92" loading="lazy" decoding="async">
-      <span class="badge">{tag}</span></div>
-      <h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat"><a href="/category/{CAT_SLUG[cat]}">{cat}</a></p>
+      <div class="product-img"><img src="{img}" alt="{name}" loading="lazy">{free_badge}</div>
+      <h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p>
       <div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor's rating</span></div>
-      <p class="bestfor">Best for: <b>{bestfor}</b></p>
-      <p class="desc">{desc}</p>
-      <div class="pros"><strong>Pros</strong><ul>{pl}</ul></div>
-      <p class="feats-title">Key features</p>
-      <ul class="feats">{fl}</ul>
+      {"" if compact else f'<p class="bestfor">Best for: <b>{bestfor}</b></p>'}
+      {f'<p class="desc">{desc}</p>' if show_terms or not compact else ""}
+      {f'<div class="pros"><strong>Pros</strong><ul>{pl}</ul></div>' if show_terms and not compact else ""}
+      {"" if compact else f'<p class="feats-title">Key features</p><ul class="feats">{fl}</ul>'}
       <div class="price"><strong>From {price}</strong><span>{note}</span></div>
-      <p class="price-note">Starting price.</p>
-      <a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}" data-category="{cat}">Buy Now →</a>
+      {free_terms}
+      {primary}
+      <div class=ca><button data-f={product_slug(p)}>♡</button><button data-c={product_slug(p)}>⇄</button></div>
       <a class="btn ghost" href="/product/{product_slug(p)}">View Details</a>
-      <a class="btn ghost" href="{url}" target="_blank" rel="nofollow noopener" data-track="official-site" data-product="{name}" data-category="{cat}">Visit Official Site</a>
+      {"" if fi else f'<a class="btn ghost" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="official-site" data-product="{name}">Visit Official Site</a>'}
     </article>'''
 
 def nav(active=""):
-    links = [("Home","/"),("Blog","/blog"),("About Us","/about"),("Contact Us","/contact"),("Affiliate Disclosure","/affiliate-disclosure")]
-    items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}</a>' for t,h in links)
-    return f'''<header><div class="topbar">43 SaaS &amp; AI tools, compared side by side • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    links = [("Home","/"),("Free Tools","/free-tools"),("Compare","/compare"),("Tool Finder","/tool-finder"),("Blog","/blog"),("Saved ♥","/saved"),("About Us","/about"),("Contact Us","/contact")]
+    items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}{'<span id="fav-count" style="display:none"></span>' if h=="/saved" else ""}</a>' for t,h in links)
+    return f'''<header><div class="topbar">{len(PRODUCTS)} SaaS &amp; AI tools, compared side by side • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
@@ -177,28 +333,32 @@ def footer():
     return '''<footer><div class="wrap foot">
     <div><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <p>We compare SaaS and AI tools on price and features, then link you straight to the seller.</p></div>
-    <div><h4>Shop</h4><a href="/category/ai-tools">AI Tools</a><a href="/category/productivity">Productivity</a><a href="/category/marketing-seo">Marketing &amp; SEO</a><a href="/category/design">Design</a><a href="/category/business-crm">Business &amp; CRM</a><a href="/category/developer-tools">Developer Tools</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
+    <div><h4>Shop</h4><a href="/category/ai-tools">AI Tools</a><a href="/category/productivity">Productivity</a><a href="/category/marketing-seo">Marketing &amp; SEO</a><a href="/category/design">Design</a><a href="/category/business-crm">Business &amp; CRM</a><a href="/category/developer-tools">Developer Tools</a><a href="/free-tools">Free Tools &amp; Trials</a><a href="/compare">Compare Tools</a><a href="/tool-finder">Tool Finder Quiz</a><a href="/saved">Saved Tools ♥</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
     <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
     <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
-def page(title, desc, body, active="", schema=None):
+def page(title, desc, body, active="", schema=None, product_slug_attr=""):
+    body_attr=f' data-product="{product_slug_attr}"' if product_slug_attr else ""
     canonical = "/" if active in ("", "index.html") else "/" + active[:-5]
     schema_html = ""
     if schema:
         objs = schema if isinstance(schema, list) else [schema]
         schema_html = "".join('<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + '</script>' for o in objs)
     html = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{GA_SNIPPET}
 <title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
 <meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261214" as="style"><link rel="stylesheet" href="/style.min.css?v=20261214">
+<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261214e" as="style"><link rel="stylesheet" href="/style.min.css?v=20261214e">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/favicon.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
-{schema_html}</head><body>{nav(active)}{body}{footer()}
-<script src="/app.js?v=20261214" defer></script></body></html>'''
+{schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
+<div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>
+<button id="to-top" aria-label="Back to top">↑</button><div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js?v=20261214e" defer></script></body></html>'''
     html=re.sub(r'<img class="post-inline-img"([^>]*?)>',r'<img class="post-inline-img" width="88" height="88" decoding="async"\1>',html)
     html=re.sub(r'(<img[^>]*loading="lazy")(?![^>]*decoding)',r'\1 decoding="async"',html)
     return re.sub(r'>\s+<','><',html).strip()
@@ -206,26 +366,36 @@ def page(title, desc, body, active="", schema=None):
 # --- homepage ---
 featured = [PRODUCTS[0],PRODUCTS[3],PRODUCTS[6],PRODUCTS[9]]
 popular = [PRODUCTS[1],PRODUCTS[4],PRODUCTS[7],PRODUCTS[10],PRODUCTS[13],PRODUCTS[14]]
+_by_name = {p[0]: p for p in PRODUCTS}
+try_now = [_by_name[n] for n in ["HubSpot","ClickUp","Canva Pro","ChatGPT Plus","Systeme.io","Obsidian"]]  # Systeme.io = first active affiliate link
+def try_card(p):
+    name,cat,price,note,url,dom,mono,color,tag,desc,feats,img=p
+    fi=free_info(name); rating,bestfor,pros=EDITOR[name]
+    return f'<article class="card"><div class="product-img"><img src="{img}" alt="{name}" loading="lazy"><span class="free-badge">{fi[0]}</span></div><h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p><div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor\'s rating</span></div><p class="desc">{desc}</p><p class="free-terms"><strong>{fi[0]}:</strong> {fi[1]}</p><a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">Try Now Free \u2192</a><div class=ca><button data-f={product_slug(p)}>♡</button><button data-c={product_slug(p)}>⇄</button></div><a class="btn ghost" href="/product/{product_slug(p)}">View Details</a></article>'
 chips = "".join(f'<button class="chip{" on" if c=="All" else ""}" data-c="{c}" onclick="filterCat(\'{c}\')">{c}</button>' for c in ["All"]+CATS)
 CAT_IMG = {"AI Tools":"/images/openai.svg","Productivity":"/images/notion.svg","Marketing & SEO":"/images/semrush.svg","Design":"/images/canva.svg","Business & CRM":"/images/hubspot.svg","Developer Tools":"/images/github.svg"}
 CAT_GUIDE = {"AI Tools": ("/blog/best-ai-tools-small-business-2026", "best AI tools for small business"), "Productivity": ("/blog/best-project-management-tools-compared", "best project management tools"), "Marketing & SEO": ("/blog/best-seo-tools-beginners", "best SEO tools for beginners"), "Design": ("/blog/best-design-tools-non-designers", "best design tools for non-designers"), "Business & CRM": ("/blog/best-crm-software-small-business", "best CRM software for small business"), "Developer Tools": ("/blog", "SaaSChoice blog")}
 cat_cards = "".join(f'''<div class="cat-card"><a href="/category/{CAT_SLUG[c]}"><img class="cat-img" src="{CAT_IMG[c]}" alt="{c} category image" width="52" height="52" loading="lazy" decoding="async"><h3>{c}</h3></a><p>{CAT_DESC[c]}</p><p class="cat-guide">Guide: <a href="{CAT_GUIDE[c][0]}"><strong>{CAT_GUIDE[c][1]}</strong></a></p><a href="/category/{CAT_SLUG[c]}"><span>{sum(1 for p in PRODUCTS if p[1]==c)} products →</span></a></div>''' for c in CATS)
 home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pill">✦ SaaS and AI tools, compared without the sales pitch</span>
-<h1>Find the best <u>software</u> for your business.</h1><p>Pricing pages are confusing on purpose. We line up 43 tools with their starting prices, what they're good at, and where they fall short — then send you to the official seller to buy.</p>
-<div class="search-box"><input id="search" type="search" placeholder="Search software — try \'Notion\', \'AI writing\' or \'SEO\'…" aria-label="Search software"><button onclick="doSearch()">Search</button></div>
+<h1>Find the best <u>software</u> for your business.</h1><p>Pricing pages are confusing on purpose. We line up {len(PRODUCTS)} tools with their starting prices, what they're good at, and where they fall short — then send you to the official seller to buy.</p>
+<div class="search-wrap"><div class="search-box"><input id="search" type="search" placeholder="Search software — try \'Notion\', \'AI writing\' or \'SEO\'…" aria-label="Search software" autocomplete="off"><button onclick="doSearch()">Search</button></div><div id="suggest" role="listbox" aria-label="Search suggestions"></div></div>
 <div class="popular-searches">Popular: <button onclick="quickSearch('AI')">AI Tools</button><button onclick="quickSearch('Notion')">Notion</button><button onclick="quickSearch('Canva')">Canva</button><button onclick="quickSearch('SEO')">SEO</button><button onclick="quickSearch('CRM')">CRM</button></div>
 <div class="hero-cta"><a class="btn big" href="#products">Browse All Products →</a><a class="btn big light" href="#categories">Explore Categories</a></div>
-<div class="stats"><div><strong>43</strong><span>curated products</span></div><div><strong>6</strong><span>categories</span></div><div><strong>100%</strong><span>official sellers</span></div></div></div>
+<div class="stats"><div><strong data-count="{len(PRODUCTS)}">{len(PRODUCTS)}</strong><span>curated products</span></div><div><strong data-count="{len(FREE)}">{len(FREE)}</strong><span>free plans &amp; trials</span></div><div><strong data-count="100" data-suffix="%">100%</strong><span>official sellers</span></div></div></div>
 <div class="hero-card"><img class="hero-pic" src="/images/openai.svg" alt="ChatGPT Plus product image" width="68" height="68" fetchpriority="high" decoding="async"><h3>⭐ Editor's Pick</h3><p class="hp-name">ChatGPT Plus</p><p>AI writing, coding &amp; research — from $20/month.</p><a class="btn buy" href="https://openai.com/chatgpt/" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="ChatGPT Plus" data-category="AI Tools" data-price="$20/month">Buy Now →</a><p class="hp-note">Also loved: Notion, Canva Pro &amp; Semrush.</p></div></div></section>
+<div class="marquee" aria-label="Popular tools"><div class="marquee-track"><span>✦ <b>ChatGPT</b> &nbsp; ✦ Notion &nbsp; ✦ <b>Canva</b> &nbsp; ✦ HubSpot &nbsp; ✦ <b>ClickUp</b> &nbsp; ✦ Semrush &nbsp; ✦ <b>Zapier</b> &nbsp; ✦ Shopify &nbsp; ✦ <b>Grammarly</b> &nbsp; ✦ Monday.com</span><span aria-hidden="true">✦ <b>ChatGPT</b> &nbsp; ✦ Notion &nbsp; ✦ <b>Canva</b> &nbsp; ✦ HubSpot &nbsp; ✦ <b>ClickUp</b> &nbsp; ✦ Semrush &nbsp; ✦ <b>Zapier</b> &nbsp; ✦ Shopify &nbsp; ✦ <b>Grammarly</b> &nbsp; ✦ Monday.com</span></div></div>
 <section class="hero-trust"><div class="wrap">✓ Prices checked December 2026 &nbsp;•&nbsp; Ratings are our editors' opinion, labeled as such &nbsp;•&nbsp; <a href="/affiliate-disclosure"><strong>How we earn commission</strong></a></div></section>
+<section class="wrap"><div class="engage"><h2>Not sure which tool fits?</h2><p class="sub">Answer three quick questions and get a shortlist matched to your category, budget and team size — or put any two or three tools side by side on price, rating and free options.</p><div class="hero-cta"><a class="btn big" href="/tool-finder">Take the 30-second Tool Finder →</a><a class="btn big light" href="/compare">Compare Tools ⇄</a><a class="btn big light" href="/saved">My Saved Tools ♥</a></div></div></section>
+<section class="wrap" id="recent" style="display:none"><h2>Recently viewed</h2><p class="sub">Pick up where you left off.</p><div class="grid" id="recent-grid"></div></section>
 <section class="wrap" id="categories"><h2>Shop by category</h2><p class="sub">Pick a category to see full comparisons, or filter the list below.</p><div class="cats">{cat_cards}</div></section>
-<section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Four tools we'd shortlist first for most small teams.</p><div class="grid">{''.join(card(p) for p in featured)}</div></section>
-<section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">Frequently compared by our readers.</p><div class="grid">{''.join(card(p) for p in popular)}</div></section>
-<section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category, or open a product page for alternatives and FAQs. Prices can change, so confirm on the seller's site.</p><div class="chips">{chips}</div><div class="grid">{''.join(card(p) for p in PRODUCTS)}</div><p class="no-results" id="no-results">No products match your search — try a different keyword or category.</p></section>
-<section class="wrap" id="latest-posts"><h2>📝 Latest from the blog</h2><p class="sub">Guides written for people buying software, not for other marketers.</p><div class="blog-grid">
-<a class="post-card" href="/blog/zapier-alternatives"><img src="/images/make.svg" alt="Best Zapier alternatives in 2026"><div><span class="post-cat">Developer Tools</span><h3><strong>Best Zapier Alternatives in 2026</strong></h3><p>Make, n8n, IFTTT and native automations compared — which one cuts your automation bill without breaking your workflows?</p><span class="post-meta">12 Dec 2026 • 7 min read</span></div></a>
-<a class="post-card" href="/blog/hubspot-alternatives-small-business"><img src="/images/pipedrive.svg" alt="Best HubSpot alternatives for small business"><div><span class="post-cat">Business &amp; CRM</span><h3><strong>Best HubSpot Alternatives for Small Business in 2026</strong></h3><p>HubSpot is excellent, but its paid tiers climb fast. Six alternatives worth a look, depending on whether you need sales, email, projects or support.</p><span class="post-meta">11 Dec 2026 • 7 min read</span></div></a>
-<a class="post-card" href="/blog/notion-vs-obsidian"><img src="/images/obsidian.svg" alt="Notion vs Obsidian comparison"><div><span class="post-cat">Productivity</span><h3><strong>Notion vs Obsidian: Which Notes App Wins in 2026?</strong></h3><p>Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose without paying for the wrong one.</p><span class="post-meta">11 Dec 2026 • 7 min read</span></div></a>
+<section class="wrap" id="free-tools"><h2>🆓 Try now — free plans &amp; trials</h2><p class="sub">Start without paying. We label each one honestly: a free plan does not expire, a trial does — and we show the limit that matters before you click.</p><div class="grid">{''.join(try_card(p) for p in try_now)}</div><p style="text-align:center;margin-top:22px"><a class="btn big" href="/free-tools">See All {len(FREE)} Free Tools &amp; Trials →</a></p></section>
+<section class="wrap" id="featured"><h2>✦ Featured products</h2><p class="sub">Four tools we'd shortlist first for most small teams.</p><div class="grid">{''.join(card(p,False,True) for p in featured)}</div></section>
+<section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">Frequently compared by our readers.</p><div class="grid">{''.join(card(p,False,True) for p in popular)}</div></section>
+<section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category, or open a product page for alternatives and FAQs. Prices can change, so confirm on the seller's site.</p><div class="chips">{chips}</div><p class="sub" id="result-count" aria-live="polite"></p><div class="grid">{''.join(card(p,False,True) for p in PRODUCTS)}</div><p class="no-results" id="no-results">No products match your search — try a different keyword or category.</p></section>
+<section class="wrap" id="latest-posts"><h2>📝 Popular guides from the blog</h2><p class="sub">Guides written for people buying software, not for other marketers.</p><div class="blog-grid">
+<a class="post-card" href="/blog/slack-vs-teams"><img src="/images/slack.svg" alt="Microsoft Teams vs Slack comparison"><div><span class="post-cat">Productivity</span><h3><strong>Microsoft Teams vs Slack: Which Is Better in 2026?</strong></h3><p>Teams Essentials $4 vs Slack Pro $7.25 per user/month — free plans, meetings and apps compared.</p><span class="post-meta">10 Dec 2026 • 8 min read</span></div></a>
+<a class="post-card" href="/blog/trello-vs-asana"><img src="/images/trello.svg" alt="Trello vs Asana comparison"><div><span class="post-cat">Productivity</span><h3><strong>Trello vs Asana (2026): Pricing, Free Plans &amp; Verdict</strong></h3><p>Trello Standard $5 vs Asana Starter $10.99 — boards, timelines and free-plan limits.</p><span class="post-meta">13 Dec 2026 • 7 min read</span></div></a>
+<a class="post-card" href="/blog/clickup-vs-asana"><img src="/images/clickup-vs-asana.svg" alt="ClickUp vs Asana comparison"><div><span class="post-cat">Productivity</span><h3><strong>ClickUp vs Asana: Which Fits Your Team in 2026?</strong></h3><p>Core $9 vs Starter $10.99 pricing, free-plan limits and automations compared.</p><span class="post-meta">14 Dec 2026 • 7 min read</span></div></a>
 </div><p style="text-align:center;margin-top:22px"><a class="btn big" href="/blog">Read All Blog Posts →</a></p></section>
 <section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><p class="sub">Not sure where to start? Read our <a href="/blog"><strong>SaaSChoice blog</strong></a> — practical guides like the <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business</strong></a> and the <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> — or learn more on our <a href="/about"><strong>About Us</strong></a> page.</p><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Prices, labeled</h3><p>Every price says 'from' because plans differ. We show the starting point, not a teaser discount.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
 open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS, AI Tools & Digital Products — Compare & Buy","Compare the best SaaS, AI tools and digital products — ChatGPT, Notion, Canva, Semrush, HubSpot and more. Buy from official sellers.",home,"index.html",schema=[breadcrumb([("Home","/")])]))
@@ -249,9 +419,9 @@ contact = '''<h1>Contact Us</h1><p>Questions, feedback or a product you'd like u
 <p>You can also reach us by email: <a href="mailto:hello@saaschoice.shop">hello@saaschoice.shop</a></p>'''
 open(os.path.join(OUT,"contact.html"),"w").write(simple("Contact Us","Contact SaaSChoice.shop — questions, feedback and product suggestions.",contact,"contact.html"))
 
-privacy = '''<h1>Privacy Policy</h1><p><em>Last updated: 10 December 2026.</em></p>
+privacy = '''<h1>Privacy Policy</h1><p><em>Last updated: 14 December 2026.</em></p>
 <h2>What we collect</h2><p>We do not run user accounts and we do not sell software, so we do not collect payment details. If you use our contact form, we receive the name, email and message you send, and use them only to reply to you.</p>
-<h2>Cookies &amp; analytics</h2><p>We may use privacy-friendly analytics and advertising cookies (for example Google AdSense) to understand which pages are popular and to show relevant ads. You can disable cookies in your browser settings at any time.</p>
+<h2>Cookies &amp; analytics</h2><p>We use Google Analytics 4 to understand how people use this site: which pages they visit, roughly where visitors come from, what device and browser they use, and which Buy Now or Try Now buttons they click. Google Analytics sets cookies (such as _ga) to tell visits apart. It does not give us your name, email address or payment details, and we do not use it to identify you personally.</p><p>You can block or delete cookies in your browser settings at any time, or use Google\'s <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="nofollow noopener">Analytics opt-out add-on</a>. The site works the same either way. If we add advertising (for example Google AdSense) later, we will update this page first.</p>
 <h2>Third-party links</h2><p>Buy Now buttons link to official seller websites. Those sites have their own privacy policies and are not covered by this policy. We recommend reading their policies before you buy.</p>
 <h2>Your rights</h2><p>You may ask us to delete any message you sent us by emailing hello@saaschoice.shop. We will never sell your personal information.</p>
 <h2>Related</h2><p>See also: our <a href="/blog"><strong>SaaSChoice blog</strong></a>, our <a href="/about"><strong>About Us</strong></a> page, and <a href="/contact"><strong>contact us</strong></a> if you have a question.</p>
@@ -267,27 +437,49 @@ terms = '''<h1>Terms &amp; Conditions</h1><p><em>Last updated: 10 December 2026.
 <h2>Changes</h2><p>We may update these terms at any time. Continued use of the site after a change means you accept the new terms.</p>'''
 open(os.path.join(OUT,"terms.html"),"w").write(simple("Terms & Conditions","Terms & Conditions for SaaSChoice.shop.",terms,"terms.html"))
 
-aff = '''<h1>Affiliate Disclosure</h1><p><em>Last updated: 10 December 2026.</em></p>
+aff = '''<h1>Affiliate Disclosure</h1><p><em>Last updated: 14 December 2026.</em></p>
 <p>SaaSChoice.shop is a participant in affiliate marketing programmes. When you click a <strong>Buy Now</strong> button and make a purchase on the official seller's website, we may earn a commission — at <strong>no extra cost to you</strong>.</p>
-<p>Our affiliate relationships do not influence which products we list or how we describe them. We only list products from established, reputable companies, and we label prices as starting prices. Some Buy Now links currently point directly to the official product site while our affiliate programme enrolments are being set up; affiliate tracking IDs will be added to those links as each programme approves us, without changing your price.</p>
+<p>Our affiliate relationships do not influence which products we list or how we describe them. We only list products from established, reputable companies, and we label prices as starting prices. Systeme.io links on this site are active affiliate links. Some other Buy Now links currently point directly to the official product site while our affiliate programme enrolments are being reviewed; affiliate tracking IDs will be added to those links as each programme approves us, without changing your price.</p>
 <p>Thank you for supporting the site by using our links — it helps us keep the comparisons free for everyone.</p>
 <p>Related: read our <a href="/blog"><strong>SaaSChoice blog</strong></a>, learn more on our <a href="/about"><strong>About Us</strong></a> page, or <a href="/contact"><strong>contact us</strong></a>.</p>'''
 open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate Disclosure","Affiliate Disclosure for SaaSChoice.shop — how we earn commission.",aff,"affiliate-disclosure.html"))
 
 
+PRODUCT_GUIDES = {
+ "Slack": ' Deciding between chat tools? Read <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a> and <a href="/blog/slack-alternatives"><strong>best Slack alternatives</strong></a>.',
+ "Microsoft 365": ' Teams is included here — see <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a> before you commit.',
+ "Google Workspace": ' If chat is the deciding factor, compare <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a> first.',
+ "Zoom Workplace": ' Comparing meeting tools? See <a href="/blog/zoom-alternatives"><strong>best Zoom alternatives</strong></a> and <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a>.',
+ "Trello": ' Boards or structure? Read <a href="/blog/trello-vs-asana"><strong>Trello vs Asana</strong></a> for pricing and free-plan limits.',
+ "Asana": ' Compare it properly in <a href="/blog/trello-vs-asana"><strong>Trello vs Asana</strong></a>, <a href="/blog/monday-vs-asana"><strong>Monday vs Asana</strong></a> and <a href="/blog/clickup-vs-asana"><strong>ClickUp vs Asana</strong></a>.',
+ "Monday.com": ' See how it stacks up in <a href="/blog/monday-vs-asana"><strong>Monday vs Asana</strong></a> before buying seats.',
+ "ClickUp": ' Read <a href="/blog/clickup-vs-asana"><strong>ClickUp vs Asana</strong></a> and <a href="/blog/asana-alternatives"><strong>best Asana alternatives</strong></a> first.',
+ "Notion": ' Compare notes and project tools in <a href="/blog/notion-alternatives"><strong>free Notion alternatives</strong></a> and <a href="/blog/trello-vs-asana"><strong>Trello vs Asana</strong></a>.',
+ "Todoist": ' For team projects, see <a href="/blog/trello-vs-asana"><strong>Trello vs Asana</strong></a> and <a href="/blog/best-project-management-tools-compared"><strong>best project management tools</strong></a>.',
+ "Loom": ' Pair async video with the right chat tool — see <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a>.',
+ "Otter.ai": ' Meeting notes work best with a clear meeting tool — compare <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a>.',
+ "Salesforce": ' Weighing CRM options? Start with <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a>.',
+ "HubSpot": ' See the wider shortlist in <a href="/blog/hubspot-alternatives-small-business"><strong>best HubSpot alternatives</strong></a>.',
+ "Surfer SEO": ' New to SEO tools? Read <a href="/blog/best-seo-tools-beginners"><strong>best SEO tools for beginners</strong></a>.',
+ "Kajabi": ' Selling courses or funnels? Compare <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> first.',
+ "Teachable": ' Selling courses? See <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> for the tools around it.',
+ "ClickFunnels": ' Building funnels? Compare <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> first.',
+ "Intercom": ' Support tools sit next to your CRM — see <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a>.',
+}
 # --- category & product detail pages ---
 os.makedirs(os.path.join(OUT,"category"),exist_ok=True)
 os.makedirs(os.path.join(OUT,"product"),exist_ok=True)
 for c in CATS:
     items=[p for p in PRODUCTS if p[1]==c]
     guide_url,guide_label=CAT_GUIDE[c]
+    extra_guides='<p>Popular comparisons: <a href="/blog/slack-vs-teams"><strong>Microsoft Teams vs Slack</strong></a> • <a href="/blog/trello-vs-asana"><strong>Trello vs Asana</strong></a> • <a href="/blog/clickup-vs-asana"><strong>ClickUp vs Asana</strong></a> • <a href="/blog/monday-vs-asana"><strong>Monday vs Asana</strong></a></p>' if c=="Productivity" else ('<p>Popular guides: <a href="/blog/best-ai-tools-under-20"><strong>Best AI Tools Under $20</strong></a> • <a href="/blog/best-ai-tools-small-business-2026"><strong>Best AI Tools for Small Business</strong></a> • <a href="/blog/chatgpt-vs-jasper-vs-midjourney"><strong>ChatGPT vs Jasper vs Midjourney</strong></a></p>' if c=="AI Tools" else "")
     other="".join(f'<li><a href="/category/{CAT_SLUG[o]}">{o}</a></li>' for o in CATS if o!=c)
     body=f'''<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>{c}</span></nav>
     <h1>Best {c} Software Compared</h1><p class="sub">{CAT_INTRO[c]}</p>
-    <p>Start with our guide: <a href="{guide_url}"><strong>{guide_label}</strong></a>. Here are the {len(items)} {c} tools we currently list. Open View Details for alternatives and FAQs, or use Buy Now to go to the seller.</p>
-    <div class="grid">{"".join(card(p) for p in items)}</div>
+    <p>Start with our guide: <a href="{guide_url}"><strong>{guide_label}</strong></a>. Here are the {len(items)} {c} tools we currently list. Open View Details for alternatives and FAQs, or use Buy Now to go to the seller.</p>{extra_guides}
+    <div class="grid">{"".join(card(p,True,True) for p in items)}</div>
     <section class="prose"><h2>How to choose {c} software</h2><p>{CAT_HOW[c]}</p><p>Our ratings are our editors' judgment, labeled on every card. We don't publish invented user reviews or review counts.</p>
-    <h2>Other categories</h2><ul>{other}</ul><p>Read practical buying guides on the <a href="/blog"><strong>SaaSChoice blog</strong></a>.</p></section></main>'''
+    <h2>Other categories</h2><ul>{other}</ul><p>Want to start at $0? See our <a href="/free-tools"><strong>free tools and trials</strong></a> page, or read practical buying guides on the <a href="/blog"><strong>SaaSChoice blog</strong></a>.</p></section></main>'''
     open(os.path.join(OUT,"category",CAT_SLUG[c]+".html"),"w").write(page(f"Best {c} Software Compared",CAT_INTRO[c][:155],body,f"category/{CAT_SLUG[c]}.html",schema=[breadcrumb([("Home","/"),(c,f"/category/{CAT_SLUG[c]}")]),itemlist(f"Best {c} software",[(p[0],"/product/"+product_slug(p)) for p in items])]))
 for p in PRODUCTS:
     name,cat,price,note,url,dom,mono,color,tag,desc,feats,img=p
@@ -295,30 +487,96 @@ for p in PRODUCTS:
     alts=[q for q in PRODUCTS if q[1]==cat and q[0]!=name][:4]
     fl="".join(f"<li>{f}</li>" for f in feats.split("|")); pl="".join(f"<li>{x}</li>" for x in pros.split("|"))
     amt,cur=price_schema(p)
-    faqs=[(f"How much does {name} cost?",f"{name} starts at {price}{note} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
+    fi=free_info(name)
+    faqs=([(f"Is {name} free to try?", fi[1] + " Check the official site for current terms before you sign up.")] if fi else [])+[(f"How much does {name} cost?",f"{name} starts at {price}{note} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
           (f"Who is {name} best for?",f"Our editors rate {name} {rating}/5 and recommend it for: {bestfor}."),
           (f"Where do I buy {name}?",f"Use the Buy Now button on this page to go to the official {name} website. SaaSChoice.shop does not process payments; your purchase and support are handled by the official seller.")]
     faq_html="".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in faqs)
     body=f'''<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <a href="/category/{CAT_SLUG[cat]}">{cat}</a> › <span>{name}</span></nav>
     <section class="prose"><img class="post-hero-img" src="{img}" alt="{name} product image" width="96" height="96" fetchpriority="high" decoding="async">
-    <p><span class="post-cat">{tag}</span> • {cat}</p><h1>{name} — Price, Features &amp; Alternatives</h1>
+    <p><span class="post-cat">{tag}</span> • {cat}{f' • <span class="free-badge inline">{fi[0]}</span>' if fi else ''}</p><h1>{name} — Price, Features &amp; Alternatives</h1>
     <div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor's rating (our editors' judgement, not user reviews)</span></div>
     <p class="bestfor">Best for: <b>{bestfor}</b></p><p>{desc}</p>
     <div class="price"><strong>From {price}</strong><span>{note}</span></div>
     <p class="price-note">Starting price shown by the official seller — check the official site for current offers and plan limits.</p>
-    <p><a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}" data-category="{cat}">Buy Now →</a>
-    <a class="btn ghost" href="{url}" target="_blank" rel="nofollow noopener" data-track="official-site" data-product="{name}" data-category="{cat}">Visit Official Site</a></p>
+    {f'<p class="free-terms"><strong>{fi[0]}:</strong> {fi[1]}</p>' if fi else ''}
+    <p>{f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{"Try Now Free →" if fi[0]=="Free Plan" else "Start Free Trial →"}</a> ' if fi else ''}<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>
+    <a class="btn ghost" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="official-site" data-product="{name}">Visit Official Site</a></p>
+    <div class="share-row"><button type="button" data-f="{product_slug(p)}">♡ Save</button><button type="button" data-c="{product_slug(p)}">⇄ Compare</button><button type="button" data-share>↗ Share this tool</button><a href="/compare?a={product_slug(p)}">Compare with another tool</a></div>
     <h2>Pros</h2><ul>{pl}</ul><h2>Key features</h2><ul>{fl}</ul>
     <h2>Frequently asked questions</h2><div class="faq">{faq_html}</div>
-    <p>Compare more options in <a href="/category/{CAT_SLUG[cat]}"><strong>{cat}</strong></a> or read our <a href="{CAT_GUIDE[cat][0]}"><strong>{CAT_GUIDE[cat][1]}</strong></a> guide. See how we earn commission in our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>.</p></section>
-    <section><h2>{name} alternatives in {cat}</h2><div class="grid">{"".join(card(q) for q in alts)}</div></section></main>'''
+    <p>Compare more options in <a href="/category/{CAT_SLUG[cat]}"><strong>{cat}</strong></a> or read our <a href="{CAT_GUIDE[cat][0]}"><strong>{CAT_GUIDE[cat][1]}</strong></a> guide.{PRODUCT_GUIDES.get(name,"")} See how we earn commission in our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>.</p></section>
+    <section><h2>{name} alternatives in {cat}</h2><div class="grid">{"".join(card(q,True,True) for q in alts)}</div></section></main>'''
     schema=[breadcrumb([("Home","/"),(cat,f"/category/{CAT_SLUG[cat]}"),(name,f"/product/{product_slug(p)}")]),
       {"@context":"https://schema.org","@type":"Product","name":name,"description":desc,"category":cat,"image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url}},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]
-    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name} Price, Features & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema))
+    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name} Price, Features & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
+
+
+# --- free tools landing page ---
+free_products=[p for p in PRODUCTS if p[0] in FREE]
+free_plans=[p for p in free_products if FREE[p[0]][0]=="Free Plan"]
+free_trials=[p for p in free_products if FREE[p[0]][0]=="Free Trial"]
+free_faqs=[
+ ("What is the difference between a free plan and a free trial?","A free plan does not expire — you can keep using it within its limits, like HubSpot's free CRM or Trello's free boards. A free trial gives you the paid product for a set number of days, then stops or starts billing. We label every tool on this page so you know which one you are clicking."),
+ ("Do these free tools need a credit card?","Most free plans here need no card at all. Some trials do — Adobe, Semrush and Google Workspace ask for a card and bill you when the trial ends unless you cancel. Where that applies, the card on this page says so."),
+ ("Which free tool should a small business start with?","Start with the job that costs you time today. For customer follow-ups, HubSpot's free CRM. For projects, ClickUp or Trello. For design, Canva. For forms, Tally. For notes, Obsidian. Each free plan above shows the limit you will hit first."),
+ ("Will the free plan be enough, or will I have to pay?","For many solo users and small teams, free is genuinely enough for months. You pay when a limit starts to hurt — more seats, more contacts, more storage, or automation. Check the limit on each card before you build your workflow on it."),
+]
+free_faq_html="".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in free_faqs)
+free_body=f'''<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>Free Tools</span></nav>
+<section class="blog-hero"><h1>Free Tools &amp; Free Trials — Try Before You Pay</h1>
+<p class="sub">Plenty of good software costs nothing to start. The catch is always the limit: seats, contacts, storage or days. This page lists every tool we track that has a real free plan or trial, with that limit written on the card.</p></section>
+<section class="prose"><p>A <strong>free plan</strong> never expires. You sign up, use the tool within its limits, and pay only if you outgrow it. A <strong>free trial</strong> is different: you get the paid product for 3, 7, 14 or 30 days, and some trials ask for a card and bill you automatically. We checked these terms in December 2026 and label each tool honestly — no trial dressed up as free.</p>
+<p>Not sure where to begin? Most small teams start with a <a href="/category/business-crm"><strong>free CRM</strong></a> for follow-ups, a <a href="/category/productivity"><strong>productivity tool</strong></a> for projects, and a <a href="/category/design"><strong>design tool</strong></a> for social posts. Our <a href="/blog"><strong>blog guides</strong></a> compare the paid upgrades when free stops being enough.</p></section>
+<h2>Free plans — {len(free_plans)} tools you can use at $0</h2>
+<p class="sub">These do not expire. Watch the seat, contact and storage limits on each card.</p>
+<div class="grid">{"".join(card(p,True,True) for p in free_plans)}</div>
+<h2>Free trials — {len(free_trials)} paid tools to test first</h2>
+<p class="sub">Set a reminder before the trial ends, especially where a card is required.</p>
+<div class="grid">{"".join(card(p,True,True) for p in free_trials)}</div>
+<section class="prose"><h2>How to choose a free tool</h2>
+<p>Pick by the limit, not the logo. Count your team seats, your contact list and your monthly sends today — then check which free plan still fits in six months. A generous free plan you outgrow in a month costs you a migration; a slightly smaller one that fits is cheaper in the end.</p>
+<p>Browse by job instead: <a href="/category/ai-tools"><strong>AI Tools</strong></a>, <a href="/category/productivity"><strong>Productivity</strong></a>, <a href="/category/marketing-seo"><strong>Marketing &amp; SEO</strong></a>, <a href="/category/design"><strong>Design</strong></a>, <a href="/category/business-crm"><strong>Business &amp; CRM</strong></a> and <a href="/category/developer-tools"><strong>Developer Tools</strong></a>. Or see <a href="/#products"><strong>all products</strong></a> with paid starting prices.</p>
+<h2>Frequently asked questions</h2><div class="faq">{free_faq_html}</div></section></main>'''
+open(os.path.join(OUT,"free-tools.html"),"w").write(page("Free Tools & Free Trials — Try SaaS Software at $0","Free SaaS and AI tools with real free plans and free trials, limits shown on every card. Try HubSpot, ClickUp, Canva, ChatGPT, Tally and more at $0.",free_body,"free-tools.html",schema=[breadcrumb([("Home","/"),("Free Tools","/free-tools")]),itemlist("Free tools and free trials",[(p[0],"/product/"+product_slug(p)) for p in free_products]),{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in free_faqs]}]))
+
+# --- interactive pages: compare, tool finder, saved + products.json ---
+import json as _json
+_catalog=[{"name":p[0],"slug":product_slug(p),"cat":p[1],"price":p[2],"note":p[3],"amount":float(price_schema(p)[0]),"url":p[4],"img":p[11],"desc":p[9],"features":p[10].split("|"),"rating":EDITOR[p[0]][0],"bestfor":EDITOR[p[0]][1],"pros":EDITOR[p[0]][2].split("|"),"free":(FREE[p[0]][0] if p[0] in FREE else None),"freeTerms":(FREE[p[0]][1] if p[0] in FREE else "")} for p in PRODUCTS]
+open(os.path.join(OUT,"products.json"),"w").write(_json.dumps(_catalog,ensure_ascii=False,separators=(",",":")))
+_cat_opts="".join(f'<option value="{c}">{c}</option>' for c in CATS)
+compare_body="""<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>Compare</span></nav>
+<section class="blog-hero"><h1>Compare SaaS Tools Side by Side</h1><p class="sub">Pick two or three tools and see starting price, editor rating, best use, free options, features and pros in one table. No fake urgency, no invented reviews — just the numbers that decide the bill.</p></section>
+<form class="tool-form" id="compare-form" onsubmit="return false">
+<label>Tool 1<select class="cmp-sel" aria-label="First tool to compare"></select></label>
+<label>Tool 2<select class="cmp-sel" aria-label="Second tool to compare"></select></label>
+<label>Tool 3 (optional)<select class="cmp-sel" aria-label="Third tool to compare"></select></label>
+</form><div id="compare-out"><p class="sub">Loading tools…</p></div>
+<section class="prose"><h2>How to use this comparison</h2><p>Start with the free option: a free plan lets your whole team test the real workflow before anyone pays. Then check whether the price is per user — for a team of eight, a $9 per-user tool costs more than a flat $49 tool. Finally, read the pros against your own bottleneck, not the vendor's feature list.</p>
+<p>Want a shortlist instead? Try the <a href="/tool-finder"><strong>Tool Finder quiz</strong></a>, browse <a href="/free-tools"><strong>free tools and trials</strong></a>, or read our <a href="/blog"><strong>buying guides</strong></a>.</p></section></main>"""
+open(os.path.join(OUT,"compare.html"),"w").write(page("Compare SaaS Tools Side by Side — Price, Rating & Free Plans","Compare any two or three SaaS and AI tools side by side: starting price, editor rating, best use, free plan or trial, features and pros.","compare_body_placeholder","compare.html",schema=[breadcrumb([("Home","/"),("Compare","/compare")])]).replace("compare_body_placeholder",compare_body))
+quiz_body=f"""<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>Tool Finder</span></nav>
+<section class="blog-hero"><h1>Tool Finder — Which Software Fits You?</h1><p class="sub">Three questions, one honest shortlist. We match category, monthly budget and team size against starting prices and free options across all {len(PRODUCTS)} tools we track.</p></section>
+<form class="tool-form" id="quiz-form">
+<label>What do you need?<select id="q-cat"><option value="">Any category</option>{_cat_opts}</select></label>
+<label>Monthly budget (USD)<select id="q-budget"><option value="0">$0 — free only</option><option value="20" selected>Up to $20</option><option value="50">Up to $50</option><option value="150">Up to $150</option><option value="10000">Budget is flexible</option></select></label>
+<label>Team size<select id="q-team"><option value="1" selected>Just me</option><option value="3">2–3 people</option><option value="8">4–10 people</option><option value="25">11–50 people</option></select></label>
+<label class="check"><input type="checkbox" id="q-free"> Only show tools with a free plan or trial</label>
+<button class="btn big" type="submit">Find My Tools →</button>
+</form><div id="quiz-out" aria-live="polite"></div>
+<section class="prose"><h2>How the shortlist works</h2><p>Per-user prices are multiplied by your team size, free plans count as $0 to start, and tools inside your budget rank above tools outside it. Editor ratings break ties. It is a starting point, not a verdict — open each tool, check the free limit, and test it with real work before you pay.</p>
+<p>Already have two names in mind? Use the <a href="/compare"><strong>comparison tool</strong></a> or browse <a href="/free-tools"><strong>free tools and trials</strong></a>.</p></section></main>"""
+open(os.path.join(OUT,"tool-finder.html"),"w").write(page("Tool Finder Quiz — Find SaaS Software for Your Budget & Team","Answer three questions — category, budget, team size — and get a shortlist of SaaS and AI tools matched to your needs, with free options first.",quiz_body,"tool-finder.html",schema=[breadcrumb([("Home","/"),("Tool Finder","/tool-finder")])]))
+saved_body="""<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>Saved</span></nav>
+<section class="blog-hero"><h1>Your Saved Tools ♥</h1><p class="sub">Tools you saved on this device, ready when you come back. No account, no email — the list lives in your browser.</p></section>
+<div class="grid" id="saved-grid"><p class="sub">Loading your saved tools…</p></div>
+<section class="prose"><h2>Next step</h2><p>Put two or three saved tools through the <a href="/compare"><strong>comparison tool</strong></a>, or start with the ones that have a <a href="/free-tools"><strong>free plan</strong></a> so testing costs nothing.</p></section></main>"""
+open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","Your saved SaaS and AI tools on SaaSChoice.shop — compare them, try the free plans, and buy from official sellers.",saved_body,"saved.html",schema=[breadcrumb([("Home","/"),("Saved","/saved")])]))
+
 
 # sitemap + robots + README
-pages = ["","about","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
+pages = ["","free-tools","compare","tool-finder","saved","about","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
@@ -327,20 +585,19 @@ open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
 Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
 
 ## Affiliate links — IMPORTANT
-Buy Now buttons currently link directly to each product's OFFICIAL site (no affiliate IDs yet — the owner has no affiliate IDs yet).
-To monetise: enrol in each seller's affiliate programme (e.g. Notion, Canva, Semrush, HubSpot, Systeme.io, Shopify) and replace the `href` in `index.html` with your tracked affiliate URL. Do NOT invent affiliate IDs.
+Systeme.io Buy/Try buttons use the owner's active affiliate link (60% lifetime programme; see affiliate-status.md). Other Buy Now buttons link directly to each product's OFFICIAL site until that programme approves us. Do NOT invent affiliate IDs; add tracked URLs in build_site.py/build_blog.py only after approval.
 
-## Products (43)
-AI Tools: ChatGPT Plus, Jasper AI, Midjourney, Grammarly, Claude, Perplexity
-Productivity: Notion, Todoist, Slack, Monday.com, Asana, ClickUp, Trello, Calendly
-Marketing & SEO: Semrush, Systeme.io, Mailchimp, Ahrefs, Buffer, Typeform
-Design: Canva Pro, Adobe Creative Cloud, Figma, Wix, Squarespace, Miro
-Business & CRM: HubSpot, Zoom Workplace, Shopify, Zendesk, FreshBooks, QuickBooks Online, Google Workspace, Pipedrive
-Developer Tools: GitHub Copilot, Hostinger, Zapier, Airtable, Linear, Vercel, Make, n8n, IFTTT
+## Products ({len(PRODUCTS)})
+AI Tools: ChatGPT Plus, Jasper AI, Midjourney, Grammarly, Claude, Perplexity, ElevenLabs, Leonardo AI, Runway, Descript
+Productivity: Notion, Todoist, Slack, Monday.com, Asana, ClickUp, Trello, Calendly, Obsidian, Cal.com, Otter.ai, Loom
+Marketing & SEO: Semrush, Systeme.io, Mailchimp, Ahrefs, Buffer, Typeform, Tally, Brevo, Kit, ActiveCampaign
+Design: Canva Pro, Adobe Creative Cloud, Figma, Wix, Squarespace, Miro, Webflow, Framer
+Business & CRM: HubSpot, Zoom Workplace, Shopify, Zendesk, FreshBooks, QuickBooks Online, Google Workspace, Pipedrive, Zoho CRM, Freshdesk, Microsoft 365
+Developer Tools: GitHub Copilot, Hostinger, Zapier, Airtable, Linear, Vercel, Make, n8n, IFTTT, Supabase
 
 ## Deploy
 - GitHub: Sohail5562/saaschoice-shop
-- Vercel: linked Git project, auto-deploys on push to main
+- Vercel: manual production deploy (Git auto-deploy broken); verify live after every deploy
 - Custom domain: saaschoice.shop — add in Vercel, then set DNS at Spaceship (see Vercel domain panel for A 76.76.21.21 / CNAME cname.vercel-dns.com)
 """)
 print(f"Wrote {len(PRODUCTS)} products, {len(pages)} pages")

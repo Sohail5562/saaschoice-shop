@@ -51,6 +51,26 @@
    "destination": "/product/:slug",
    "permanent": true,
    "source": "/product/:slug.html"
+  },
+  {
+   "destination": "/free-tools",
+   "permanent": true,
+   "source": "/free-tools.html"
+  },
+  {
+   "destination": "/compare",
+   "permanent": true,
+   "source": "/compare.html"
+  },
+  {
+   "destination": "/tool-finder",
+   "permanent": true,
+   "source": "/tool-finder.html"
+  },
+  {
+   "destination": "/saved",
+   "permanent": true,
+   "source": "/saved.html"
   }
  ],
  "rewrites": [
@@ -89,9 +109,34 @@
   {
    "destination": "/product/:slug.html",
    "source": "/product/:slug"
+  },
+  {
+   "destination": "/free-tools.html",
+   "source": "/free-tools"
+  },
+  {
+   "destination": "/compare.html",
+   "source": "/compare"
+  },
+  {
+   "destination": "/tool-finder.html",
+   "source": "/tool-finder"
+  },
+  {
+   "destination": "/saved.html",
+   "source": "/saved"
   }
  ],
  "headers": [
+  {
+   "source": "/products.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600, stale-while-revalidate=86400"
+    }
+   ]
+  },
   {
    "source": "/images/(.*)",
    "headers": [

@@ -1,10 +1,10 @@
 # SaaSChoice.shop — Measurement Plan (2026-12-14)
 
-## Implemented (no tracking ID invented)
+## Implemented — GA4 live 2026-12-14
 - Every Buy Now / Visit Official Site button carries `data-track`, `data-product`, `data-category` (and `data-price` on Buy Now).
-- A small script on every page pushes clicks to `window.dataLayer` as `outbound_buy_click` / `outbound_click` with product, category, price, destination and page path.
-- If Google Analytics (`gtag`) is added later with the owner's real Measurement ID, the same clicks are forwarded automatically as GA4 events. **No analytics ID is installed yet — do not invent one.** Owner action: create GA4 property for saaschoice.shop, provide Measurement ID (G-…), then add the gtag snippet in `build_site.py` page() head and mark `outbound_buy_click` as a key event.
-- Privacy: no cookies are set by this instrumentation; it only records outbound clicks when an analytics tool is connected. Update Privacy Policy when GA4/AdSense cookies go live.
+- A small script on every page pushes clicks to `window.dataLayer` as `outbound_buy_click` (Buy Now), `try_now_click` (Try Now / free trial) and `outbound_click` (official site), with product, category, price, destination/link_url and page path, and forwards them to GA4 via `gtag('event', …)` with beacon transport.
+- GA4 Measurement ID `G-JRH20YBNVS` (owner-provided 2026-12-14) installed in `build_site.py` page() head on every page, async gtag.js. Remaining owner step in GA4 UI: mark `outbound_buy_click` (and optionally `try_now_click`) as a key event once the events appear.
+- Privacy: Privacy Policy updated 2026-12-14 with Google Analytics cookie disclosure and opt-out link.
 
 ## Weekly outcomes to measure
 1. Search Console: clicks, impressions, CTR, average position; top queries/pages; indexed vs not-indexed (Pages report); sitemap discovered URLs (72 after 2026-12-14 deploy).
