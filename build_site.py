@@ -89,6 +89,20 @@ PRODUCTS = [
  ("Xero","Business & CRM","$27","/month Early","https://www.xero.com/","xero.com","Xe","#13b5ea","Accounting","Cloud accounting with bank feeds, invoicing and reports, and unlimited users on every plan so your accountant can just log in.","Unlimited users on all plans|Bank reconciliation feeds|Invoicing and bill tracking|Reports your accountant will like","/images/xero.svg"),
  ("Gusto","Business & CRM","$49","/month + $6/person Simple","https://gusto.com/","gusto.com","Gu","#f45d48","Payroll & HR","Run US payroll with tax filing handled for you, plus benefits, time tracking and HR paperwork in the same place.","Full-service US payroll|Automatic tax filing|Benefits and 401(k) options|Employee self-service portal","/images/gusto.svg"),
  ("Deel","Business & CRM","$49","/contractor/month; EOR from $599/employee/month","https://www.deel.com/","deel.com","De","#15357a","Global Hiring","Hire and pay contractors or full-time employees in other countries without opening a local company first.","Contractor payments worldwide|Employer of Record in 100+ countries|Localized contracts included|Payroll and compliance handled","/images/deel.svg"),
+ ("MailerLite","Marketing & SEO","$12","/month Comfort, 500 subscribers; free plan","https://www.mailerlite.com/","mailerlite.com","Ml","#09c269","Email Marketing","Simple email marketing with newsletters, automations, landing pages and signup forms, priced by active subscribers.","Drag-and-drop email editor|Automations and signup forms|Landing pages and websites|Free plan for 250 subscribers","/images/mailerlite.svg"),
+ ("GetResponse","Marketing & SEO","$19","/month Starter, 1,000 contacts; free plan","https://www.getresponse.com/","getresponse.com","Gr","#00baff","Email Marketing","Email marketing with unlimited sends on paid plans, plus landing pages, funnels, webinars and courses on higher tiers.","Unlimited sends on paid plans|Automation workflows|Landing pages and funnels|Free plan for 500 contacts","/images/getresponse.svg"),
+ ("Synthesia","AI Tools","$19","/month Starter; free Basic plan","https://www.synthesia.io/","synthesia.io","Sy","#6c3df4","AI Video","Turn a script into a presenter-led training or explainer video with AI avatars and voices in many languages.","AI avatars and voices|140+ languages|Templates and captions|Free Basic plan, watermarked","/images/synthesia.svg"),
+ ("HeyGen","AI Tools","$29","/month Creator; free plan","https://www.heygen.com/","heygen.com","Hg","#5b5bd6","AI Video","Create avatar videos and translate talking-head clips with lip-sync, aimed at creators and marketing teams.","AI avatars and voice cloning|Video translation with lip-sync|600 credits on Creator|Free plan, 3 videos a month","/images/heygen.svg"),
+ ("Netlify","Developer Tools","$9","/month Personal; free plan","https://www.netlify.com/","netlify.com","Nf","#00c7b7","Deployment","Deploy static sites and web apps from Git to a global CDN, with preview deploys for every change.","Git-push deployments|Deploy previews|Global CDN and SSL|Free plan with 300 credits","/images/netlify.svg"),
+ ("Basecamp","Productivity","$29","/month Freelancer, up to 5 users; free plan","https://basecamp.com/","basecamp.com","Bc","#1d2d35","Project Management","Calm project management with to-dos, message boards, schedules and file sharing at one flat price, not per seat.","To-dos, boards and schedules|Client access included|Flat pricing, no per-seat fees|Free plan for 1 project","/images/basecamp.svg"),
+ ("Close","Business & CRM","$9","/month Solo billed annually; free trial","https://close.com/","close.com","Cl","#5b6cff","Sales CRM","A sales CRM with calling, email and SMS built in, so reps work leads without switching apps.","Built-in calling and SMS|Email sequences and workflows|AI sales assistant credits|14-day free trial, no card","/images/close.svg"),
+ ("Hootsuite","Marketing & SEO","$69","/month Essentials billed annually; free trial","https://www.hootsuite.com/","hootsuite.com","Hs","#143059","Social Scheduling","Schedule, publish and report on social media across accounts from one calendar and inbox.","5 accounts on Essentials|Scheduling calendar|Unified inbox|Analytics and AI captions","/images/hootsuite.svg"),
+ ("Moz Pro","Marketing & SEO","$49","/month Starter, 1 website","https://moz.com/products/pro","moz.com","Mz","#4a9fd8","SEO Tools","Keyword research, rank tracking, site crawls and Domain Authority checks for one website on Starter.","Keyword Explorer|Rank tracking|Site crawl and audits|Domain Authority metrics","/images/moz.svg"),
+ ("WordPress.com","Design","$4","/month Personal billed yearly; free plan","https://wordpress.com/","wordpress.com","Wp","#21759b","Website Builder","Hosted WordPress with hosting, updates and security handled for you — start free, add a domain and plugins on paid plans.","Hosting and updates handled|Free plan to start|Custom domain on paid plans|Plugins on paid plans","/images/wordpress.svg"),
+ ("Writesonic","AI Tools","$79","/month billed annually Starter; free trial","https://writesonic.com/","writesonic.com","Ws","#7c3aed","AI Search Visibility","Track how your brand appears in AI search answers and produce SEO articles from the same platform.","AI search visibility tracking|15 AI articles on Starter|Site audits|7-day free trial","/images/writesonic.svg"),
+ ("QuillBot","AI Tools","$8.33","/month Premium billed annually; free plan","https://quillbot.com/","quillbot.com","Qb","#499557","AI Writing","Paraphrase, grammar-check, summarize and humanize text in the browser, with a useful free plan.","Paraphraser in 9 modes on Premium|Grammar checker|Summarizer and AI detector|Free plan with word limits","/images/quillbot.svg"),
+ ("Thinkific","Marketing & SEO","$82","/month billed yearly Start; free trial","https://www.thinkific.com/","thinkific.com","Th","#0f1e46","Online Courses","Build and sell online courses and communities with checkout, quizzes and certificates handled for you.","Unlimited courses on Start|Community spaces|Checkout and payments|30-day free trial","/images/thinkific.svg"),
+ ("Gumroad","Business & CRM","Free","no monthly fee; 10% + 50¢ per direct sale","https://gumroad.com/","gumroad.com","Gu","#ff90e8","Sell Digital Products","Sell ebooks, templates, courses and software with a checkout link in minutes — you pay only when you sell.","No monthly fee|Checkout and file delivery|Sales tax handled|Discover marketplace","/images/gumroad.svg"),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -170,6 +184,21 @@ EDITOR = {
  "Xero": (4.6, "Small business accounting", "Unlimited users included|Clean bank reconciliation|Accountants know it well"),
  "Gusto": (4.7, "US payroll without headaches", "Tax filing handled for you|Benefits in the same account|Employees manage their own details"),
  "Deel": (4.6, "Hiring across borders", "No local entity needed for EOR|Contractors paid in local currency|Compliance handled by Deel"),
+
+ "MailerLite": (4.6, "Newsletters on a budget", "Simple editor|Automations on free plan|Fair subscriber pricing"),
+ "GetResponse": (4.5, "Email plus funnels", "Unlimited paid sends|Funnels and webinars higher up|Free plan to start"),
+ "Synthesia": (4.6, "Training and explainer video", "No camera needed|Many languages|Free plan to test"),
+ "HeyGen": (4.6, "Avatar and translated video", "Strong lip-sync translation|Voice cloning on Creator|Free videos each month"),
+ "Netlify": (4.6, "Static sites and Jamstack", "Fast Git deploys|Preview every change|Free plan for small sites"),
+ "Basecamp": (4.5, "Calm team projects", "Flat pricing|Clients included|No feature bloat"),
+ "Close": (4.6, "Phone-first sales teams", "Calling built in|Fast lead workflows|Cheap Solo plan"),
+ "Hootsuite": (4.4, "Social teams at scale", "Many networks in one place|Unified inbox|Deep reporting"),
+ "Moz Pro": (4.5, "SEO for one website", "Trusted Domain Authority|Clear keyword data|Cheaper than big suites"),
+ "WordPress.com": (4.5, "Blogs and simple sites", "Hosting handled|Free to start|Plugins on paid plans"),
+ "Writesonic": (4.4, "AI search visibility", "Tracks AI answers|Articles included|Audits in same tool"),
+ "QuillBot": (4.6, "Rewriting and polishing text", "Generous free plan|Cheap annual Premium|Works in browser"),
+ "Thinkific": (4.5, "Courses and communities", "Unlimited courses|Community included|30-day trial"),
+ "Gumroad": (4.6, "First digital product", "No monthly fee|Live in minutes|Tax handled for you"),
 }
 
 # Free plan / free trial terms, checked December 2026 against vendor pricing pages and
@@ -247,6 +276,21 @@ FREE = {
  "DocuSign": ("Free Trial","30-day free trial; Personal is $10/month billed annually with 5 envelopes a month."),
  "PandaDoc": ("Free Plan","Free plan with 5 documents a month. Starter is $19/seat/month billed annually."),
  "Xero": ("Free Trial","30-day free trial; Early is $27/month with unlimited users."),
+
+ "MailerLite": ("Free Plan","Free plan for up to 250 active subscribers and 2,500 emails a month, with automations. Comfort starts at $12/month for 500 subscribers."),
+ "GetResponse": ("Free Plan","Free plan for up to 500 contacts and 2,500 newsletters a month. Starter is $19/month for 1,000 contacts."),
+ "Synthesia": ("Free Plan","Free Basic plan with 10 minutes of video or dubbing a month and 500 credits; videos are watermarked. Starter is $19/month."),
+ "HeyGen": ("Free Plan","Free plan with 3 watermarked videos a month, up to 1 minute each. Creator is $29/month."),
+ "Netlify": ("Free Plan","Free plan with 300 credits a month as a hard limit. Personal is $9/month with 1,000 credits."),
+ "Basecamp": ("Free Plan","Free plan for 1 project, up to 3 users and 1 GB storage, plus a 30-day trial of paid packages. Freelancer is $29/month."),
+ "Close": ("Free Trial","14-day free trial, no credit card required; no permanent free plan. Solo is $9/month billed annually for one user."),
+ "Hootsuite": ("Free Trial","14-day free trial; no permanent free plan. Essentials is $69/month billed annually for up to 5 social accounts."),
+ "Moz Pro": ("Free Trial","Free Moz Community account with limited queries, plus a 7-day trial on the Medium plan (card required). Starter is $49/month for one website."),
+ "WordPress.com": ("Free Plan","Free plan with 1 GB storage on a wordpress.com address, with ads. Personal is $4/month billed yearly."),
+ "Writesonic": ("Free Trial","7-day free trial; no permanent free plan. Starter is $79/month billed annually."),
+ "QuillBot": ("Free Plan","Free plan paraphrases up to 125 words in 2 modes. Premium is $8.33/month billed annually."),
+ "Thinkific": ("Free Trial","30-day free trial; no permanent free plan. Start is $82/month billed yearly."),
+ "Gumroad": ("Free Plan","Free to start with no monthly fee; Gumroad takes 10% + 50 cents per direct sale, plus card processing."),
 }
 def free_info(name):
     return FREE.get(name)
@@ -405,7 +449,7 @@ home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pil
 <a class="post-card" href="/blog/mailchimp-alternatives"><img src="/images/mailchimp.svg" alt="Mailchimp alternatives comparison" width="64" height="64" loading="lazy" decoding="async"><div><span class="post-cat">Marketing</span><h3><strong>Best Mailchimp Alternatives in 2026: Cheaper Picks</strong></h3><p>Brevo from $9, Kit free to 10,000 subscribers, Systeme.io from $17 — real prices compared.</p><span class="post-meta">15 Dec 2026 • 7 min read</span></div></a>
 </div><p style="text-align:center;margin-top:22px"><a class="btn big" href="/blog">Read All Blog Posts →</a></p></section>
 <section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><p class="sub">Not sure where to start? Read our <a href="/blog"><strong>SaaSChoice blog</strong></a> — practical guides like the <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business</strong></a> and the <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> — or learn more on our <a href="/about"><strong>About Us</strong></a> page.</p><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Prices, labeled</h3><p>Every price says 'from' because plans differ. We show the starting point, not a teaser discount.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
-open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS & AI Tools 2026 — Prices Compared","Compare 76 SaaS & AI tools in 2026 — 71 with free plans or trials. Real starting prices, pros and best-for picks, then buy from official sellers.",home,"index.html",schema=[breadcrumb([("Home","/")])]))
+open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS & AI Tools 2026 — Prices Compared","Compare 90 SaaS & AI tools in 2026 — 85 with free plans or trials. Real starting prices, pros and best-for picks, then buy from official sellers.",home,"index.html",schema=[breadcrumb([("Home","/")])]))
 
 def simple(title,desc,body,active):
     return page(title,desc,f'<main class="wrap prose">{body}</main>',active)
