@@ -1,6 +1,6 @@
 # SaaSChoice.shop — Affiliate Status
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 ## Active (live affiliate link on site)
 
@@ -8,20 +8,32 @@ Last updated: 14 December 2026
 |---|---|---|---|---|
 | Systeme.io | **Active** | 60% lifetime recurring | https://systeme.io/?sa=sa028884184779a15ca1405d4abaa93bc6eb053936 | Product page /product/systeme-io, Marketing & SEO category, homepage Try Now + All Products, /free-tools, compare/tool-finder data (products.json), and blog mentions in best-crm-software-small-business, best-seo-tools-beginners, hubspot-alternatives-small-business. All affiliate anchors use rel="sponsored nofollow noopener". Pricing verified Dec 2026: Free $0 (2,000 contacts, 3 funnels, 1 course/500 students, no card), Startup $17/mo, Webinar $47/mo, Unlimited $97/mo. Payout details are added by the owner personally in the Systeme.io dashboard — never in chat or in this repo. |
 
-## Pending approval (submitted, no affiliate link yet)
+## Network limited (not pending approval)
 
-PartnerStack Network profile submitted 14 Dec 2026 and under review; programme applications below are on hold until Network approval, then sent automatically. Do not add affiliate links for these until approved.
+PartnerStack emailed on 14 Dec 2026 that Network access is limited because the Network Profile is not a great fit yet. The account cannot join new Marketplace programmes until the Network Profile is approved. Existing partnerships are unaffected, and reapplying is possible later with new or corrected information after traffic/profile quality improves. Do not wait for PartnerStack approval, install PartnerStack links, or add bank details for these programmes.
 
-| Programme | Network | Terms shown at application | Submitted |
+| Programme | Network | State |
+|---|---|---|
+| Monday.com | PartnerStack | Network limited — no affiliate link |
+| ClickUp | PartnerStack | Network limited — no affiliate link |
+| Pipedrive | PartnerStack | Network limited — no affiliate link |
+| Brevo | PartnerStack | Network limited — no affiliate link |
+| FreshBooks | PartnerStack | Network limited — no affiliate link |
+| Miro | PartnerStack | Network limited — no affiliate link |
+| Zapier | PartnerStack | Network limited — no affiliate link |
+| Todoist | PartnerStack | Network limited — no affiliate link |
+
+## Batch 2 direct pivot — prepared for user approval, no signup yet
+
+| Order | Route | Cost to join | Why / payout caution |
 |---|---|---|---|
-| Monday.com | PartnerStack | Affiliates $10+ per signup; partners up to 20% | 14 Dec 2026 |
-| ClickUp | PartnerStack | $28 / $10 / $2.50 per signup by country tier | 14 Dec 2026 |
-| Pipedrive | PartnerStack | 20% of revenue, first year | 14 Dec 2026 |
-| Brevo | PartnerStack | $100 per paying customer | 14 Dec 2026 |
-| FreshBooks | PartnerStack | $10 per trial signup, up to $200 per paid plan | 14 Dec 2026 |
-| Miro | PartnerStack | Up to $60 per new business signup | 14 Dec 2026 |
-| Zapier | PartnerStack | $100 per new customer who upgrades | 14 Dec 2026 |
-| Todoist | PartnerStack | Up to 25% commission | 14 Dec 2026 |
+| 1 | CJ Affiliate | Free to join | Payoneer/direct-deposit route reported; join only when ready to place links because inactivity can deactivate the account. Individual advertisers still approve separately. |
+| 2 | Dub — Cal.com, then Buffer | Free to join | Cal.com 20% for 12 months and Buffer 25% for 12 months were reported in the 14 Dec research; confirm Pakistan payout inside Dub before promoting either link. |
+| 3 | Adobe via Partnerize | Free to join | 85% of first month on monthly plans / 8.33% of first year on annual plans was reported; confirm Pakistan bank payout and the $30 minimum during onboarding. |
+| 4 | Make direct | Free to join | 35% for 12 months was reported, but payout was Wise-only with a $100 minimum and 3 paying users; do not promote until a Pakistan-usable payout route is confirmed. |
+| Optional | Awin | $1 refundable card deposit | Only with explicit user approval for the deposit; Payoneer setup is through Awin. |
+
+No Batch 2 account or application is to be created until the user approves the batch. Systeme.io remains the only active, earning-capable affiliate link.
 
 ## Not submitted
 
@@ -36,3 +48,6 @@ PartnerStack Network profile submitted 14 Dec 2026 and under review; programme a
 - Never invent affiliate IDs. Add a tracked link only after programme approval, in build_site.py (PRODUCTS url) and any build_blog.py mentions, with rel="sponsored nofollow noopener".
 - Bank, tax and payout details are entered by the owner personally in each programme dashboard — never in chat, files, or this ledger.
 - Check gleathertex@gmail.com regularly for approval emails; update this file when a status changes and share the live link with the user.
+
+## Batch 2 prepared 2026-12-15 (no signup without user approval)
+Order: CJ + Adobe/Partnerize first (free, Pakistan payout routes), then Dub (Cal.com 20%, Buffer 25%) and Make (35%) after payout confirmation. Awin excluded unless user approves $1 refundable deposit. Systeme.io remains only active affiliate link (28 placements).

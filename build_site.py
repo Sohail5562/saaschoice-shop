@@ -512,7 +512,7 @@ for p in PRODUCTS:
     schema=[breadcrumb([("Home","/"),(cat,f"/category/{CAT_SLUG[cat]}"),(name,f"/product/{product_slug(p)}")]),
       {"@context":"https://schema.org","@type":"Product","name":name,"description":desc,"category":cat,"image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url}},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]
-    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name} Price, Features & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
+    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
 
 
 # --- free tools landing page ---
