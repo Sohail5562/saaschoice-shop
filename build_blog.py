@@ -1102,6 +1102,56 @@ POSTS += [
 },
 ]
 
+POSTS += [
+{
+"slug": "email-marketing-for-small-business",
+"title": "Email Marketing for Small Business: Tools & Costs in 2026",
+"meta": "Email marketing for small business in 2026: Brevo from $9, Mailchimp from $13, Kit free to 10,000 subscribers — real prices, free plans and honest limits.",
+"category": "Marketing & SEO", "image": "/images/email-marketing-for-small-business.svg", "read": "7 min read", "date": "15 December 2026", "date_short": "15 Dec 2026",
+"excerpt": "The cheapest email tool is rarely the one with the lowest headline price. How you are billed — by contacts or by emails sent — decides your real monthly bill.",
+"body": """
+<p>Email marketing for small business still earns its keep in 2026 because it reaches people who already asked to hear from you, without renting that audience back from a social platform. The hard part is not sending the first campaign. It is picking a tool whose pricing model will not punish you when your list grows. Some platforms charge for every contact you store, others charge for the emails you send, and that one difference can triple your bill.</p>
+<p>Prices below were checked in December 2026 against vendor pricing as reported that month, in US dollars before tax. Short version: <a href="/product/brevo"><strong>Brevo</strong></a> is the budget pick for most small businesses, <a href="/product/kit"><strong>Kit</strong></a> is the free pick for creators and newsletter writers, and <a href="/product/systeme-io"><strong>Systeme.io</strong></a> suits sellers who also need funnels and courses. Browse the full <a href="/category/marketing-seo"><strong>Marketing &amp; SEO category</strong></a> if you want the wider shortlist first.</p>
+<h2>Email marketing tools at a glance</h2>
+<table><tr><th>Tool</th><th>Best for</th><th>Entry paid plan</th><th>Free plan</th><th>Editor's rating</th></tr>
+<tr><td><strong>Brevo</strong></td><td>Growing lists on a budget</td><td>Starter $9/month for 5,000 emails</td><td>300 emails a day, up to 100,000 contacts</td><td>4.6/5</td></tr>
+<tr><td><strong>Mailchimp</strong></td><td>Polished templates, easy start</td><td>Essentials $13/month for 500 contacts</td><td>250 contacts, 500 sends a month</td><td>4.6/5</td></tr>
+<tr><td><strong>Kit</strong></td><td>Creators and newsletters</td><td>Creator $39/month for 1,000 subscribers</td><td>Up to 10,000 subscribers, no automations</td><td>4.6/5</td></tr>
+<tr><td><strong>Systeme.io</strong></td><td>Funnels, courses and email together</td><td>Startup $17/month</td><td>2,000 contacts, unlimited sends, no card</td><td>4.6/5</td></tr>
+<tr><td><strong>ActiveCampaign</strong></td><td>Serious automation</td><td>Starter $15/month billed yearly, 1,000 contacts</td><td>None — 14-day trial</td><td>4.6/5</td></tr></table>
+<h2>Brevo — pay for emails sent, not contacts stored</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/brevo.svg" alt="Brevo logo" loading="lazy" width="96" height="96"><figcaption>Brevo — Starter from $9 a month, priced by sending volume.</figcaption></figure>
+<p>Brevo flips the usual model: you pay for how many emails you send, not how many contacts sit in your account. The free plan sends 300 emails a day and stores up to 100,000 contacts, which is generous enough to run a real small list. Starter at $9 a month covers 5,000 emails, and sending 20,000 emails a month costs about $32 whether they go to 2,000 people or 20,000. If you email a big list once or twice a month — a local business, a seasonal shop, a community group — this model saves serious money. SMS, a basic CRM and transactional email sit in the same account, so you may not need three separate tools.</p>
+<div class="post-cta"><p><strong>Brevo — Starter from $9/month.</strong> 300 free emails a day, priced by sends, not contacts.</p><a class="btn buy" href="https://www.brevo.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>Mailchimp — easiest start, fastest price growth</h2>
+<p><a href="/product/mailchimp"><strong>Mailchimp</strong></a> remains the friendliest first tool: clean templates, a gentle editor and more than 300 integrations. Essentials starts at $13 a month for 500 contacts. The catch is the billing model. Mailchimp charges by contacts stored, including people who unsubscribed, so the bill climbs with your list even in months you send nothing. At 5,000 contacts Essentials reaches about $75 a month. The free plan was also cut in February 2026 to 250 contacts and 500 sends a month, so it is now a testing tier, not a working one. Choose Mailchimp for polish on a small list; recheck the math before your list passes a few thousand.</p>
+<h2>Kit — free to 10,000 subscribers, with one big limit</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/kit.svg" alt="Kit logo" loading="lazy" width="96" height="96"><figcaption>Kit — free for up to 10,000 subscribers, automations on paid plans.</figcaption></figure>
+<p>Kit, formerly ConvertKit, offers the most generous free list size here: up to 10,000 subscribers, unlimited broadcasts, forms and landing pages, and the ability to sell digital products. For a writer or creator sending a weekly newsletter by hand, that can stay free for a long time. The limit is automation. Welcome sequences and visual automations sit on Creator, which starts at $39 a month for 1,000 subscribers and rises with list size — $139 a month at 10,000. So Kit is free while you send manually, then comparatively expensive once you automate. Know which stage you are in before you commit your list. Pair any of these tools with a good signup form — our <a href="/product/typeform"><strong>Typeform</strong></a> listing covers the form side of growing the list.</p>
+<div class="post-cta"><p><strong>Kit — free to 10,000 subscribers.</strong> Creator from $39/month adds automations and sequences.</p><a class="btn buy" href="https://kit.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>Systeme.io and ActiveCampaign — when email is not the whole job</h2>
+<p>Systeme.io is for sellers who need more than email. The free plan covers 2,000 contacts with unlimited sends, plus 3 sales funnels and 1 course for up to 500 students, with no card required. Startup at $17 a month raises those limits. If you sell a course, a coaching offer or a digital product and want the funnel, checkout and emails in one login, it replaces several subscriptions at once. If you only send a newsletter, it is more than you need.</p>
+<p><a href="/product/activecampaign"><strong>ActiveCampaign</strong></a> sits at the other end: no free plan, a 14-day trial, and Starter at $15 a month billed yearly for 1,000 contacts. What you pay for is depth — multi-step automations that react to clicks, purchases and site visits, with hundreds of ready recipes. A shop that sends abandoned-cart, post-purchase and win-back flows can justify it quickly. A business sending one monthly update cannot. If customer records are your bigger headache, read our <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> guide before buying email and CRM separately.</p>
+<div class="post-cta"><p><strong>Systeme.io — free plan, Startup $17/month.</strong> Email, funnels and courses in one account.</p><a class="btn buy" href="https://systeme.io/?sa=sa028884184779a15ca1405d4abaa93bc6eb053936" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>What a real small-business list actually costs</h2>
+<p>Run your own numbers before you sign up. A shop with 2,000 contacts sending two campaigns a month sends 4,000 emails: Brevo Starter at $9 covers it, while contact-based tools charge for all 2,000 stored contacts every month. A creator with 8,000 subscribers sending weekly by hand pays Kit nothing, but the same creator adding a welcome sequence jumps to Creator pricing by list size. A course seller with 1,500 contacts fits Systeme.io free and gets funnels included. The cheapest tool depends on your list size, your sending rhythm and whether you automate — not on the headline price.</p>
+<p>Before paying anyone, check the real free tiers on our <a href="/free-tools"><strong>free tools and trials</strong></a> page, compare finalists side by side on our <a href="/compare"><strong>tool comparison</strong></a> page, or filter by budget with the <a href="/tool-finder"><strong>tool finder</strong></a>. If a bigger all-in-one platform is tempting you, our <a href="/blog/hubspot-alternatives-small-business"><strong>HubSpot alternatives for small business</strong></a> guide shows what the same money buys elsewhere. Browse every guide on the <a href="/blog"><strong>SaaSChoice blog</strong></a>, and see how we pick tools on our <a href="/about"><strong>About Us</strong></a> page.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>What is the best email marketing tool for a small business?</h3>
+<p>For most small businesses, Brevo: Starter is $9 a month for 5,000 emails, the free plan sends 300 emails a day, and you pay by emails sent rather than contacts stored. Creators sending a manual newsletter should look at Kit's free plan first.</p>
+<h3>How much does email marketing cost for a small business?</h3>
+<p>Free plans cover small lists at Brevo, Kit and Systeme.io. Paid entry plans checked in December 2026: Brevo Starter $9 a month, Mailchimp Essentials $13 a month for 500 contacts, ActiveCampaign Starter $15 a month billed yearly for 1,000 contacts, Systeme.io Startup $17 a month, and Kit Creator $39 a month for 1,000 subscribers.</p>
+<h3>Which email tool has the best free plan?</h3>
+<p>It depends on the limit you hit first. Kit allows the most subscribers free, up to 10,000, but has no automations. Brevo sends 300 emails a day free and stores up to 100,000 contacts. Systeme.io allows 2,000 contacts with unlimited sends plus funnels and a course.</p>
+<h3>Should I pay by contacts or by emails sent?</h3>
+<p>Pay by emails sent if your list is large but you email rarely, because stored contacts cost nothing extra. Pay by contacts only when your list is small and you send often. Always price your list at double its current size before choosing.</p>
+</div>
+<p><strong>Bottom line:</strong> start free where you can — Brevo for budget sending, Kit for a creator newsletter, Systeme.io for selling — and only pay when a limit blocks real campaigns. Price the billing model, not the headline.</p>
+"""
+},
+]
+
 def post_page(p):
     others = ([q for q in POSTS if q["slug"] != p["slug"] and q.get("category")==p.get("category")] + [q for q in POSTS if q["slug"] != p["slug"] and q.get("category")!=p.get("category")])[:3]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
@@ -1132,7 +1182,7 @@ def main():
         open(os.path.join(OUT, "blog", p["slug"] + ".html"), "w").write(post_page(p))
     # Regenerate sitemap with blog URLs (indexable — no noindex anywhere)
     urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("saved", "0.7"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)
     for p in POSTS:

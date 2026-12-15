@@ -316,7 +316,7 @@ User order 2026-12-14: four articles daily (8:50 AM, 11:50 AM, 2:50 PM, 4:50 PM 
 | 8:50 AM (Article 1) | clickup vs asana | 1,300 | 15 | /blog/clickup-vs-asana | Published in this run |
 | 11:50 AM (Article 2) | onboarding checklist | 1,600 | 17 | /blog/employee-onboarding-checklist | Published in this run |
 | 2:50 PM (Article 3) | best AI tools under $20 | est. 10–100 | very low (estimate) | /blog/best-ai-tools-under-20 | Published in this run |
-| 4:50 PM (Article 4) | chatgpt vs claude | est. 1,000–10,000 | not verified | /blog/chatgpt-vs-claude | Queued — Search Console already showed impressions for this slug Dec 13 |
+| 4:50 PM (Article 4) | chatgpt vs claude | est. 1,000–10,000 | not verified | /blog/chatgpt-vs-claude | Published in this run |
 
 Price verification 2026-12-14 (web search, vendor pricing as reported Dec 2026): ClickUp renamed entry plan Unlimited $7 → Core $9/user/mo billed annually ($12 monthly), Business $17 ($25 monthly), Free Forever unlimited members/60 MB/5 Spaces/100 automations — sources checked Dec 10, 2026 pricing page reports. Asana Starter $10.99 billed annually ($13.49 monthly), Advanced $24.99, seat steps past 5. Site updated: ClickUp product $7 → $9 everywhere (homepage, product page, category, 5 older articles).
 
@@ -352,3 +352,22 @@ Also found, reserve queue: otter ai alternatives (390/mo, KD 30, Semrush Nov 202
 Daily rule confirmed in cron `saaschoice-daily-tasks` (8:50 AM PKT): step 1 keyword research high-traffic low-competition, update this file, pick 4 topics. No schedule change needed 2026-12-14.
 
 Sources: https://saasgoodies.com/saas-keyword-research/ ; https://cjdigitals.com/resources/blogs/saas-content-marketing/ ; https://thenicheguru.com/niche-investigation/b2b-saas-niche-report/ ; https://help.meetergo.com/en/partners/marketing-kit ; https://www.shipsite.ai/radar/144-prowritingaid ; http://icpkeywords.com/blog/ahrefs-vs-se-ranking ; https://revpages.ai/guides/best-keywords-for-saas
+
+Price verification 2026-12-14 (Article 4, web search Dec 2026 vendor pricing reports checked Dec 12): ChatGPT Plus $20/mo monthly only, Claude Pro $20/mo or $17/mo billed annually ($200 up front), both free plans — match site product prices, no product change. Blog 20 posts, 76 products, sitemap 113 URLs, Vercel production dpl_9mhVGXSPeaD3pqrZryGASowt5y8a READY, article live 200 no noindex. Indexing: sitemap updated for Google re-read; no separate Search Console request (daily quota used earlier today).
+
+---
+
+## 12. DAILY REFRESH 2026-12-15 — today's four article topics
+
+From §11 queue (volumes/KD dated 2026-12-14 research, not re-invented). Blog 20 posts, 76 products, sitemap 113 URLs at day start; homepage/blog/post/category/product/sitemap/robots verified 200, no noindex.
+
+| Slot | Keyword | Volume/mo | KD | Slug | Status |
+|---|---|---|---|---|---|
+| 8:50 AM (Article 1) | email marketing for small business | 1,600 | 4 | /blog/email-marketing-for-small-business | Published in this run |
+| 11:50 AM (Article 2) | mailchimp alternatives | 1,000 | 8 (another source 22) | /blog/mailchimp-alternatives | Queued |
+| 2:50 PM (Article 3) | quickbooks alternatives | 2,900 | not verified, est. medium | /blog/quickbooks-alternatives | Queued |
+| 4:50 PM (Article 4) | typeform alternatives | ~2,000 (example figure) | not verified, est. low-medium | /blog/typeform-alternatives | Queued |
+
+Price verification 2026-12-15 (web search, vendor pricing as reported Nov–Dec 2026): Brevo free 300 emails/day up to 100,000 contacts, Starter $9/mo for 5,000 emails; Mailchimp free cut Feb 2026 to 250 contacts/500 sends, Essentials $13/mo at 500 contacts (~$75 at 5,000); Kit free to 10,000 subscribers no automations, Creator $39/mo at 1,000 ($139 at 10,000); Systeme.io free 2,000 contacts, Startup $17/mo; ActiveCampaign Starter $15/mo billed yearly at 1,000 contacts, 14-day trial, no free plan. All match site product prices — no product price change needed.
+
+Competitor note: email-marketing SERPs lead with headline prices; the differentiator used here is billing-model math (contacts stored vs emails sent) with real list-size examples.
