@@ -4,9 +4,11 @@ import os, json, re
 OUT = os.path.dirname(os.path.abspath(__file__))
 GA_MEASUREMENT_ID = "G-JRH20YBNVS"
 GA_SNIPPET = (
-    f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>'
+    '<link rel="preconnect" href="https://www.googletagmanager.com">'
     '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-    f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');</script>"
+    f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');"
+    "addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;"
+    f"s.src='https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';document.head.appendChild(s);}},800);}});</script>"
 )
 
 PRODUCTS = [
@@ -307,7 +309,7 @@ def card(p, show_terms=True, compact=False):
     try_label = "Try Now Free →" if fi and fi[0]=="Free Plan" else "Start Free Trial →"
     primary = (f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{try_label}</a>' if fi else f'<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>')
     return f'''<article class="card" data-cat="{cat}">
-      <div class="product-img"><img src="{img}" alt="{name}" loading="lazy">{free_badge}</div>
+      <div class="product-img"><img src="{img}" alt="{name}" width="112" height="112" loading="lazy" decoding="async">{free_badge}</div>
       <h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p>
       <div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor's rating</span></div>
       {"" if compact else f'<p class="bestfor">Best for: <b>{bestfor}</b></p>'}
@@ -353,12 +355,12 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261215a" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215a">
+<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261215b" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215b">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/favicon.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
 {schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
 <div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>
 <button id="to-top" aria-label="Back to top">↑</button><div id="toast" role="status" aria-live="polite"></div>
-<script src="/app.js?v=20261214e" defer></script></body></html>'''
+<script src="/app.min.js?v=20261215b" defer></script></body></html>'''
     html=re.sub(r'<img class="post-inline-img"([^>]*?)>',r'<img class="post-inline-img" width="88" height="88" decoding="async"\1>',html)
     html=re.sub(r'(<img[^>]*loading="lazy")(?![^>]*decoding)',r'\1 decoding="async"',html)
     return re.sub(r'>\s+<','><',html).strip()
@@ -371,7 +373,7 @@ try_now = [_by_name[n] for n in ["HubSpot","ClickUp","Canva Pro","ChatGPT Plus",
 def try_card(p):
     name,cat,price,note,url,dom,mono,color,tag,desc,feats,img=p
     fi=free_info(name); rating,bestfor,pros=EDITOR[name]
-    return f'<article class="card"><div class="product-img"><img src="{img}" alt="{name}" loading="lazy"><span class="free-badge">{fi[0]}</span></div><h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p><div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor\'s rating</span></div><p class="desc">{desc}</p><p class="free-terms"><strong>{fi[0]}:</strong> {fi[1]}</p><a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">Try Now Free \u2192</a><div class=ca><button data-f={product_slug(p)}>♡</button><button data-c={product_slug(p)}>⇄</button></div><a class="btn ghost" href="/product/{product_slug(p)}">View Details</a></article>'
+    return f'<article class="card"><div class="product-img"><img src="{img}" alt="{name}" width="112" height="112" loading="lazy" decoding="async"><span class="free-badge">{fi[0]}</span></div><h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p><div class="rating"><span class="stars">{stars(rating)}</span><strong>{rating}/5</strong><span>Editor\'s rating</span></div><p class="desc">{desc}</p><p class="free-terms"><strong>{fi[0]}:</strong> {fi[1]}</p><a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">Try Now Free \u2192</a><div class=ca><button data-f={product_slug(p)}>♡</button><button data-c={product_slug(p)}>⇄</button></div><a class="btn ghost" href="/product/{product_slug(p)}">View Details</a></article>'
 chips = "".join(f'<button class="chip{" on" if c=="All" else ""}" data-c="{c}" onclick="filterCat(\'{c}\')">{c}</button>' for c in ["All"]+CATS)
 CAT_IMG = {"AI Tools":"/images/openai.svg","Productivity":"/images/notion.svg","Marketing & SEO":"/images/semrush.svg","Design":"/images/canva.svg","Business & CRM":"/images/hubspot.svg","Developer Tools":"/images/github.svg"}
 CAT_GUIDE = {"AI Tools": ("/blog/best-ai-tools-small-business-2026", "best AI tools for small business"), "Productivity": ("/blog/best-project-management-tools-compared", "best project management tools"), "Marketing & SEO": ("/blog/best-seo-tools-beginners", "best SEO tools for beginners"), "Design": ("/blog/best-design-tools-non-designers", "best design tools for non-designers"), "Business & CRM": ("/blog/best-crm-software-small-business", "best CRM software for small business"), "Developer Tools": ("/blog", "SaaSChoice blog")}
@@ -393,9 +395,9 @@ home = f'''<section class="hero"><div class="wrap hero-in"><div><span class="pil
 <section class="wrap" id="popular"><h2>🔥 Popular right now</h2><p class="sub">Frequently compared by our readers.</p><div class="grid">{''.join(card(p,False,True) for p in popular)}</div></section>
 <section class="wrap" id="products"><h2>All products</h2><p class="sub">Filter by category, or open a product page for alternatives and FAQs. Prices can change, so confirm on the seller's site.</p><div class="chips">{chips}</div><p class="sub" id="result-count" aria-live="polite"></p><div class="grid">{''.join(card(p,False,True) for p in PRODUCTS)}</div><p class="no-results" id="no-results">No products match your search — try a different keyword or category.</p></section>
 <section class="wrap" id="latest-posts"><h2>📝 Popular guides from the blog</h2><p class="sub">Guides written for people buying software, not for other marketers.</p><div class="blog-grid">
-<a class="post-card" href="/blog/slack-vs-teams"><img src="/images/slack.svg" alt="Microsoft Teams vs Slack comparison"><div><span class="post-cat">Productivity</span><h3><strong>Microsoft Teams vs Slack: Which Is Better in 2026?</strong></h3><p>Teams Essentials $4 vs Slack Pro $7.25 per user/month — free plans, meetings and apps compared.</p><span class="post-meta">10 Dec 2026 • 8 min read</span></div></a>
-<a class="post-card" href="/blog/trello-vs-asana"><img src="/images/trello.svg" alt="Trello vs Asana comparison"><div><span class="post-cat">Productivity</span><h3><strong>Trello vs Asana (2026): Pricing, Free Plans &amp; Verdict</strong></h3><p>Trello Standard $5 vs Asana Starter $10.99 — boards, timelines and free-plan limits.</p><span class="post-meta">13 Dec 2026 • 7 min read</span></div></a>
-<a class="post-card" href="/blog/clickup-vs-asana"><img src="/images/clickup-vs-asana.svg" alt="ClickUp vs Asana comparison"><div><span class="post-cat">Productivity</span><h3><strong>ClickUp vs Asana: Which Fits Your Team in 2026?</strong></h3><p>Core $9 vs Starter $10.99 pricing, free-plan limits and automations compared.</p><span class="post-meta">14 Dec 2026 • 7 min read</span></div></a>
+<a class="post-card" href="/blog/slack-vs-teams"><img src="/images/slack.svg" alt="Microsoft Teams vs Slack comparison" width="64" height="64" loading="lazy" decoding="async"><div><span class="post-cat">Productivity</span><h3><strong>Microsoft Teams vs Slack: Which Is Better in 2026?</strong></h3><p>Teams Essentials $4 vs Slack Pro $7.25 per user/month — free plans, meetings and apps compared.</p><span class="post-meta">10 Dec 2026 • 8 min read</span></div></a>
+<a class="post-card" href="/blog/trello-vs-asana"><img src="/images/trello.svg" alt="Trello vs Asana comparison" width="64" height="64" loading="lazy" decoding="async"><div><span class="post-cat">Productivity</span><h3><strong>Trello vs Asana (2026): Pricing, Free Plans &amp; Verdict</strong></h3><p>Trello Standard $5 vs Asana Starter $10.99 — boards, timelines and free-plan limits.</p><span class="post-meta">13 Dec 2026 • 7 min read</span></div></a>
+<a class="post-card" href="/blog/clickup-vs-asana"><img src="/images/clickup-vs-asana.svg" alt="ClickUp vs Asana comparison" width="64" height="64" loading="lazy" decoding="async"><div><span class="post-cat">Productivity</span><h3><strong>ClickUp vs Asana: Which Fits Your Team in 2026?</strong></h3><p>Core $9 vs Starter $10.99 pricing, free-plan limits and automations compared.</p><span class="post-meta">14 Dec 2026 • 7 min read</span></div></a>
 </div><p style="text-align:center;margin-top:22px"><a class="btn big" href="/blog">Read All Blog Posts →</a></p></section>
 <section class="wrap trust"><h2>Why shop with SaaSChoice?</h2><p class="sub">Not sure where to start? Read our <a href="/blog"><strong>SaaSChoice blog</strong></a> — practical guides like the <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business</strong></a> and the <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business</strong></a> — or learn more on our <a href="/about"><strong>About Us</strong></a> page.</p><div class="trust-grid"><div><h3>✓ Official sellers only</h3><p>Buy Now takes you to the real product website — never a fake checkout.</p></div><div><h3>✓ Prices, labeled</h3><p>Every price says 'from' because plans differ. We show the starting point, not a teaser discount.</p></div><div><h3>✓ No extra cost to you</h3><p>If we earn a commission, the seller pays it — your price stays the same.</p></div></div></section>'''
 open(os.path.join(OUT,"index.html"),"w").write(page("Best SaaS, AI Tools & Digital Products — Compare & Buy","Compare the best SaaS, AI tools and digital products — ChatGPT, Notion, Canva, Semrush, HubSpot and more. Buy from official sellers.",home,"index.html",schema=[breadcrumb([("Home","/")])]))
