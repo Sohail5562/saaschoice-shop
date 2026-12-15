@@ -365,7 +365,7 @@ From §11 queue (volumes/KD dated 2026-12-14 research, not re-invented). Blog 20
 |---|---|---|---|---|---|
 | 8:50 AM (Article 1) | email marketing for small business | 1,600 | 4 | /blog/email-marketing-for-small-business | Published in this run |
 | 11:50 AM (Article 2) | mailchimp alternatives | 1,000 | 8 (another source 22) | /blog/mailchimp-alternatives | Published in this run |
-| 2:50 PM (Article 3) | quickbooks alternatives | 2,900 | not verified, est. medium | /blog/quickbooks-alternatives | Queued |
+| 2:50 PM (Article 3) | quickbooks alternatives | 2,900 | not verified, est. medium | /blog/quickbooks-alternatives | Published in this run |
 | 4:50 PM (Article 4) | typeform alternatives | ~2,000 (example figure) | not verified, est. low-medium | /blog/typeform-alternatives | Queued |
 
 Price verification 2026-12-15 (web search, vendor pricing as reported Nov–Dec 2026): Brevo free 300 emails/day up to 100,000 contacts, Starter $9/mo for 5,000 emails; Mailchimp free cut Feb 2026 to 250 contacts/500 sends, Essentials $13/mo at 500 contacts (~$75 at 5,000); Kit free to 10,000 subscribers no automations, Creator $39/mo at 1,000 ($139 at 10,000); Systeme.io free 2,000 contacts, Startup $17/mo; ActiveCampaign Starter $15/mo billed yearly at 1,000 contacts, 14-day trial, no free plan. All match site product prices — no product price change needed.
@@ -373,3 +373,5 @@ Price verification 2026-12-15 (web search, vendor pricing as reported Nov–Dec 
 Competitor note: email-marketing SERPs lead with headline prices; the differentiator used here is billing-model math (contacts stored vs emails sent) with real list-size examples.
 
 Price verification 2026-12-15 (Article 2, web search Dec 2026 vendor pricing reports): Mailchimp free 250 contacts/500 sends, Essentials $13/mo at 500 contacts (~$75 at 5,000); Brevo free 300 emails/day, Starter $9/mo for 5,000 emails; Kit free to 10,000 subscribers no automations, Creator $39/mo at 1,000; Systeme.io free 2,000 contacts, Startup $17/mo; ActiveCampaign Starter $15/mo billed yearly ($19 monthly) at 1,000 contacts, 14-day trial. All match site product prices — no product price change needed. Blog 22 posts, sitemap 116 URLs.
+
+Price verification 2026-12-15 (Article 3, web search Dec 2026 vendor pricing reports): QuickBooks Simple Start $38/mo 1 user, Essentials $85 3 users, Plus $140 5 users, limited free 2 invoices; Xero Early $27/Growing $59/Established $97 unlimited users; FreshBooks Lite $23 5 clients, Plus $43, Premium $70, +$11/team member; Wave Starter free unlimited invoices, Pro $19/mo; Zoho Books free under $50k revenue, Standard $15/mo billed yearly. Site product prices match — no product change. Blog 23 posts, sitemap 131 URLs.
