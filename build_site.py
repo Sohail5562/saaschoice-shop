@@ -327,13 +327,13 @@ def card(p, show_terms=True, compact=False):
 def nav(active=""):
     links = [("Home","/"),("Free Tools","/free-tools"),("Compare","/compare"),("Tool Finder","/tool-finder"),("Blog","/blog"),("Saved ♥","/saved"),("About Us","/about"),("Contact Us","/contact")]
     items = "".join(f'<a href="{h}" class="{"on" if h==active or (h=="/blog" and active.startswith("blog")) else ""}">{t}{'<span id="fav-count" style="display:none"></span>' if h=="/saved" else ""}</a>' for t,h in links)
-    return f'''<header><div class="topbar">{len(PRODUCTS)} SaaS &amp; AI tools, compared side by side • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    return f'''<header><div class="topbar">{len(PRODUCTS)} SaaS &amp; AI tools, compared side by side • Updated December 2026</div><div class="wrap nav"><a class="brand" href="/"><img class="mark" src="/images/logo-mark.svg" alt="SaaSChoice.shop logo" width="38" height="38"> SaaS<span>Choice</span><em>.shop</em></a>
     <nav>{items}</nav><a class="btn small" href="/#products">Shop SaaS →</a>
     <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button></div></header>'''
 
 def footer():
     return '''<footer><div class="wrap foot">
-    <div><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
+    <div><a class="brand" href="/"><img class="mark" src="/images/logo-mark.svg" alt="SaaSChoice.shop logo" width="38" height="38"> SaaS<span>Choice</span><em>.shop</em></a>
     <p>We compare SaaS and AI tools on price and features, then link you straight to the seller.</p></div>
     <div><h4>Shop</h4><a href="/category/ai-tools">AI Tools</a><a href="/category/productivity">Productivity</a><a href="/category/marketing-seo">Marketing &amp; SEO</a><a href="/category/design">Design</a><a href="/category/business-crm">Business &amp; CRM</a><a href="/category/developer-tools">Developer Tools</a><a href="/free-tools">Free Tools &amp; Trials</a><a href="/compare">Compare Tools</a><a href="/tool-finder">Tool Finder Quiz</a><a href="/saved">Saved Tools ♥</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
     <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="/author">Our Editors</a></div>
@@ -355,8 +355,10 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261215b" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215b">
-<script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/favicon.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
+<link rel="apple-touch-icon" href="/images/logo-mark.svg">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#ffffff"><link rel="preload" href="/style.min.css?v=20261215c" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215c">
+<script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/images/logo.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
 {schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
 <div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>
 <button id="to-top" aria-label="Back to top">↑</button><div id="toast" role="status" aria-live="polite"></div>

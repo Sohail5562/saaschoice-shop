@@ -19,8 +19,8 @@ a{color:var(--emerald);text-decoration:none}
 header{background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--line),0 4px 16px rgba(10,31,51,.06)}
 .nav{display:flex;align-items:center;gap:28px;height:68px}
 .brand{font-family:Georgia,serif;font-weight:700;font-size:22px;color:var(--navy)!important;display:flex;align-items:center;gap:10px}
-.brand span{color:var(--emerald)}
-.brand em{font-style:normal;color:#8fa8c0;font-size:13px;font-family:Inter,system-ui,sans-serif;font-weight:600}
+.brand span{color:#f43f5e}
+.brand em{font-style:normal;color:#f97316;font-size:13px;font-family:Inter,system-ui,sans-serif;font-weight:600}
 .mark{display:inline-flex;width:38px;height:38px;border-radius:9px;background:var(--emerald);color:#fff!important;align-items:center;justify-content:center;font-size:20px;font-family:Georgia,serif}
 nav{display:flex;gap:26px;margin-left:auto}
 nav a{color:var(--mut);font-weight:600;font-size:15px}
@@ -130,7 +130,7 @@ footer{background:#071426;color:#b9c9da;margin-top:40px;border-top:5px solid var
 .foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding:52px 24px 28px}
 .foot .brand{color:#fff}
 .foot h4{color:#fff;margin:0 0 10px;font-family:Inter,system-ui,sans-serif}
-.foot a{display:block;color:#8fa8c0;margin:7px 0;font-size:14px}
+.foot a{display:block;color:#f97316;margin:7px 0;font-size:14px}
 .foot a:hover{color:#fff}
 .copy{border-top:1px solid #1e3a56;text-align:center;padding:18px;font-size:13px;color:#64748b}
 @media(max-width:900px){
@@ -356,3 +356,6 @@ h2::before{animation:growBar 1.4s ease both;transform-origin:left}
 .product-img{padding:22px}
 .product-img img{width:auto;height:auto;max-width:112px;max-height:112px;object-fit:contain;object-position:center;display:block;margin:auto}
 @media(max-width:600px){.product-img{padding:18px}.product-img img{max-width:92px;max-height:92px}}
+
+.brand img.mark{width:38px;height:38px;border-radius:10px;object-fit:cover;background:none;flex:none}
+@media(max-width:640px){.brand img.mark{width:34px;height:34px}}
