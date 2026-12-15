@@ -3,6 +3,17 @@
  "cleanUrls": false,
  "redirects": [
   {
+   "source": "/",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.saaschoice.shop"
+    }
+   ],
+   "destination": "https://saaschoice.shop/",
+   "permanent": true
+  },
+  {
    "source": "/:path*",
    "has": [
     {
