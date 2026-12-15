@@ -359,3 +359,10 @@ h2::before{animation:growBar 1.4s ease both;transform-origin:left}
 
 .brand img.mark{width:38px;height:38px;border-radius:10px;object-fit:cover;background:none;flex:none}
 @media(max-width:640px){.brand img.mark{width:34px;height:34px}}
+
+/* header logo fix 2026-12-15: single horizontal Market Bag logo, white bg, never cropped */
+.brand{flex:none;gap:0;line-height:0}
+.brand img.brand-logo{width:198px;height:48px;max-width:none;object-fit:contain;object-position:left center;display:block;background:#fff;border-radius:10px}
+.foot .brand img.brand-logo{background:#fff}
+@media(max-width:640px){.brand img.brand-logo{width:168px;height:41px}.nav{gap:10px}}
+@media(max-width:360px){.brand img.brand-logo{width:148px;height:36px}}
