@@ -1156,7 +1156,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "mailchimp-alternatives",
-"title": "Best Mailchimp Alternatives in 2026: Cheaper Picks",
+"title": "Best Mailchimp Alternatives 2026: Cheaper Picks",
 "meta": "The best Mailchimp alternatives in 2026: Brevo from $9, Kit free to 10,000 subscribers, Systeme.io from $17 — real prices, free plans and switching advice.",
 "category": "Marketing & SEO", "image": "/images/mailchimp-alternatives.svg", "read": "7 min read", "date": "15 December 2026", "date_short": "15 Dec 2026",
 "excerpt": "Mailchimp is easy to start and expensive to grow. These alternatives keep the simple sending, drop the contact-based price climb, and several stay free far longer.",
@@ -1207,7 +1207,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "quickbooks-alternatives",
-"title": "Best QuickBooks Alternatives for Small Business in 2026",
+"title": "Best QuickBooks Alternatives 2026 for Small Teams",
 "meta": "The best QuickBooks alternatives in 2026: Xero from $27, FreshBooks from $23, Wave free and Zoho Books from $15 — real prices, user limits and honest trade-offs.",
 "category": "Business & CRM", "image": "/images/quickbooks-alternatives.svg", "read": "7 min read", "date": "15 December 2026", "date_short": "15 Dec 2026",
 "excerpt": "QuickBooks is the accountant standard, but its price climbs fast once you need a second user. These alternatives keep the books clean for less — one is genuinely free.",
