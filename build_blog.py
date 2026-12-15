@@ -1183,7 +1183,7 @@ def main():
     for p in POSTS:
         open(os.path.join(OUT, "blog", p["slug"] + ".html"), "w").write(post_page(p))
     # Regenerate sitemap with blog URLs (indexable — no noindex anywhere)
-    urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("saved", "0.7"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
+    urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("saved", "0.7"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)

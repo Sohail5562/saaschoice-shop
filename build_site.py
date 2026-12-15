@@ -336,7 +336,7 @@ def footer():
     <div><a class="brand" href="/"><span class="mark">S</span> SaaS<span>Choice</span><em>.shop</em></a>
     <p>We compare SaaS and AI tools on price and features, then link you straight to the seller.</p></div>
     <div><h4>Shop</h4><a href="/category/ai-tools">AI Tools</a><a href="/category/productivity">Productivity</a><a href="/category/marketing-seo">Marketing &amp; SEO</a><a href="/category/design">Design</a><a href="/category/business-crm">Business &amp; CRM</a><a href="/category/developer-tools">Developer Tools</a><a href="/free-tools">Free Tools &amp; Trials</a><a href="/compare">Compare Tools</a><a href="/tool-finder">Tool Finder Quiz</a><a href="/saved">Saved Tools ♥</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
-    <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+    <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="/author">Our Editors</a></div>
     <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
@@ -413,6 +413,11 @@ about = '''<h1>About Us</h1><p><strong>SaaSChoice.shop</strong> is a curated mar
 <h2>What we are not</h2><p>We do not sell software ourselves, process payments, or provide customer support for the products listed. After you click Buy Now, your purchase, account and support are handled by the official seller. Contact us any time with feedback or a product suggestion — we read every message.</p>'''
 open(os.path.join(OUT,"about.html"),"w").write(simple("About Us","About SaaSChoice.shop — a curated marketplace for SaaS, AI tools and digital products.",about,"about.html"))
 
+author = """<h1>Our Editors — How We Review Software</h1><p><strong>SaaSChoice.shop editors</strong> compare SaaS and AI tools for small teams. We are a small editorial team based in Pakistan, writing for readers in the USA, UK, Canada, Australia and worldwide.</p>
+<h2>How we work</h2><ul><li>Starting prices and free-plan limits are checked against official vendor pricing pages, with the check month shown in our guides.</li><li>Editor ratings are our editors' judgment, labelled on every card — never invented user reviews or review counts.</li><li>We do not claim hands-on testing unless a guide says so and shows the evidence.</li><li>Affiliate commission never changes your price and does not buy a better rating. See our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>.</li><li>Corrections are welcome: <a href="/contact"><strong>contact us</strong></a> and we will re-check the vendor page.</li></ul>
+<h2>Start here</h2><p>Read our <a href="/blog"><strong>buying guides</strong></a>, try <a href="/free-tools"><strong>free tools and trials</strong></a>, compare tools in our <a href="/compare"><strong>comparison tool</strong></a>, or learn more <a href="/about"><strong>about SaaSChoice.shop</strong></a>.</p>"""
+open(os.path.join(OUT,"author.html"),"w").write(simple("Our Editors & Review Method","Meet the SaaSChoice.shop editors: how we check prices and free-plan limits, label editor ratings, handle affiliate links, and correct mistakes.",author,"author.html"))
+
 contact = '''<h1>Contact Us</h1><p>Questions, feedback or a product you'd like us to list? Send us a message — we usually reply within 2 business days.</p>
 <form id="contact-form" action="https://formsubmit.co/ajax/gleathertex@gmail.com" method="POST"><input type="hidden" name="_subject" value="New message from SaaSChoice.shop"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><label>Your name<input required name="name" placeholder="Your name"></label><label>Your email<input required type="email" name="email" placeholder="you@example.com"></label><label>Subject<select name="subject"><option>General question</option><option>Product suggestion</option><option>Report a broken link</option><option>Business / partnership</option></select></label><label>Message<textarea required name="message" rows="6" placeholder="How can we help?"></textarea></label><button class="btn buy" type="submit">Send Message →</button></form>
 <p id="form-ok" style="display:none;background:#dcfce7;border:1px solid #86efac;padding:14px;border-radius:10px;margin-top:16px">✅ Thank you! Your message has been sent. We will get back to you soon.</p>
@@ -421,14 +426,14 @@ contact = '''<h1>Contact Us</h1><p>Questions, feedback or a product you'd like u
 <p>You can also reach us by email: <a href="mailto:hello@saaschoice.shop">hello@saaschoice.shop</a></p>'''
 open(os.path.join(OUT,"contact.html"),"w").write(simple("Contact Us","Contact SaaSChoice.shop — questions, feedback and product suggestions.",contact,"contact.html"))
 
-privacy = '''<h1>Privacy Policy</h1><p><em>Last updated: 14 December 2026.</em></p>
+privacy = '''<h1>Privacy Policy</h1><p><em>Last updated: 15 December 2026.</em></p>
 <h2>What we collect</h2><p>We do not run user accounts and we do not sell software, so we do not collect payment details. If you use our contact form, we receive the name, email and message you send, and use them only to reply to you.</p>
-<h2>Cookies &amp; analytics</h2><p>We use Google Analytics 4 to understand how people use this site: which pages they visit, roughly where visitors come from, what device and browser they use, and which Buy Now or Try Now buttons they click. Google Analytics sets cookies (such as _ga) to tell visits apart. It does not give us your name, email address or payment details, and we do not use it to identify you personally.</p><p>You can block or delete cookies in your browser settings at any time, or use Google\'s <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="nofollow noopener">Analytics opt-out add-on</a>. The site works the same either way. If we add advertising (for example Google AdSense) later, we will update this page first.</p>
+<h2>Cookies &amp; analytics</h2><p>We use Google Analytics 4 to understand how people use this site: which pages they visit, roughly where visitors come from, what device and browser they use, and which Buy Now or Try Now buttons they click. Google Analytics sets cookies (such as _ga) to tell visits apart. It does not give us your name, email address or payment details, and we do not use it to identify you personally.</p><p>You can block or delete cookies in your browser settings at any time, or use Google\'s <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="nofollow noopener">Analytics opt-out add-on</a>. The site works the same either way. Third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits. You may opt out of personalised advertising by visiting Google Ads Settings (adssettings.google.com) or aboutads.info. If advertising is enabled on this site, this section applies from that date.</p>
 <h2>Third-party links</h2><p>Buy Now buttons link to official seller websites. Those sites have their own privacy policies and are not covered by this policy. We recommend reading their policies before you buy.</p>
 <h2>Your rights</h2><p>You may ask us to delete any message you sent us by emailing hello@saaschoice.shop. We will never sell your personal information.</p>
 <h2>Related</h2><p>See also: our <a href="/blog"><strong>SaaSChoice blog</strong></a>, our <a href="/about"><strong>About Us</strong></a> page, and <a href="/contact"><strong>contact us</strong></a> if you have a question.</p>
 <h2>Contact</h2><p>Questions about this policy: hello@saaschoice.shop</p>'''
-open(os.path.join(OUT,"privacy.html"),"w").write(simple("Privacy Policy","Privacy Policy for SaaSChoice.shop.",privacy,"privacy.html"))
+open(os.path.join(OUT,"privacy.html"),"w").write(simple("Privacy Policy","How SaaSChoice.shop handles data: contact messages, Google Analytics cookies, advertising cookies and opt-outs, third-party seller links, and your rights.",privacy,"privacy.html"))
 
 terms = '''<h1>Terms &amp; Conditions</h1><p><em>Last updated: 10 December 2026.</em></p>
 <h2>What this site is</h2><p>SaaSChoice.shop is an affiliate marketplace. We display products from other companies and link to their official websites. We do not sell, deliver or support those products, and we do not process payments.</p>
@@ -437,14 +442,14 @@ terms = '''<h1>Terms &amp; Conditions</h1><p><em>Last updated: 10 December 2026.
 <h2>Liability</h2><p>Your purchase is a contract between you and the seller. We are not liable for the quality, performance or support of any product listed, or for any loss arising from its use.</p>
 <h2>Related</h2><p>See also: our <a href="/blog"><strong>SaaSChoice blog</strong></a>, our <a href="/about"><strong>About Us</strong></a> page, and <a href="/contact"><strong>contact us</strong></a> if you have a question.</p>
 <h2>Changes</h2><p>We may update these terms at any time. Continued use of the site after a change means you accept the new terms.</p>'''
-open(os.path.join(OUT,"terms.html"),"w").write(simple("Terms & Conditions","Terms & Conditions for SaaSChoice.shop.",terms,"terms.html"))
+open(os.path.join(OUT,"terms.html"),"w").write(simple("Terms & Conditions","Terms for using SaaSChoice.shop: we are an affiliate marketplace linking to official sellers, prices are starting prices to confirm before buying.",terms,"terms.html"))
 
 aff = '''<h1>Affiliate Disclosure</h1><p><em>Last updated: 14 December 2026.</em></p>
 <p>SaaSChoice.shop is a participant in affiliate marketing programmes. When you click a <strong>Buy Now</strong> button and make a purchase on the official seller's website, we may earn a commission — at <strong>no extra cost to you</strong>.</p>
 <p>Our affiliate relationships do not influence which products we list or how we describe them. We only list products from established, reputable companies, and we label prices as starting prices. Systeme.io links on this site are active affiliate links. Some other Buy Now links currently point directly to the official product site while our affiliate programme enrolments are being reviewed; affiliate tracking IDs will be added to those links as each programme approves us, without changing your price.</p>
 <p>Thank you for supporting the site by using our links — it helps us keep the comparisons free for everyone.</p>
 <p>Related: read our <a href="/blog"><strong>SaaSChoice blog</strong></a>, learn more on our <a href="/about"><strong>About Us</strong></a> page, or <a href="/contact"><strong>contact us</strong></a>.</p>'''
-open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate Disclosure","Affiliate Disclosure for SaaSChoice.shop — how we earn commission.",aff,"affiliate-disclosure.html"))
+open(os.path.join(OUT,"affiliate-disclosure.html"),"w").write(simple("Affiliate Disclosure","How SaaSChoice.shop earns affiliate commission at no extra cost to you, which links are active affiliate links, and how listings are chosen.",aff,"affiliate-disclosure.html"))
 
 
 PRODUCT_GUIDES = {
@@ -578,8 +583,8 @@ open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","You
 
 
 # sitemap + robots + README
-pages = ["","free-tools","compare","tool-finder","saved","about","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
+pages = ["","free-tools","compare","tool-finder","saved","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")
