@@ -354,8 +354,8 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/images/logo-mark.svg">
+<link rel="icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml"><link rel="shortcut icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon-market-bag.svg?v=20261215e">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#ffffff"><link rel="preload" href="/style.min.css?v=20261215d" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215d">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/images/logo.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
