@@ -327,7 +327,7 @@ POSTS += [
 {
 "slug": "slack-vs-teams",
 "title": "Teams vs Slack 2026: $4 vs $7.25 — Which Wins?",
-"meta": "Microsoft Teams vs Slack in 2026: Teams Essentials $4 vs Slack Pro $7.25 per user/month, free plans, meetings and apps compared for small teams.",
+"meta": "Microsoft Teams vs Slack (updated Dec 2026): Teams $4 vs Slack $7.25 per user/month, free-plan limits, meetings and apps — see which wins for small teams.",
 "category": "Productivity", "image": "/images/slack.svg", "read": "8 min read",
 "excerpt": "Slack or Teams? Price, meetings, apps and the Microsoft 365 question — the honest comparison for a small team choosing once.",
 "body": """
@@ -435,7 +435,7 @@ POSTS += [
 {
 "slug": "notion-vs-obsidian",
 "title": "Notion vs Obsidian 2026: Free vs Paid Compared",
-"meta": "Notion vs Obsidian compared for 2026: price, free plans, collaboration, offline notes, databases and privacy, so you pick the right notes app first time.",
+"meta": "Notion vs Obsidian (updated Dec 2026): free vs paid, collaboration, offline notes, databases and privacy — pick the right notes app first time.",
 "category": "Productivity", "image": "/images/obsidian.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
 "excerpt": "Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose between them without paying for the wrong one.",
 "body": """
@@ -722,7 +722,7 @@ POSTS += [
 {
 "slug": "monday-vs-asana",
 "title": "Monday vs Asana 2026: Price & Features Compared",
-"meta": "Monday vs Asana in 2026: Monday from $9 vs Asana Starter $10.99 per user/month, seat rules, automations and timelines compared for small teams.",
+"meta": "Monday vs Asana (updated Dec 2026): $9 vs $10.99 per user/month, seat rules, automations and timelines — see which fits your team before you pay.",
 "category": "Productivity", "image": "/images/asana.svg", "read": "7 min read", "date": "13 December 2026", "date_short": "13 Dec 2026",
 "excerpt": "Monday.com is the visual builder, Asana is the structured planner. Here is what each really costs — and which one your team will actually use.",
 "body": """
@@ -840,7 +840,7 @@ POSTS += [
 {
 "slug": "trello-vs-asana",
 "title": "Trello vs Asana 2026: $5 vs $10.99 Compared",
-"meta": "Trello vs Asana in 2026: Trello Standard $5 vs Asana Starter $10.99 per user/month, free-plan limits and timelines — which should your team pick?",
+"meta": "Trello vs Asana (updated Dec 2026): $5 vs $10.99 per user/month, free-plan limits, boards vs timelines — which should your team pick? Verdict inside.",
 "category": "Productivity", "image": "/images/trello.svg", "read": "7 min read", "date": "13 December 2026", "date_short": "13 Dec 2026",
 "excerpt": "Trello is the board anyone can learn in an afternoon. Asana is the system that keeps deadlines honest. Here is what each really costs — and which one your team needs.",
 "body": """
