@@ -353,7 +353,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261214e" as="style"><link rel="stylesheet" href="/style.min.css?v=20261214e">
+<meta name="theme-color" content="#059669"><link rel="preload" href="/style.min.css?v=20261215a" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215a">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/favicon.svg"}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
 {schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
 <div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>

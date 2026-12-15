@@ -351,3 +351,8 @@ h2::before{animation:growBar 1.4s ease both;transform-origin:left}
 @keyframes growBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media(max-width:768px){.hero::before{width:220px;height:220px}.hero::after{width:180px;height:180px}.marquee-track{animation-duration:18s}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js .reveal{opacity:1!important;transform:none!important}.hero-in>div:first-child>*,.hero-card,.blog-hero h1,.prose h1{opacity:1!important;transform:none!important}}
+
+/* product card pictures: contain, centered, never cropped (2026-12-15) */
+.product-img{padding:22px}
+.product-img img{width:auto;height:auto;max-width:112px;max-height:112px;object-fit:contain;object-position:center;display:block;margin:auto}
+@media(max-width:600px){.product-img{padding:18px}.product-img img{max-width:92px;max-height:92px}}
