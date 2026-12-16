@@ -8,7 +8,7 @@ GA_SNIPPET = (
     '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
     f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');"
     "addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;"
-    f"s.src='https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';document.head.appendChild(s);}},800);}});</script>"
+    f"s.src='https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';document.head.appendChild(s);}},3000);}});</script>"
 )
 
 PRODUCTS = [
@@ -401,7 +401,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <link rel="icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml"><link rel="shortcut icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon-market-bag.svg?v=20261215e">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#ffffff"><link rel="preload" href="/style.min.css?v=20261215d" as="style"><link rel="stylesheet" href="/style.min.css?v=20261215d">
+<meta name="theme-color" content="#ffffff"><link rel="preload" href="/style.min.css?v=20261216a" as="style"><link rel="stylesheet" href="/style.min.css?v=20261216a">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://saaschoice.shop/#org","name":"SaaSChoice.shop","url":"https://saaschoice.shop/","logo":"https://saaschoice.shop/images/logo.svg","sameAs":["https://www.facebook.com/profile.php?id=61597139684280","https://www.instagram.com/saas.choice/","https://www.youtube.com/@SaaSChoiceShop","https://www.pinterest.com/SaaSChoiceShop/","https://www.threads.com/@saaschoice.shop","https://www.quora.com/profile/SaaS-Choice","https://www.linkedin.com/in/saaschoice-online-558845455/"]}},{{"@type":"WebSite","@id":"https://saaschoice.shop/#website","url":"https://saaschoice.shop/","name":"SaaSChoice.shop","publisher":{{"@id":"https://saaschoice.shop/#org"}}}}]}}</script>
 {schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
 <div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>

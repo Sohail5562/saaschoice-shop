@@ -366,3 +366,14 @@ h2::before{animation:growBar 1.4s ease both;transform-origin:left}
 .foot .brand img.brand-logo{background:#fff}
 @media(max-width:640px){.brand img.brand-logo{width:168px;height:41px}.nav{gap:10px}}
 @media(max-width:360px){.brand img.brand-logo{width:148px;height:36px}}
+
+/* mobile speed 2026-12-16: offscreen cards skip rendering; no infinite animations on phones */
+.card,.post-card,.cat-card{content-visibility:auto;contain-intrinsic-size:auto 420px}
+.post-card{contain-intrinsic-size:auto 180px}
+.cat-card{contain-intrinsic-size:auto 220px}
+@media(max-width:768px){
+ .hero,.topbar,.hero h1 u,.marquee-track,.pill,.hero-card,.mark,.free-badge,.btn.buy.try,.btn::after,.hero::before,.hero::after{animation:none!important}
+ .hero::before,.hero::after{display:none}
+ .card,.post-card,.cat-card,.btn,.chip{transition:none}
+ .card:hover,.post-card:hover,.cat-card:hover{transform:none;box-shadow:0 2px 6px rgba(10,31,51,.05)}
+}
