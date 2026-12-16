@@ -434,8 +434,8 @@ POSTS += [
 },
 {
 "slug": "notion-vs-obsidian",
-"title": "Notion vs Obsidian 2026: Free vs Paid Compared",
-"meta": "Notion vs Obsidian (updated Dec 2026): free vs paid, collaboration, offline notes, databases and privacy — pick the right notes app first time.",
+"title": "Notion vs Obsidian 2026: $10 vs Free — Which Wins?",
+"meta": "Notion vs Obsidian (updated Dec 2026): Notion $10 vs Obsidian free, collaboration, offline notes and privacy — pick the right notes app first time.",
 "category": "Productivity", "image": "/images/obsidian.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
 "excerpt": "Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose between them without paying for the wrong one.",
 "body": """
@@ -721,7 +721,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "monday-vs-asana",
-"title": "Monday vs Asana 2026: Price & Features Compared",
+"title": "Monday vs Asana 2026: $9 vs $10.99 — Which Wins?",
 "meta": "Monday vs Asana (updated Dec 2026): $9 vs $10.99 per user/month, seat rules, automations and timelines — see which fits your team before you pay.",
 "category": "Productivity", "image": "/images/asana.svg", "read": "7 min read", "date": "13 December 2026", "date_short": "13 Dec 2026",
 "excerpt": "Monday.com is the visual builder, Asana is the structured planner. Here is what each really costs — and which one your team will actually use.",
@@ -898,7 +898,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "clickup-vs-asana",
-"title": "ClickUp vs Asana: Which Fits Your Team in 2026?",
+"title": "ClickUp vs Asana 2026: $9 vs $10.99 Compared",
 "meta": "ClickUp vs Asana compared for small teams in 2026: Core $9 vs Starter $10.99 pricing, free-plan limits, seat rules, automations and which tool to buy.",
 "category": "Productivity", "image": "/images/clickup-vs-asana.svg", "read": "7 min read", "date": "14 December 2026", "date_short": "14 Dec 2026",
 "excerpt": "ClickUp packs tasks, docs, goals and chat into one cheaper workspace. Asana keeps projects structured and deadlines honest. Here is what each really costs in December 2026.",
@@ -1366,7 +1366,8 @@ POSTS += [
 
 
 def post_page(p):
-    others = ([q for q in POSTS if q["slug"] != p["slug"] and q.get("category")==p.get("category")] + [q for q in POSTS if q["slug"] != p["slug"] and q.get("category")!=p.get("category")])[:3]
+    TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
+    others = ([q for q in POSTS if q["slug"] in TOP and q["slug"] != p["slug"]] + [q for q in POSTS if q["slug"] != p["slug"] and q["slug"] not in TOP and q.get("category")==p.get("category")])[:4]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
     body = f'''<main class="wrap prose post-body">
 <img class="post-hero-img" src="{p["image"]}" alt="{p["title"]} featured image" width="96" height="96" fetchpriority="high" decoding="async">
@@ -1381,7 +1382,7 @@ def post_page(p):
     faqs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", p["body"], re.S)
     faq_items = [{"@type":"Question","name":re.sub(r"<[^>]+>","",q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r"<[^>]+>","",a).strip()}} for q,a in faqs if "?" in q]
     schema=[S.breadcrumb([("Home","/"),("Blog","/blog"),(p["title"],f"/blog/{p['slug']}")]),
-      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}"}]
+      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":"2026-12-16"}]
     if faq_items: schema.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq_items})
     return S.page(p["title"], p["meta"], body, f"blog/{p['slug']}.html", schema=schema)
 
