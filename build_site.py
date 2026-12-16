@@ -386,7 +386,7 @@ def footer():
     <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
-def page(title, desc, body, active="", schema=None, product_slug_attr=""):
+def page(title, desc, body, active="", schema=None, product_slug_attr="", robots="index,follow,max-image-preview:large"):
     body_attr=f' data-product="{product_slug_attr}"' if product_slug_attr else ""
     canonical = "/" if active in ("", "index.html") else "/" + active[:-5]
     schema_html = ""
@@ -398,7 +398,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr=""):
 <title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
 <meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{robots}">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
 <link rel="icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml"><link rel="shortcut icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon-market-bag.svg?v=20261215e">
@@ -610,7 +610,7 @@ for p in PRODUCTS:
     <p>Compare more options in <a href="/category/{CAT_SLUG[cat]}"><strong>{cat}</strong></a> or read our <a href="{CAT_GUIDE[cat][0]}"><strong>{CAT_GUIDE[cat][1]}</strong></a> guide.{PRODUCT_GUIDES.get(name,"")} See how we earn commission in our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>.</p></section>
     <section><h2>{name} alternatives in {cat}</h2><div class="grid">{"".join(card(q,True,True) for q in alts)}</div></section></main>'''
     schema=[breadcrumb([("Home","/"),(cat,f"/category/{CAT_SLUG[cat]}"),(name,f"/product/{product_slug(p)}")]),
-      {"@context":"https://schema.org","@type":"Product","name":name,"description":desc,"category":cat,"image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url}},
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":name,"description":desc,"applicationCategory":cat,"operatingSystem":"Web","image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url,"description":f"Starting price {price}{note}; confirm current price on the official seller site."}},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]
     open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
 
@@ -674,12 +674,13 @@ saved_body="""<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> �
 <section class="blog-hero"><h1>Your Saved Tools ♥</h1><p class="sub">Tools you saved on this device, ready when you come back. No account, no email — the list lives in your browser.</p></section>
 <div class="grid" id="saved-grid"><p class="sub">Loading your saved tools…</p></div>
 <section class="prose"><h2>Next step</h2><p>Put two or three saved tools through the <a href="/compare"><strong>comparison tool</strong></a>, or start with the ones that have a <a href="/free-tools"><strong>free plan</strong></a> so testing costs nothing.</p></section></main>"""
-open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","Your saved SaaS and AI tools on SaaSChoice.shop — compare them, try the free plans, and buy from official sellers.",saved_body,"saved.html",schema=[breadcrumb([("Home","/"),("Saved","/saved")])]))
+open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","Your saved SaaS and AI tools on SaaSChoice.shop — compare them, try the free plans, and buy from official sellers.",saved_body,"saved.html",schema=[breadcrumb([("Home","/"),("Saved","/saved")])],robots="noindex,follow"))
 
 
 # sitemap + robots + README
-pages = ["","free-tools","compare","tool-finder","saved","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
+pages = ["","free-tools","compare","tool-finder","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
+_lm={"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15"}
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>{_lm.get(p,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")

@@ -1467,6 +1467,15 @@ POSTS += [
 ]
 
 
+COMMERCIAL = {
+ "slack-vs-teams": [("/product/slack","Slack price & free plan"),("/product/google-workspace","Google Workspace price"),("/category/productivity","all productivity tools"),("/free-tools","free tools & trials")],
+ "trello-vs-asana": [("/product/trello","Trello price & free plan"),("/product/asana","Asana price & free plan"),("/product/clickup","ClickUp price & free plan"),("/compare","compare project tools")],
+ "monday-vs-asana": [("/product/monday-com","Monday.com price"),("/product/asana","Asana price & free plan"),("/product/clickup","ClickUp price & free plan"),("/free-tools","free tools & trials")],
+ "clickup-vs-asana": [("/product/clickup","ClickUp price & free plan"),("/product/asana","Asana price & free plan"),("/product/monday-com","Monday.com price"),("/compare","compare project tools")],
+ "notion-vs-obsidian": [("/product/notion","Notion price & free plan"),("/product/obsidian","Obsidian price & free plan"),("/category/productivity","all productivity tools"),("/free-tools","free tools & trials")],
+ "slack-alternatives": [("/product/slack","Slack price & free plan"),("/category/productivity","all productivity tools"),("/free-tools","free tools & trials")],
+ "asana-alternatives": [("/product/asana","Asana price & free plan"),("/product/clickup","ClickUp price & free plan"),("/product/monday-com","Monday.com price"),("/compare","compare project tools")],
+}
 def post_page(p):
     TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
     others = ([q for q in POSTS if q["slug"] in TOP and q["slug"] != p["slug"]] + [q for q in POSTS if q["slug"] != p["slug"] and q["slug"] not in TOP and q.get("category")==p.get("category")])[:4]
@@ -1478,13 +1487,14 @@ def post_page(p):
 <p><em>{p["excerpt"]}</em></p>
 <div class="post-cta"><p><strong>How we compare:</strong> starting prices and free-plan limits checked December 2026 against vendor pricing pages; editor ratings are our judgment, not user reviews. We do not claim hands-on testing unless a guide says so. Confirm the current price on the seller site before you buy. <a href="/affiliate-disclosure">Affiliate disclosure</a> · <a href="/category/{S.CAT_SLUG.get(p["category"],"productivity")}">Browse {p["category"]} tools</a> · <a href="/free-tools">Free tools &amp; trials</a></p></div>
 {re.sub(r'class="btn buy"', 'class="btn buy" data-track="buy-now" data-product="" data-category="' + p.get("category","") + '"', p["body"])}
+{("<div class=\"post-cta\"><p><strong>Check prices before you buy:</strong> " + " • ".join(f'<a href="{h}"><strong>{label}</strong></a>' for h,label in COMMERCIAL[p["slug"]]) + "</p></div>") if p["slug"] in COMMERCIAL else ""}
 <div class="share-row"><button type="button" data-share>↗ Share this guide</button><a href="/tool-finder">Find a tool for your budget</a><a href="/compare">Compare tools ⇄</a><a href="/free-tools">Free tools &amp; trials</a></div>
 <div class="related"><h2>Related posts</h2><ul>{rel}</ul><p><a href="/blog"><strong>← Back to the blog</strong></a></p></div>
 </main>'''
     faqs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", p["body"], re.S)
     faq_items = [{"@type":"Question","name":re.sub(r"<[^>]+>","",q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r"<[^>]+>","",a).strip()}} for q,a in faqs if "?" in q]
     schema=[S.breadcrumb([("Home","/"),("Blog","/blog"),(p["title"],f"/blog/{p['slug']}")]),
-      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":"2026-12-16"}]
+      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":("2026-12-16" if p["slug"] in COMMERCIAL else __import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d"))}]
     if faq_items: schema.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq_items})
     return S.page(p["title"], p["meta"], body, f"blog/{p['slug']}.html", schema=schema)
 
@@ -1497,9 +1507,12 @@ def main():
     open(os.path.join(OUT, "blog.html"), "w").write(S.page("SaaS & AI Guides, Comparisons & Pricing", "SaaS and AI tool guides for small teams: Microsoft Teams vs Slack, Trello vs Asana, pricing comparisons, free plans and honest buying advice.", index_body, "blog.html", schema=[S.breadcrumb([("Home","/"),("Blog","/blog")]),S.itemlist("SaaSChoice blog posts",[(p["title"],"/blog/"+p["slug"]) for p in POSTS])]))
     for p in POSTS:
         open(os.path.join(OUT, "blog", p["slug"] + ".html"), "w").write(post_page(p))
-    # Regenerate sitemap with blog URLs (indexable — no noindex anywhere)
-    urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("saved", "0.7"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
+    # Regenerate sitemap with blog URLs (saved page is noindex and excluded)
+    urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
+    import datetime as _dt
+    _blog_lm={f"blog/{p['slug']}":("2026-12-16" if p["slug"] in COMMERCIAL else _dt.datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")) for p in POSTS}
+    _lm={"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>{_lm.get(u,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)
     for p in POSTS:
