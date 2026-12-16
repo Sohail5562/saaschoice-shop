@@ -68,7 +68,7 @@ renderSaved();
 
 /* homepage filter + search suggestions */
 var curCat='All',curQ='';
-function applyFilters(){var n=0;$$('#products .card').forEach(function(el){
+function applyFilters(){var g=$('#products-grid');if(g&&(curCat!=='All'||curQ))g.classList.add('show-all');var n=0;$$('#products .card').forEach(function(el){
  var ok=(curCat==='All'||el.dataset.cat===curCat)&&(!curQ||el.textContent.toLowerCase().indexOf(curQ)>-1);
  if(ok){el.style.display='';requestAnimationFrame(function(){el.classList.remove('hide')});n++}
  else{el.classList.add('hide');el.style.display='none'}});
