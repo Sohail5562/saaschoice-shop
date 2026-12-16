@@ -377,3 +377,13 @@ Price verification 2026-12-15 (Article 2, web search Dec 2026 vendor pricing rep
 Price verification 2026-12-15 (Article 3, web search Dec 2026 vendor pricing reports): QuickBooks Simple Start $38/mo 1 user, Essentials $85 3 users, Plus $140 5 users, limited free 2 invoices; Xero Early $27/Growing $59/Established $97 unlimited users; FreshBooks Lite $23 5 clients, Plus $43, Premium $70, +$11/team member; Wave Starter free unlimited invoices, Pro $19/mo; Zoho Books free under $50k revenue, Standard $15/mo billed yearly. Site product prices match — no product change. Blog 23 posts, sitemap 131 URLs.
 
 Price verification 2026-12-15 (Article 4, web search Dec 2026 vendor pricing reports): Typeform free 10 responses/mo, Basic $28/mo billed yearly ($39 monthly) 100 responses 1 user, Plus $56/$79 1,000 responses 3 users, Business $91/$129 10,000 responses 5 users; Tally free unlimited forms/submissions fair use, Pro $24 billed yearly ($29 monthly), Business $74; Jotform free 5 forms/100 submissions, Bronze $34 billed yearly ($39), Silver $39/$49, Gold $99/$129 HIPAA; SurveyMonkey Advantage $39/mo billed yearly 15,000 responses/yr, free Basic 10 questions/survey. Site product prices match — no product change. Blog 24 posts, sitemap 132 URLs. All four 2026-12-15 articles published.
+
+## 13. DAILY REFRESH 2026-12-16 — today's four article topics
+From the Dec 15 competitor-pass queue (long-tail vs/alternatives, no invented volume metrics — judged on buyer intent + SERP competition observed in search):
+1. 8:50 AM — calendly alternatives (Article 1, published this run: /blog/calendly-alternatives)
+2. 11:50 AM — cal.com vs calendly
+3. 2:50 PM — best crm for realtors
+4. 4:50 PM — descript alternatives
+Remaining queue after today: prowritingaid vs grammarly, best newsletter platform.
+
+Price verification 2026-12-16 (Article 1, web search Dec 2026 vendor pricing reports): Calendly free 1 event type/1 calendar, Standard $10/seat/mo billed yearly ($12 monthly), Teams $16/$20; Cal.com free 1 user unlimited links/calendars, Teams $12/user/mo yearly ($16 monthly), Organizations $28/$37; Setmore free up to 4 users, Pro $5/user/mo yearly ($12 monthly); TidyCal free 1 calendar + 1% Stripe fee, Individual Lifetime $29 once, Pro $12/mo or $99/yr; SavvyCal Basic $10/user/mo yearly ($12 monthly), Premium ~$200/yr ($20 monthly), free links cannot take bookings; Acuity Starter $16/mo yearly ($20 monthly) 1 calendar, Standard $27/$34 up to 6, Premium $55/$69 up to 36, no free plan. Site product prices for Calendly/Cal.com match — no price change; Cal.com product copy corrected (no longer described as open-source). Blog 25 posts, sitemap 133 URLs.

@@ -58,7 +58,7 @@ PRODUCTS = [
  ("IFTTT","Developer Tools","$4.99","/month","https://ifttt.com/","ifttt.com","If","#111827","Automation","Simple if-this-then-that Applets for apps and smart devices — the cheapest way to automate everyday tasks.","Unlimited Applets on every plan|5,000 credits on Starter|Smart-home and app services|Free plan with 1,000 credits","/images/ifttt.svg"),
  ("Obsidian","Productivity","Free","app; Sync $4/user/month billed annually","https://obsidian.md/","obsidian.md","Ob","#7c3aed","Free Notes","A private notes app that stores everything as plain Markdown files on your own device — no account needed to start.","Local Markdown files you own|Linked notes & graph view|Large plugin library|Optional Sync & Publish","/images/obsidian.svg"),
  ("Tally","Marketing & SEO","Free","Pro $29/month","https://tally.so/","tally.so","Ta","#111827","Free Forms","A simple form builder with unlimited forms and submissions on the free plan — good for waitlists, surveys and lead capture.","Unlimited forms & submissions (fair use)|Conditional logic & file uploads|Payment collection|Integrations & exports","/images/tally.svg"),
- ("Cal.com","Productivity","Free","Teams $12/user/month billed annually","https://cal.com/","cal.com","Cal","#111827","Free Scheduling","Open-source scheduling with unlimited event types and calendars for one user — a generous Calendly alternative.","Unlimited event types & calendars|Email & SMS notifications|Stripe & PayPal payments|100+ integrations","/images/calcom.svg"),
+ ("Cal.com","Productivity","Free","Teams $12/user/month billed annually","https://cal.com/","cal.com","Cal","#111827","Free Scheduling","Scheduling with unlimited event types and calendars for one user — a generous Calendly alternative.","Unlimited event types & calendars|Email & SMS notifications|Stripe & PayPal payments|100+ integrations","/images/calcom.svg"),
  ("Brevo","Marketing & SEO","$9","/month","https://www.brevo.com/","brevo.com","Br","#0b996e","Email & CRM","Email, SMS and CRM in one place, priced by emails sent rather than contacts stored — with a free plan to start.","300 free emails a day|Email & SMS campaigns|CRM & automation|Transactional email","/images/brevo.svg"),
  ("ElevenLabs","AI Tools","$6","/month Starter; free plan","https://elevenlabs.io/","elevenlabs.io","El","#111111","AI Voice","Turn text into natural-sounding speech for videos, podcasts and audiobooks, with voice cloning on paid plans.","Text-to-speech in many languages|Instant voice cloning on Starter|Sound effects & dubbing tools|API for apps and workflows","/images/elevenlabs.svg"),
  ("Leonardo AI","AI Tools","$12","/month Essential; free plan","https://leonardo.ai/","leonardo.ai","Le","#7c3aed","AI Images","Create and edit AI images and video with a choice of models, style controls and private generations on paid plans.","150 free fast tokens a day|80+ models on Essential|Private creations on paid plans|Image editing & upscaling","/images/leonardo.svg"),
@@ -153,7 +153,7 @@ EDITOR = {
  "IFTTT": (4.5, "Simple personal automations", "Cheapest paid automation|Unlimited Applets|Great for smart devices"),
  "Obsidian": (4.7, "Private notes you own", "App is free, no account needed|Plain Markdown files|Huge plugin library"),
  "Tally": (4.6, "Forms, waitlists & surveys", "Unlimited forms and submissions free|Logic and file uploads included|Simple to build"),
- "Cal.com": (4.6, "Solo scheduling & bookings", "Unlimited event types free|Payments built in|Open source"),
+ "Cal.com": (4.6, "Solo scheduling & bookings", "Unlimited event types free|Payments built in|Calendly import"),
  "Brevo": (4.6, "Email lists on a budget", "300 free emails a day|Priced by sends, not contacts|SMS and CRM included"),
  "ElevenLabs": (4.7, "Voiceovers & narration", "Very natural AI voices|Cheap $6 commercial plan|Strong dubbing tools"),
  "Leonardo AI": (4.6, "AI images & concept art", "Daily free tokens|Many models in one place|Private paid generations"),
@@ -677,7 +677,7 @@ open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","You
 
 # sitemap + robots + README
 pages = ["","free-tools","compare","tool-finder","saved","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")

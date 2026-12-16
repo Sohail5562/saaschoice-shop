@@ -1309,6 +1309,62 @@ POSTS += [
 },
 ]
 
+POSTS += [
+{
+"slug": "calendly-alternatives",
+"title": "Best Calendly Alternatives 2026: Free & Cheaper Scheduling",
+"meta": "The best Calendly alternatives in 2026: Cal.com free for one user, Setmore free for four, TidyCal $29 once, SavvyCal $10 and Acuity from $16 — real seat math compared.",
+"category": "Productivity", "image": "/images/calendly-alternatives.svg", "read": "7 min read", "date": "16 December 2026", "date_short": "16 Dec 2026",
+"excerpt": "Calendly's free plan stops at one event type and one calendar. These alternatives give solo users and small teams more booking links for less — one is free with no event-type cap.",
+"body": """
+<p>The best Calendly alternatives in 2026 start with a simple limit: Calendly's free plan allows one event type and one connected calendar, and Standard at $10 per seat a month billed yearly ($12 billed monthly) is where unlimited event types, six calendars, reminders and Stripe or PayPal payments begin. Teams at $16 per seat billed yearly adds round-robin and routing forms. That is fair pricing for a polished product — but if you work alone, or your whole team is four people taking appointments, several tools below give you more for less.</p>
+<p>Prices below were checked in December 2026 against vendor pricing as reported that month, in US dollars before tax. Short version: <a href="/product/cal-com"><strong>Cal.com</strong></a> is the best free switch for one person, Setmore is best for a small service team, TidyCal is the cheapest fixed-cost option, SavvyCal matches Calendly's polish with round-robin included, and Acuity Scheduling suits businesses that charge for appointments. Browse the wider <a href="/category/productivity"><strong>Productivity category</strong></a> for related tools, or start from our <a href="/free-tools"><strong>free tools and trials page</strong></a> if budget decides it.</p>
+<div class="post-cta"><p><strong>Quick verdict:</strong> choose Cal.com to pay nothing as a solo user, Setmore for up to four staff free, TidyCal for a one-time $29, SavvyCal for a premium booking experience, or Acuity when packages and intake forms matter.</p></div>
+<h2>Calendly alternatives at a glance</h2>
+<table><tr><th>Tool</th><th>Best for</th><th>Entry paid plan</th><th>Free plan</th><th>Editor's rating</th></tr>
+<tr><td><strong>Cal.com</strong></td><td>Solo users who want unlimited links</td><td>Teams $12/user/month billed yearly ($16 monthly)</td><td>1 user, unlimited event types and calendars</td><td>4.6/5</td></tr>
+<tr><td><strong>Setmore</strong></td><td>Salons, clinics and small service teams</td><td>Pro $5/user/month billed yearly ($12 monthly)</td><td>Up to 4 users, unlimited appointments</td><td>4.5/5</td></tr>
+<tr><td><strong>TidyCal</strong></td><td>Lowest fixed cost, simple meeting links</td><td>Individual Lifetime $29 once; Pro $12/month or $99/year</td><td>1 calendar, paid bookings with 1% Stripe fee</td><td>4.4/5</td></tr>
+<tr><td><strong>SavvyCal</strong></td><td>Polished booking with calendar overlay</td><td>Basic $10/user/month billed yearly ($12 monthly)</td><td>Free links cannot accept bookings</td><td>4.6/5</td></tr>
+<tr><td><strong>Acuity Scheduling</strong></td><td>Paid appointments, packages and intake forms</td><td>Starter $16/month billed yearly ($20 monthly), 1 calendar</td><td>No free plan, 7-day trial</td><td>4.5/5</td></tr>
+<tr><td><strong>Calendly (for reference)</strong></td><td>Teams that need routing and Salesforce</td><td>Standard $10/seat/month billed yearly</td><td>1 event type, 1 calendar</td><td>4.7/5</td></tr></table>
+<h2>Why people look beyond Calendly</h2>
+<p>Nobody leaves <a href="/product/calendly"><strong>Calendly</strong></a> because it fails to book meetings. They leave because the second event type — a 15-minute intro next to a 60-minute consultation — already requires a paid seat, and because per-seat pricing multiplies quietly: five people on Teams billed yearly is $960 a year before anyone books anything. If those five people only need a shared booking page, that is real money for a calendar link. The tools below attack exactly that math, each in a different way: a bigger free plan, a cheaper seat, a one-time price, or pricing per account instead of per person.</p>
+<h2>Cal.com — the best free Calendly alternative</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/calcom.svg" alt="Cal.com logo" loading="lazy" width="96" height="96"><figcaption>Cal.com — unlimited event types and calendars free for one user.</figcaption></figure>
+<p>Cal.com is the switch we recommend first for solo consultants, freelancers and founders. The free Individuals plan covers one user with unlimited booking links, unlimited calendar connections, email and SMS notifications, Stripe and PayPal payments, and two-way HubSpot and Salesforce sync — most of what Calendly Standard charges $10 a seat for. There is even a one-click Calendly import, which tells you exactly who it is built for.</p>
+<p>Teams at $12 per user a month billed yearly ($16 billed monthly) adds round-robin, collective and managed links, routing forms, booking analytics and branding removal, with a 14-day trial. Organizations at $28 billed yearly is for sub-teams, SSO and compliance needs most small businesses will never touch. The trade-offs: shared team scheduling is not on the free plan, and the interface is more functional than beautiful. Pair your booking link with a CRM such as <a href="/product/hubspot"><strong>HubSpot</strong></a> so every booked call lands where you already follow up, and send the meeting itself to <a href="/product/zoom-workplace"><strong>Zoom Workplace</strong></a> or your usual video tool.</p>
+<div class="post-cta"><p><strong>Cal.com — free for one user, Teams from $12/user/month billed yearly.</strong> Unlimited links and calendars, payments and CRM sync included.</p><a class="btn buy" href="https://cal.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>Setmore — free for a team of four</h2>
+<p>Setmore is built for appointment businesses rather than sales calls: a branded booking page, staff calendars, payments and email reminders, free for up to four users with unlimited appointments. A barbershop, tutor or small clinic can run its whole front desk on the free plan, something Calendly's one-event-type free tier cannot do.</p>
+<p>Pro at $5 per user a month billed yearly ($12 billed monthly) is the cheapest paid seat in this comparison and adds two-way calendar sync, SMS reminders and deposits. Five staff on Pro billed yearly cost $300 a year, against $600 for Calendly Standard and $960 for Teams. The catch is focus: Setmore feels like appointment software, not a meeting-link tool, so consultants who live in <a href="/product/google-workspace"><strong>Google Workspace</strong></a> or <a href="/product/microsoft-365"><strong>Microsoft 365</strong></a> calendars may prefer Cal.com or SavvyCal. For walk-in and booked services, it is hard to beat.</p>
+<div class="post-cta"><p><strong>Setmore — free for up to 4 users, Pro from $5/user/month billed yearly.</strong> Booking page, payments and reminders for service teams.</p><a class="btn buy" href="https://www.setmore.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>TidyCal — pay $29 once, then stop paying</h2>
+<p>TidyCal's appeal is arithmetic. Its free plan covers one calendar with unlimited bookings and booking types, including paid bookings, though it takes a 1% platform fee on Stripe payments. The Individual Lifetime deal is $29 one time, and Pro is $12 a month or $99 a year for the whole account rather than per seat. A solo user who would pay Calendly $120 a year recovers the lifetime price in about three months.</p>
+<p>What you give up is depth: fewer integrations, simpler routing, and a plainer booking page. If your scheduling need is genuinely just a link that respects your calendar, that trade is sensible. If bookings must trigger work in other apps, connect whichever tool you choose through <a href="/product/zapier"><strong>Zapier</strong></a> or <a href="/product/make"><strong>Make</strong></a> instead of copying details by hand.</p>
+<div class="post-cta"><p><strong>TidyCal — free plan, Individual Lifetime $29 once.</strong> Simple meeting links at a fixed, one-time cost.</p><a class="btn buy" href="https://tidycal.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>SavvyCal and Acuity — polish, and paid appointments</h2>
+<p>SavvyCal is the alternative for people who liked Calendly's feel and want more from the same money. Basic at $10 per user a month billed yearly ($12 monthly) includes unlimited links, calendar connections and round-robin — a feature Calendly reserves for Teams at $16. Its calendar overlay lets guests compare your availability against their own calendar before picking, which genuinely reduces back-and-forth. Premium at $20 per user a month billed monthly (about $200 a year) adds custom domains, branding removal and Stripe payments. Note the free tier cannot accept bookings, so budget for Basic from day one.</p>
+<p>Acuity Scheduling prices per account, not per seat: Starter $16 a month billed yearly for one calendar, Standard $27 for up to six staff calendars, Premium $55 for up to 36. For a five-person practice that charges for sessions, sells packages and needs intake forms, Standard at $324 a year undercuts five Calendly seats and does more of the front-desk work. There is no free plan, only a 7-day trial, so it suits businesses already sure they need it. Either way, booked meetings only pay off if follow-up is organised — our <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business guide</strong></a> covers where those contacts should live.</p>
+<h2>How to choose in ten minutes</h2>
+<p>Count seats first, then event types. One person with several meeting types: Cal.com free, done. Two to four staff taking appointments: Setmore free, upgrading to Pro only for SMS and sync. One person who hates subscriptions: TidyCal's $29 lifetime deal. A client-facing team that wants round-robin without Calendly Teams pricing: SavvyCal Basic. Paid sessions with packages and forms: Acuity Standard. Keep Calendly itself when routing forms, Salesforce integration and admin-managed event types are requirements rather than nice extras. Before you commit, sanity-check the shortlist on our <a href="/compare"><strong>compare tools page</strong></a> and <a href="/tool-finder"><strong>tool finder</strong></a>, and keep your notes and follow-ups in a workspace such as <a href="/product/notion"><strong>Notion</strong></a> or your team chat in <a href="/product/slack"><strong>Slack</strong></a>.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>What is the best free alternative to Calendly?</h3>
+<p>Cal.com for one person, because its free plan includes unlimited event types and calendar connections where Calendly free allows one of each. For a small team, Setmore is free for up to four users with unlimited appointments.</p>
+<h3>Is Cal.com really free?</h3>
+<p>Yes. The Individuals plan is free for one user with unlimited links, calendars and meetings, plus Stripe and PayPal payments. Team features such as round-robin and routing forms require Teams at $12 per user a month billed yearly.</p>
+<h3>What is the cheapest Calendly alternative?</h3>
+<p>TidyCal, with a free plan and a $29 one-time Individual Lifetime deal. Among subscriptions, Setmore Pro at $5 per user a month billed yearly is the cheapest paid seat in this comparison.</p>
+<h3>Which Calendly alternative is best for teams?</h3>
+<p>Setmore for appointment-based teams up to four people free, SavvyCal Basic at $10 per user billed yearly when you need round-robin with a polished booking page, and Acuity Standard at $27 a month billed yearly for up to six staff calendars with packages and intake forms.</p>
+</div>
+<p><strong>Bottom line:</strong> most solo users should move to Cal.com free today, small service teams should start on Setmore, and subscription-averse users should grab TidyCal's one-time deal. Keep Calendly when its routing, Salesforce and admin controls are doing real work for a larger team.</p>
+"""
+},
+]
+
+
 def post_page(p):
     others = ([q for q in POSTS if q["slug"] != p["slug"] and q.get("category")==p.get("category")] + [q for q in POSTS if q["slug"] != p["slug"] and q.get("category")!=p.get("category")])[:3]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
@@ -1340,7 +1396,7 @@ def main():
         open(os.path.join(OUT, "blog", p["slug"] + ".html"), "w").write(post_page(p))
     # Regenerate sitemap with blog URLs (indexable — no noindex anywhere)
     urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("saved", "0.7"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)
     for p in POSTS:

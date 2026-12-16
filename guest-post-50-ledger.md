@@ -69,3 +69,11 @@ Total: 50 unique shortlisted sites. Pitch in batches, confirm free where fee not
 
 ## Batch 2026-12-15 (Article 1 daily job)
 10 free-editorial pitches sent by email, each confirming free editorial + natural author-bio homepage link, awaiting reply: ProspectOK (hello@prospectok.com), CompareCrest (comparecrest@gmail.com), B2B Mention (hi@b2bmention.com), Chimpcharge (pitches@chimpcharge.com), Mindshelves (info@mindshelves.com), Delotor (contact@delotor.uk), HRSimple (Michael@hrsimple.com), BusinessFirms (businessfirms.co@gmail.com), SERP Maestro (info@serpmaestro.com), Leads Monky (info@leadsmonky.com). Verified in Gmail Sent 2026-12-15 08:38–08:47 PKT. No fee paid, no guest post live yet.
+
+## Update 2026-12-15 afternoon — GSC Links "No data"
+- B2B Mention replied 2026-12-15 11:19 PKT: $15 paid guest post OR free only with reciprocal backlink from SaaSChoice/partner site. EXCLUDED under free-editorial-only rule (paid/reciprocal link exchange) — do not pay, do not add reciprocal link, do not re-pitch.
+- No guest post live yet, so no editorial backlink exists for GSC to report. Social/profile links exist but are mostly nofollow/ugc and GSC Links is a delayed sample.
+- Next free batch prepared in backlink-action-plan-2026-12-15.md (send in next daily 10-pitch run, not duplicate today: today's 10 already sent).
+
+## Batch 2026-12-15 afternoon (user request)
+7 free-editorial pitches sent by email, confirming free/no reciprocal, natural bio homepage link, awaiting reply: Needle support@useneedle.net, GIMSEO info@gimseo.com, DigitalSnot editor@digitalsnot.com, W3 Web School admin@w3webschool.com, Crazy Errors contact@crazyerrors.com, FreeSoftwareX support@freesoftwarex.com, MailGaze support@mailgaze.com. AEO SEO form-only (browser needed), SaaS Harvest email hidden on page (browser needed), Zavify excluded - paid placement marketplace ($430 listing found), do not pitch/pay. No guest post live yet.
