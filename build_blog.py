@@ -1365,6 +1365,56 @@ POSTS += [
 ]
 
 
+POSTS += [
+{
+"slug": "cal-com-vs-calendly",
+"title": "Cal.com vs Calendly 2026: Pricing & Free Plans",
+"meta": "Cal.com vs Calendly compared for 2026: Cal.com free for one user with unlimited links, Calendly Standard $10 and Teams $16 per seat billed yearly — seat math, routing and verdict.",
+"category": "Productivity", "image": "/images/cal-com-vs-calendly.svg", "read": "7 min read", "date": "16 December 2026", "date_short": "16 Dec 2026",
+"excerpt": "One person should usually pay nothing; a sales team routing leads may still prefer Calendly. Here is the exact yearly math for 1, 5 and 10 people, plus where each tool genuinely wins.",
+"body": """
+<p>Cal.com vs Calendly comes down to who is booking. For one person, <a href="/product/cal-com"><strong>Cal.com</strong></a> is the clear value pick in 2026: its Individuals plan is free for one user with unlimited booking links and calendar connections, payments and reminder workflows included. <a href="/product/calendly"><strong>Calendly</strong></a> free, by contrast, stops at one event type and one connected calendar, so a second meeting length already pushes you onto Standard at $10 per seat a month billed yearly ($12 billed monthly).</p>
+<p>For teams the gap narrows but does not close. Cal.com Teams is $12 per user a month billed yearly ($16 monthly) with round-robin and routing forms; Calendly puts round-robin and lead routing on Teams at $16 per seat billed yearly ($20 monthly). Prices below were checked in December 2026 against vendor pricing as reported that month, in US dollars before tax. If neither fits, our wider <a href="/blog/calendly-alternatives"><strong>Calendly alternatives guide</strong></a> covers cheaper appointment tools, and the <a href="/category/productivity"><strong>Productivity category</strong></a> and <a href="/free-tools"><strong>free tools and trials page</strong></a> are the places to widen the shortlist.</p>
+<div class="post-cta"><p><strong>Quick verdict:</strong> choose Cal.com if you work alone or want team routing for $4 less per seat; choose Calendly if a familiar booking page, centrally managed event types and its sales-tool integrations matter more than the saving.</p></div>
+<h2>Cal.com vs Calendly at a glance</h2>
+<table><tr><th>Plan</th><th>Cal.com</th><th>Calendly</th></tr>
+<tr><td><strong>Free</strong></td><td>Individuals: $0, 1 user, unlimited links and calendars, Stripe and PayPal payments, reminders</td><td>$0, 1 event type, 1 calendar, no payments or reminder workflows</td></tr>
+<tr><td><strong>First paid plan</strong></td><td>Teams $12/user/month billed yearly ($16 monthly) — no separate solo paid tier</td><td>Standard $10/seat/month billed yearly ($12 monthly): unlimited event types, six calendars, payments</td></tr>
+<tr><td><strong>Team routing</strong></td><td>Teams $12: round-robin, collective and managed links, routing forms, analytics, branding removal</td><td>Teams $16/seat billed yearly ($20 monthly): round-robin, lead routing, managed event types</td></tr>
+<tr><td><strong>Larger organizations</strong></td><td>Organizations $28/user/month billed yearly ($37 monthly): sub-teams, SSO, compliance options</td><td>Enterprise from $15,000/year with a 50-seat minimum; optional AI add-ons on Plus plans</td></tr>
+<tr><td><strong>Editor's rating</strong></td><td>4.6/5</td><td>4.7/5</td></tr></table>
+<h2>The real yearly cost: 1, 5 and 10 people</h2>
+<p>Headline prices hide the decision, so run your own headcount. One person with a 15-minute intro, a 45-minute consultation and a paid session pays $0 on Cal.com and $120 a year on Calendly Standard billed yearly. Five people who each need their own links but no routing pay $600 a year on Calendly Standard; on Cal.com, five seats means Teams at $720 a year, so Calendly is actually cheaper when nobody needs round-robin. Add routing and the answer flips: five people on Cal.com Teams cost $720 a year against $960 on Calendly Teams, a $240 saving, and at ten people that gap doubles to $480 a year ($1,440 against $1,920).</p>
+<p>That middle case is the one comparison articles usually skip. Cal.com has no paid solo tier between free and Teams, which is generous for individuals and slightly awkward for a small team that only wants branding removal. Calendly's Standard tier fills exactly that gap. Count routing first, then seats: no routing and more than one person often means Calendly Standard; routing at any size usually means Cal.com Teams.</p>
+<h2>Free plans: where Cal.com wins outright</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/calcom.svg" alt="Cal.com logo" loading="lazy" width="96" height="96"><figcaption>Cal.com — unlimited event types and calendars free for one user.</figcaption></figure>
+<p>This is not close. Cal.com free includes unlimited event types, unlimited calendar connections, email and SMS notifications, Stripe and PayPal payment collection, and two-way HubSpot and Salesforce sync, with a one-click importer for people leaving Calendly. Calendly free is a single one-on-one event type on one calendar, without payments or reminder workflows. A freelancer who takes paid consultations can run the whole booking flow on Cal.com at $0; on Calendly that same setup is a $120-a-year Standard subscription.</p>
+<p>The honest caveats: Cal.com free is one user only, so shared team scheduling still requires Teams, and its booking page is functional rather than famous. Guests who have booked through Calendly for years may find any new page a small friction. Weigh that against $120 a year and no event-type cap — for most solo users, the free plan wins. Whichever link you send, bookings should land somewhere useful: pair it with <a href="/product/hubspot"><strong>HubSpot</strong></a> for follow-up and <a href="/product/zoom-workplace"><strong>Zoom Workplace</strong></a> for the call itself.</p>
+<div class="post-cta"><p><strong>Cal.com — free for one user, Teams from $12/user/month billed yearly.</strong> Unlimited links and calendars, payments and routing included.</p><a class="btn buy" href="https://cal.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>Teams, routing and integrations: where Calendly fights back</h2>
+<p>Both tools route leads, but they sell it differently. Cal.com Teams at $12 includes round-robin, collective scheduling (everyone must be free), managed event types, routing forms, booking analytics and branding removal, with a 14-day trial. Calendly Teams at $16 adds round-robin and lead qualification routing on top of Standard, plus centrally managed event types and its Salesforce, Marketo and Pardot connections. If your booking page feeds a sales pipeline and admins must lock event templates across a department, Calendly's controls and recognition are worth real money to some teams.</p>
+<p>Calendar plumbing is a tie for most small businesses: both connect to <a href="/product/google-workspace"><strong>Google Workspace</strong></a> and <a href="/product/microsoft-365"><strong>Microsoft 365</strong></a> calendars and check availability before offering times. Where a booking must trigger work elsewhere — a CRM record, a reminder sequence, a task — connect either tool through <a href="/product/zapier"><strong>Zapier</strong></a> or <a href="/product/make"><strong>Make</strong></a> rather than copying details by hand. And note Calendly's newer Plus plans: Standard Plus at $18 and Teams Plus at $24 per seat billed yearly add its Notetaker and Callie AI tools. They are optional; the base Standard and Teams prices above are unchanged.</p>
+<div class="post-cta"><p><strong>Calendly — free for one event type, Standard from $10/seat/month billed yearly.</strong> The familiar booking page with managed event types and sales integrations.</p><a class="btn buy" href="https://calendly.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>Switching, branding and the fine print</h2>
+<p>Moving is easier than most people expect: Cal.com offers a Calendly importer for event types, so a solo user can test the free plan without rebuilding every link, then update the links on their website and email signature once. Branding is the quiet cost on both sides — removing the vendor's name from your booking page is a paid feature in each camp, on Cal.com Teams and Calendly Standard respectively. That is another reason a two-to-five-person team with no routing need may land on Calendly Standard at $10 a seat: it is the cheapest route to an unbranded page for a small team.</p>
+<p>Before you commit either way, sanity-check the pair on our <a href="/compare"><strong>compare tools page</strong></a> and <a href="/tool-finder"><strong>tool finder</strong></a>, and keep meeting notes and follow-ups in a workspace such as <a href="/product/notion"><strong>Notion</strong></a> so booked calls turn into tracked work instead of calendar clutter.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>Is Cal.com better than Calendly?</h3>
+<p>For one person, yes on value: Cal.com free includes unlimited event types, calendars and payments, where Calendly free allows one event type and one calendar. For larger sales teams that need centrally managed event types and Calendly's marketing integrations, Calendly Teams can still be the better fit despite costing $16 per seat billed yearly against Cal.com Teams at $12.</p>
+<h3>How much does Cal.com cost compared with Calendly?</h3>
+<p>Cal.com is free for one user, then Teams is $12 per user a month billed yearly ($16 monthly) and Organizations is $28 billed yearly. Calendly Standard is $10 per seat billed yearly ($12 monthly) and Teams, the first plan with round-robin, is $16 billed yearly ($20 monthly).</p>
+<h3>Which is cheaper for a team of five?</h3>
+<p>Without routing, Calendly Standard at $600 a year beats five Cal.com Teams seats at $720. With round-robin or routing forms, Cal.com Teams at $720 a year beats Calendly Teams at $960 — a $240 yearly saving.</p>
+<h3>Can I move from Calendly to Cal.com easily?</h3>
+<p>Yes. Cal.com provides a one-click Calendly importer for your event types, and its free Individuals plan lets a solo user test unlimited links and payments before changing the booking links on their website and email signature.</p>
+</div>
+<p><strong>Bottom line:</strong> solo users should take Cal.com free and stop paying for a booking link; teams that need routing save $4 per seat a month with Cal.com Teams; small teams without routing, and sales organizations that value Calendly's controls and integrations, have a fair reason to stay on Calendly Standard or Teams.</p>
+"""
+},
+]
+
+
 def post_page(p):
     TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
     others = ([q for q in POSTS if q["slug"] in TOP and q["slug"] != p["slug"]] + [q for q in POSTS if q["slug"] != p["slug"] and q["slug"] not in TOP and q.get("category")==p.get("category")])[:4]
