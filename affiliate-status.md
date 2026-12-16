@@ -1,12 +1,14 @@
 # SaaSChoice.shop — Affiliate Status
 
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
 ## Active (live affiliate link on site)
 
 | Programme | Status | Commission | Link on site | Notes |
 |---|---|---|---|---|
 | Systeme.io | **Active** | 60% lifetime recurring | https://systeme.io/?sa=sa028884184779a15ca1405d4abaa93bc6eb053936 | Product page /product/systeme-io, Marketing & SEO category, homepage Try Now + All Products, /free-tools, compare/tool-finder data (products.json), and blog mentions in best-crm-software-small-business, best-seo-tools-beginners, hubspot-alternatives-small-business. All affiliate anchors use rel="sponsored nofollow noopener". Pricing verified Dec 2026: Free $0 (2,000 contacts, 3 funnels, 1 course/500 students, no card), Startup $17/mo, Webinar $47/mo, Unlimited $97/mo. Payout details are added by the owner personally in the Systeme.io dashboard — never in chat or in this repo. |
+
+| ClickFunnels | **Active** | 30% recurring (per programme research 16 Dec 2026) | https://www.clickfunnels.com/signup-flow?aff=a27a4d70e431aefeb58e17a735baebe51b24d1650f3b54c7a588e37aacd26df | Installed 16 Dec 2026: product page /product/clickfunnels (Try Now/Buy Now/official-site anchors), homepage, Marketing & SEO category, /free-tools, products.json (compare/tool-finder data), and blog CTA in email-marketing-for-small-business. All anchors rel="sponsored nofollow noopener". Launch $81/mo billed yearly, free trial, no permanent free plan. Payout details owner adds personally — deferred per user 16 Dec 2026. |
 
 ## Network limited (not pending approval)
 
