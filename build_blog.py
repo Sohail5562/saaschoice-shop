@@ -434,7 +434,7 @@ POSTS += [
 },
 {
 "slug": "notion-vs-obsidian",
-"title": "Notion vs Obsidian 2026: $10 vs Free — Which Wins?",
+"title": "Notion vs Obsidian: $10 vs Free (2026)",
 "meta": "Notion vs Obsidian (updated Dec 2026): Notion $10 vs Obsidian free, collaboration, offline notes and privacy — pick the right notes app first time.",
 "category": "Productivity", "image": "/images/obsidian.svg", "read": "7 min read", "date": "11 December 2026", "date_short": "11 Dec 2026",
 "excerpt": "Notion is a team workspace. Obsidian is a private notebook you own. Here is how to choose between them without paying for the wrong one.",
@@ -721,7 +721,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "monday-vs-asana",
-"title": "Monday vs Asana 2026: $9 vs $10.99 — Which Wins?",
+"title": "Monday vs Asana: $9 vs $10.99 (2026)",
 "meta": "Monday vs Asana (updated Dec 2026): $9 vs $10.99 per user/month, seat rules, automations and timelines — see which fits your team before you pay.",
 "category": "Productivity", "image": "/images/asana.svg", "read": "7 min read", "date": "13 December 2026", "date_short": "13 Dec 2026",
 "excerpt": "Monday.com is the visual builder, Asana is the structured planner. Here is what each really costs — and which one your team will actually use.",
@@ -1207,7 +1207,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "quickbooks-alternatives",
-"title": "Best QuickBooks Alternatives 2026 for Small Teams",
+"title": "QuickBooks Alternatives 2026 for Small Teams",
 "meta": "The best QuickBooks alternatives in 2026: Xero from $27, FreshBooks from $23, Wave free and Zoho Books from $15 — real prices, user limits and honest trade-offs.",
 "category": "Business & CRM", "image": "/images/quickbooks-alternatives.svg", "read": "7 min read", "date": "15 December 2026", "date_short": "15 Dec 2026",
 "excerpt": "QuickBooks is the accountant standard, but its price climbs fast once you need a second user. These alternatives keep the books clean for less — one is genuinely free.",
@@ -1258,8 +1258,8 @@ POSTS += [
 POSTS += [
 {
 "slug": "typeform-alternatives",
-"title": "Best Typeform Alternatives 2026: Free & Cheaper Forms",
-"meta": "The best Typeform alternatives in 2026: Tally free with unlimited submissions, Jotform from $34, SurveyMonkey from $39 and Google Forms free — real response limits compared.",
+"title": "Typeform Alternatives 2026: Free & Cheaper",
+"meta": "Best Typeform alternatives 2026: Tally free unlimited, Jotform from $34, SurveyMonkey from $39, Google Forms free — response limits compared.",
 "category": "Marketing & SEO", "image": "/images/typeform-alternatives.svg", "read": "7 min read", "date": "15 December 2026", "date_short": "15 Dec 2026",
 "excerpt": "Typeform looks beautiful, but its free plan stops at 10 responses a month. These alternatives collect far more answers for less — one is unlimited and free.",
 "body": """
@@ -1312,7 +1312,7 @@ POSTS += [
 POSTS += [
 {
 "slug": "calendly-alternatives",
-"title": "Best Calendly Alternatives 2026: Free & Cheaper Scheduling",
+"title": "Calendly Alternatives 2026: Free & Cheaper",
 "meta": "The best Calendly alternatives in 2026: Cal.com free for one user, Setmore free for four, TidyCal $29 once, SavvyCal $10 and Acuity from $16 — real seat math compared.",
 "category": "Productivity", "image": "/images/calendly-alternatives.svg", "read": "7 min read", "date": "16 December 2026", "date_short": "16 Dec 2026",
 "excerpt": "Calendly's free plan stops at one event type and one calendar. These alternatives give solo users and small teams more booking links for less — one is free with no event-type cap.",
