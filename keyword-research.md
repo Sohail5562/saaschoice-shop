@@ -381,9 +381,15 @@ Price verification 2026-12-15 (Article 4, web search Dec 2026 vendor pricing rep
 ## 13. DAILY REFRESH 2026-12-16 — today's four article topics
 From the Dec 15 competitor-pass queue (long-tail vs/alternatives, no invented volume metrics — judged on buyer intent + SERP competition observed in search):
 1. 8:50 AM — calendly alternatives (Article 1, published this run: /blog/calendly-alternatives)
-2. 11:50 AM — cal.com vs calendly
+2. 11:50 AM — cal.com vs calendly (Article 2, published this run: /blog/cal-com-vs-calendly)
 3. 2:50 PM — best crm for realtors
 4. 4:50 PM — descript alternatives
 Remaining queue after today: prowritingaid vs grammarly, best newsletter platform.
 
 Price verification 2026-12-16 (Article 1, web search Dec 2026 vendor pricing reports): Calendly free 1 event type/1 calendar, Standard $10/seat/mo billed yearly ($12 monthly), Teams $16/$20; Cal.com free 1 user unlimited links/calendars, Teams $12/user/mo yearly ($16 monthly), Organizations $28/$37; Setmore free up to 4 users, Pro $5/user/mo yearly ($12 monthly); TidyCal free 1 calendar + 1% Stripe fee, Individual Lifetime $29 once, Pro $12/mo or $99/yr; SavvyCal Basic $10/user/mo yearly ($12 monthly), Premium ~$200/yr ($20 monthly), free links cannot take bookings; Acuity Starter $16/mo yearly ($20 monthly) 1 calendar, Standard $27/$34 up to 6, Premium $55/$69 up to 36, no free plan. Site product prices for Calendly/Cal.com match — no price change; Cal.com product copy corrected (no longer described as open-source). Blog 25 posts, sitemap 133 URLs.
+
+Competitor note 2026-12-16: scheduling SERPs are led by dedicated comparison sites (ScheduleCompared, SavvyCal's own alternatives page) with full seat-math tables. Differentiator used in Article 1: per-account vs per-seat framing (Setmore free-for-4, TidyCal one-time, Acuity per-account) with 5-person yearly cost examples, matching the site's existing pricing-math style.
+
+Price verification 2026-12-16 (Article 2, web search Dec 2026 vendor pricing reports re-checked Dec 13-14): Cal.com free 1 user unlimited links/calendars, Teams $12/user/mo yearly ($16 monthly), Organizations $28/$37; Calendly free 1 event type/1 calendar, Standard $10/seat yearly ($12 monthly), Teams $16/$20, Standard Plus $18/Teams Plus $24 with AI add-ons, Enterprise from $15,000/yr. Site prices match — no product change. Blog 26 posts, sitemap 134 URLs, commit 0595fbd, article live 200 no noindex. Indexing: sitemap updated for Google re-read; no separate Search Console request (quota reserved/used earlier today).
+
+Price verification 2026-12-16 (Article 3, web search Dec 2026 vendor pricing reports): Wise Agent $49/mo flat up to 5 members ($499/yr); Follow Up Boss Grow $58/user/mo billed annually ($69 monthly), calling add-on $33/$39, Pro $416/mo annual for 10 users; HubSpot free 2 users, Starter $20/seat list ($7 promo shown Dec 2026); Zoho CRM free 3 users, Standard $14 annual/$20 monthly; Pipedrive Lite $14 annual, Growth $39. Site prices match — no product change. Blog 27 posts, sitemap 135 URLs.

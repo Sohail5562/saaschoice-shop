@@ -1414,6 +1414,58 @@ POSTS += [
 },
 ]
 
+POSTS += [
+{
+"slug": "best-crm-for-realtors",
+"title": "Best CRM for Realtors 2026: Prices & Free Plans",
+"meta": "Best CRM for realtors in 2026 compared: Wise Agent $49 flat for five people, Follow Up Boss from $58 per user, plus free HubSpot and Zoho plans — real yearly costs.",
+"category": "Business & CRM", "image": "/images/best-crm-for-realtors.svg", "read": "7 min read", "date": "16 December 2026", "date_short": "16 Dec 2026",
+"excerpt": "A solo agent and a five-agent team should not buy the same CRM. Here is what each option really costs per year, which free plans are usable, and where the real-estate-specific tools earn their premium.",
+"body": """
+<p>The best CRM for realtors depends on how your leads arrive. If you work mostly from your sphere of influence and referrals, a free general CRM such as <a href="/product/hubspot"><strong>HubSpot</strong></a> or <a href="/product/zoho-crm"><strong>Zoho CRM</strong></a> can carry you a long way. If you buy portal leads and several agents chase them, a real-estate-specific system such as Follow Up Boss earns its higher price through lead routing and enforced follow-up. In between sits Wise Agent, the flat-rate option most solo agents should price first.</p>
+<p>Prices below were checked in December 2026 against vendor pricing as reported that month, in US dollars before tax. For the wider shortlist, see our <a href="/category/business-crm"><strong>Business &amp; CRM category</strong></a>, the <a href="/free-tools"><strong>free tools and trials page</strong></a> and our general <a href="/blog/best-crm-software-small-business"><strong>best CRM software for small business guide</strong></a>.</p>
+<div class="post-cta"><p><strong>Quick verdict:</strong> start free on HubSpot or Zoho if you are new or referral-based; choose Wise Agent at $49 a month flat if you want real-estate features for up to five people; choose Follow Up Boss if a team must route and chase paid leads fast.</p></div>
+<h2>Best CRM for realtors at a glance</h2>
+<table><tr><th>CRM</th><th>Best for</th><th>Starting price</th><th>Free plan</th></tr>
+<tr><td><strong>Wise Agent</strong></td><td>Solo agents and small teams wanting one flat price</td><td>$49/month flat for up to 5 team members, or $499/year</td><td>14-day trial</td></tr>
+<tr><td><strong>Follow Up Boss</strong></td><td>Teams routing paid portal leads</td><td>Grow $58/user/month billed annually ($69 monthly); calling add-on $33/user annually</td><td>14-day trial</td></tr>
+<tr><td><strong>HubSpot</strong></td><td>Free start that grows into marketing</td><td>Starter $20/seat/month list price (a $7 promotional price was shown in December 2026)</td><td>Free for up to 2 users</td></tr>
+<tr><td><strong>Zoho CRM</strong></td><td>Most features per dollar</td><td>Standard $14/user/month billed annually ($20 monthly)</td><td>Free for up to 3 users</td></tr>
+<tr><td><strong>Pipedrive</strong></td><td>Simple visual pipeline</td><td>Lite $14/seat/month billed annually; Growth $39 with automation</td><td>14-day trial, no free plan</td></tr></table>
+<h2>What five agents really pay per year</h2>
+<p>Per-seat pricing punishes growing teams, so run your own headcount before you fall in love with a feature list. Five people cost $499 a year on Wise Agent billed annually, because the price is flat for up to five members. The same five on Zoho CRM Standard cost $840 a year, and on HubSpot Starter at list price $1,200 a year. <a href="/product/pipedrive"><strong>Pipedrive</strong></a> looks cheap at Lite $14, but Lite has no email sync or automations, so a working team lands on Growth at $39 — $2,340 a year for five.</p>
+<p>Follow Up Boss is in a different league: five agents on Grow billed annually pay $3,480 a year, and adding its calling feature at $33 per user lifts that to $5,460. At that point its Pro plan, $416 a month billed annually for ten users with calling included ($4,992 a year), is actually cheaper for a five-agent team that dials. None of that makes Follow Up Boss overpriced — it makes it a team tool, bought with lead volume that justifies it, not a solo agent's first subscription.</p>
+<h2>Wise Agent: the flat-rate pick for solo agents</h2>
+<p>Wise Agent has served real estate agents for two decades, and it shows in the details: transaction checklists, commission tracking, drip campaigns with ready-made real estate content, a built-in landing page and 24/7 live support, all inside the $49 monthly price for up to five team members. Billed annually it is $499 a year, roughly $42 a month. Texting is the main extra, sold as credits rather than included.</p>
+<p>The honest caveat is the shared-login model for those five members and an interface that feels its age next to newer tools. If you are one agent with an assistant, neither matters much against a flat price that does not rise when you hire help. Pair it with a booking link such as <a href="/product/calendly"><strong>Calendly</strong></a> for listing appointments and you have a complete, predictable stack for under $60 a month.</p>
+<div class="post-cta"><p><strong>Wise Agent — $49/month flat for up to 5 team members, or $499/year.</strong> Drip campaigns, transaction checklists and landing pages included.</p><a class="btn buy" href="https://www.wiseagent.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>Follow Up Boss: when lead speed is the whole game</h2>
+<p>Follow Up Boss does one job extremely well: leads from more than 200 sources land in one inbox, route to the right agent by rules you set, and enter action plans that mix texts, emails and call tasks until someone responds. For a team buying Zillow, Realtor.com or Google leads, that discipline is worth more than any feature checklist, because an unanswered lead is money already spent.</p>
+<p>Budget honestly for the dialer. Grow at $58 per user billed annually does not include calling; the add-on is $33 per user annually ($39 monthly), taking a solo agent to about $91 a month. Teams of five or more who call should compare Pro first, since calling is included there. If your leads mostly come from past clients and referrals, this machinery is more than you need — save the money.</p>
+<div class="post-cta"><p><strong>Follow Up Boss — Grow from $58/user/month billed annually.</strong> Lead routing from 200+ sources with action plans for teams.</p><a class="btn buy" href="https://www.followupboss.com/" target="_blank" rel="sponsored nofollow noopener">Buy Now →</a></div>
+<h2>Free and low-cost general CRMs that work for realtors</h2>
+<figure class="post-fig"><img class="post-inline-img" src="/images/hubspot.svg" alt="HubSpot logo" loading="lazy" width="96" height="96"><figcaption>HubSpot — free CRM for up to two users, with marketing tools in the same account.</figcaption></figure>
+<p>HubSpot free covers up to two users with contact management, deal pipelines and email tracking, and Starter adds calling and task queues at $20 per seat list. Watch the next rung: Professional jumps to about $90 per seat plus a required onboarding fee, so plan your exit or your budget before you outgrow Starter. Our <a href="/blog/hubspot-alternatives-small-business"><strong>HubSpot alternatives guide</strong></a> covers the cheaper paths. Zoho CRM free covers three users, and Standard at $14 billed annually adds pipelines, forecasting and cadences — the deepest feature set here per dollar, if you accept a busier interface.</p>
+<p>General CRMs need two real-estate pieces bolted on: lead capture from your website and portals, and drip follow-up. Connect forms and lead sources through <a href="/product/zapier"><strong>Zapier</strong></a>, keep email and calendar in <a href="/product/google-workspace"><strong>Google Workspace</strong></a>, and borrow the nurture structure from our <a href="/blog/email-marketing-for-small-business"><strong>email marketing for small business guide</strong></a>. Larger brokerages comparing enterprise options can also look at <a href="/product/salesforce"><strong>Salesforce</strong></a>, but most independent agents will never need it.</p>
+<div class="post-cta"><p><strong>HubSpot — free for up to 2 users, Starter from $20/seat/month list.</strong> A free starting point that grows with your brokerage.</p><a class="btn buy" href="https://www.hubspot.com/" target="_blank" rel="sponsored nofollow noopener">Try Now →</a></div>
+<h2>How to choose in ten minutes</h2>
+<p>Count your seats, then count your lead sources. One or two people living on referrals: start free on HubSpot or Zoho and spend nothing until follow-up volume hurts. A solo agent or small team wanting transaction checklists and drip campaigns without per-seat math: Wise Agent. A team buying leads from several portals, where minutes decide who wins the client: Follow Up Boss, priced on Pro if you call. Sanity-check the finalists on our <a href="/compare"><strong>compare tools page</strong></a> and <a href="/tool-finder"><strong>tool finder</strong></a> before you commit to annual billing.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<h3>What is the best CRM for a solo realtor?</h3>
+<p>Wise Agent at $49 a month flat, or $499 a year, is the balanced pick for a solo agent who wants drip campaigns, transaction checklists and landing pages included. A brand-new or referral-only agent can start free on HubSpot (up to two users) or Zoho CRM (up to three users) and upgrade when follow-up volume demands it.</p>
+<h3>Is Follow Up Boss worth it for a small team?</h3>
+<p>It is worth it when paid leads must be routed and answered fast: Grow is $58 per user a month billed annually, plus $33 per user for calling. Five agents with calling pay $5,460 a year on Grow, so compare Pro at $4,992 a year for ten users with calling included. Referral-based teams usually do not need it.</p>
+<h3>What is the cheapest CRM for realtors?</h3>
+<p>HubSpot free for up to two users and Zoho CRM free for up to three users cost nothing. The cheapest full real-estate-specific option is Wise Agent at $49 a month flat for up to five team members, which beats per-seat pricing as soon as a second or third person joins.</p>
+<h3>Can a general CRM like HubSpot work for real estate?</h3>
+<p>Yes, especially for sphere-of-influence and referral business: pipelines, email tracking and task queues cover the daily work. You will need to connect lead sources yourself, and HubSpot's jump from Starter at $20 per seat to Professional at about $90 per seat plus onboarding is the cost to plan around.</p>
+</div>
+<p><strong>Bottom line:</strong> free HubSpot or Zoho to start, Wise Agent for flat-rate real-estate features up to five people, and Follow Up Boss only when team lead routing will pay for itself.</p>
+"""
+},
+]
+
 
 def post_page(p):
     TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
