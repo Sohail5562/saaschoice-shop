@@ -108,6 +108,14 @@ PRODUCTS = [
  ("beehiiv","Marketing & SEO","Free","up to 2,500 subscribers; Lite $49/month billed yearly","https://www.beehiiv.com/","beehiiv.com","be","#111827","Newsletter Platform","A newsletter platform built for growth — website, recommendation network, paid subscriptions with a 0% platform cut on Lite, and ad monetisation in one account.","Free up to 2,500 subscribers|Paid subscriptions, 0% take rate on Lite|Recommendation network for growth|Website, polls & A/B testing","/images/beehiiv.svg"),
  ("Fireflies.ai","Productivity","$10","/seat/month Pro billed annually; free plan","https://fireflies.ai/","fireflies.ai","Ff","#6d28d9","AI Meeting Notes","An AI notetaker that joins Zoom, Meet and Teams calls, then returns a searchable transcript, summary and action items in 100+ languages.","Joins calls and transcribes in 100+ languages|AI summaries & action items|Searchable meeting archive|CRM and task integrations","/images/fireflies.svg"),
  ("ProWritingAid","AI Tools","$10","/month Premium billed yearly; free plan","https://prowritingaid.com/","prowritingaid.com","Pw","#5b3df5","AI Writing","A grammar and style editor built for long documents — 25+ editing reports for books, reports and manuscripts, not just quick fixes.","25+ style and readability reports|Grammar, spelling & punctuation checks|Unlimited rephrases on Premium|Lifetime licence option ($399)","/images/prowritingaid.svg"),
+ ('Apollo.io','Business & CRM','$49','/user/month Basic billed annually; free plan','https://www.apollo.io/','apollo.io','Ap','#f59e0b','Sales Leads','A B2B sales platform with a large contact database, email sequences and a dialer, so reps can find leads and reach them from one place.','240M+ contact database|Email sequences & dialer|CRM integrations|Intent data & enrichment','/images/apollo.svg'),
+ ('Copy.ai','AI Tools','$24','/month Chat billed yearly, 5 seats','https://www.copy.ai/','copy.ai','Co','#7c3aed','AI Writing','An AI workspace for marketing and sales teams, with access to several leading AI models, brand voice and shared projects for five seats.','OpenAI, Anthropic & Gemini models|Brand voice & shared projects|5 seats included|GTM workflow plans available','/images/copyai.svg'),
+ ('InVideo','AI Tools','$10','/seat/month Starter billed annually; free plan','https://invideo.io/','invideo.io','In','#2563eb','AI Video','Turn a text prompt into a finished video with AI generation, stock media, voiceover and a timeline editor for final touches.','Prompt-to-video generation|Stock media & voiceover|Timeline editor|Guest seats on paid plans','/images/invideo.svg'),
+ ('Hunter.io','Marketing & SEO','$34','/month Starter billed yearly; free plan','https://hunter.io/','hunter.io','Hu','#f97316','Email Finder','Find and verify professional email addresses, then run outreach sequences with unlimited team members sharing one credit pool.','Email finder & verifier|Outreach sequences|Unlimited users|Domain search & enrichment','/images/hunter.svg'),
+ ('lemlist','Marketing & SEO','$55','/month Email plan billed yearly','https://www.lemlist.com/','lemlist.com','Le','#0ea5e9','Cold Outreach','Cold outreach platform for email, LinkedIn and calls, with personalisation, warm-up and unlimited users on the Email plan.','Email, LinkedIn & call outreach|Personalised images & videos|Email warm-up included|Unlimited users on Email plan','/images/lemlist.svg'),
+ ('Pictory','AI Tools','$25','/month Starter billed annually; free trial','https://pictory.ai/','pictory.ai','Pi','#db2777','AI Video','Turn scripts, articles and recordings into captioned videos with stock footage, AI voiceover and an AI video agent.','Script & article to video|Stock footage library|AI voiceover & captions|14-day free trial','/images/pictory.svg'),
+ ('Postman','Developer Tools','$9','/month Solo billed annually; free plan','https://www.postman.com/','postman.com','Po','#ff6c37','API Platform','The standard workspace for designing, testing, documenting and monitoring APIs, alone or with your whole team.','API client & collections|Automated tests & monitors|Mock servers & docs|Team workspaces','/images/postman.svg'),
+ ('Sentry','Developer Tools','$26','/month Team billed annually; free plan','https://sentry.io/','sentry.io','Se','#7c3aed','Error Tracking','Error and performance monitoring that shows exactly where your app broke, with stack traces, releases and alerts.','Error grouping & stack traces|Performance tracing|Release tracking|Alerts for new issues','/images/sentry.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -205,6 +213,14 @@ EDITOR = {
  "beehiiv": (4.7, "Newsletter growth & paid subscriptions", "Free to 2,500 subscribers|0% cut on paid subscriptions|Built-in growth network"),
  "Fireflies.ai": (4.6, "Team meeting archive & CRM sync", "Cheap $10 Pro seat|100+ languages|Searchable call archive"),
  "ProWritingAid": (4.6, "Authors & long documents", "25+ deep editing reports|Cheaper yearly plan than Grammarly|Lifetime licence option"),
+ 'Apollo.io': (4.6, 'Outbound sales teams', 'Data and outreach in one tool|Generous credit allowance|Free plan to start'),
+ 'Copy.ai': (4.5, 'Marketing & sales teams', 'Several AI models in one plan|5 seats for one price|Brand voice memory'),
+ 'InVideo': (4.6, 'YouTube & social creators', 'Fast prompt-to-video workflow|Editor included, not just generation|Low starting price'),
+ 'Hunter.io': (4.6, 'Founders & outbound teams', 'Unlimited users on every plan|Finder, verifier and sequences together|Free plan to test'),
+ 'lemlist': (4.6, 'Agencies & SDR teams', 'Unlimited users on Email plan|Strong personalisation|Warm-up built in'),
+ 'Pictory': (4.5, 'Bloggers & faceless channels', 'Great for article-to-video|Captions done for you|No filming needed'),
+ 'Postman': (4.8, 'API developers & teams', 'Industry-standard API tool|Strong free plan|Tests, mocks and monitors together'),
+ 'Sentry': (4.7, 'Live apps & SaaS teams', 'Fast, clear error grouping|Free plan for solo developers|Works across languages'),
  "Thinkific": (4.5, "Courses and communities", "Unlimited courses|Community included|30-day trial"),
  "Gumroad": (4.6, "First digital product", "No monthly fee|Live in minutes|Tax handled for you"),
 }
@@ -302,6 +318,12 @@ FREE = {
  "beehiiv": ("Free Plan","Free plan for up to 2,500 subscribers with unlimited sends, a website and the recommendation network. Lite is $49/month billed yearly at 1,000 subscribers and adds paid subscriptions with a 0% platform cut."),
  "Fireflies.ai": ("Free Plan","Free plan with 400 minutes of stored meetings and limited AI summaries. Pro is $10/seat/month billed annually ($18 monthly) with 8,000 storage minutes per seat."),
  "ProWritingAid": ("Free Plan","Free plan checks grammar and spelling on 500 words at a time, with each editing report twice a day. Premium is $10/month billed yearly ($120/year) or $399 once for a lifetime licence."),
+ 'Apollo.io': ('Free Plan','Free plan includes limited credits each month. Basic is $49/user/month billed annually ($65 monthly) with 30,000 credits per user per year.'),
+ 'InVideo': ('Free Plan','Free plan includes limited weekly credits. Starter is $10/seat/month billed annually ($20 monthly) with 400 credits per seat per month.'),
+ 'Hunter.io': ('Free Plan','Free plan includes 50 credits a month. Starter is $34/month billed yearly ($49 monthly) with 2,000 credits a month.'),
+ 'Pictory': ('Free Trial','14-day free trial with 300 credits, up to about 10 minutes of video. Starter is $25/month billed annually ($29 monthly).'),
+ 'Postman': ('Free Plan','Free plan for one user with API client, collections and mock servers. Solo is $9/month billed annually; Team is $19/user/month billed annually.'),
+ 'Sentry': ('Free Plan','Developer plan is free for one user with 5,000 errors a month. Team is $26/month billed annually ($29 monthly).'),
 }
 def free_info(name):
     return FREE.get(name)
