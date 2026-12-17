@@ -102,6 +102,10 @@
  ],
  "rewrites": [
   {
+   "destination": "/api/og-share",
+   "source": "/images/og-share.png"
+  },
+  {
    "destination": "/about.html",
    "source": "/about"
   },

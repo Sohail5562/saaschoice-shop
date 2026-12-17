@@ -428,9 +428,9 @@ def page(title, desc, body, active="", schema=None, product_slug_attr="", robots
 {GA_SNIPPET}
 <title>{title} | SaaSChoice.shop</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
-<meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}">
+<meta property="og:title" content="{title} | SaaSChoice.shop"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}"><meta property="og:image" content="https://saaschoice.shop/images/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SaaSChoice.shop — Best SaaS &amp; AI Tools to Buy, Start Free">
 <meta name="robots" content="{robots}">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title} | SaaSChoice.shop"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="https://saaschoice.shop/images/og-share.png"><meta name="twitter:image:alt" content="SaaSChoice.shop — Best SaaS &amp; AI Tools to Buy, Start Free">
 <link rel="icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml"><link rel="shortcut icon" href="/favicon-market-bag.svg?v=20261215e" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon-market-bag.svg?v=20261215e">
 <link rel="manifest" href="/site.webmanifest">
