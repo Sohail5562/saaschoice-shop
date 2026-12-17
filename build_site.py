@@ -105,6 +105,7 @@ PRODUCTS = [
  ("QuillBot","AI Tools","$8.33","/month Premium billed annually; free plan","https://quillbot.com/","quillbot.com","Qb","#499557","AI Writing","Paraphrase, grammar-check, summarize and humanize text in the browser, with a useful free plan.","Paraphraser in 9 modes on Premium|Grammar checker|Summarizer and AI detector|Free plan with word limits","/images/quillbot.svg"),
  ("Thinkific","Marketing & SEO","$82","/month billed yearly Start; free trial","https://www.thinkific.com/","thinkific.com","Th","#0f1e46","Online Courses","Build and sell online courses and communities with checkout, quizzes and certificates handled for you.","Unlimited courses on Start|Community spaces|Checkout and payments|30-day free trial","/images/thinkific.svg"),
  ("Gumroad","Business & CRM","Free","no monthly fee; 10% + 50¢ per direct sale","https://gumroad.com/","gumroad.com","Gu","#ff90e8","Sell Digital Products","Sell ebooks, templates, courses and software with a checkout link in minutes — you pay only when you sell.","No monthly fee|Checkout and file delivery|Sales tax handled|Discover marketplace","/images/gumroad.svg"),
+ ("ProWritingAid","AI Tools","$10","/month Premium billed yearly; free plan","https://prowritingaid.com/","prowritingaid.com","Pw","#5b3df5","AI Writing","A grammar and style editor built for long documents — 25+ editing reports for books, reports and manuscripts, not just quick fixes.","25+ style and readability reports|Grammar, spelling & punctuation checks|Unlimited rephrases on Premium|Lifetime licence option ($399)","/images/prowritingaid.svg"),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -199,6 +200,7 @@ EDITOR = {
  "WordPress.com": (4.5, "Blogs and simple sites", "Hosting handled|Free to start|Plugins on paid plans"),
  "Writesonic": (4.4, "AI search visibility", "Tracks AI answers|Articles included|Audits in same tool"),
  "QuillBot": (4.6, "Rewriting and polishing text", "Generous free plan|Cheap annual Premium|Works in browser"),
+ "ProWritingAid": (4.6, "Authors & long documents", "25+ deep editing reports|Cheaper yearly plan than Grammarly|Lifetime licence option"),
  "Thinkific": (4.5, "Courses and communities", "Unlimited courses|Community included|30-day trial"),
  "Gumroad": (4.6, "First digital product", "No monthly fee|Live in minutes|Tax handled for you"),
 }
@@ -293,6 +295,7 @@ FREE = {
  "QuillBot": ("Free Plan","Free plan paraphrases up to 125 words in 2 modes. Premium is $8.33/month billed annually."),
  "Thinkific": ("Free Trial","30-day free trial; no permanent free plan. Start is $82/month billed yearly."),
  "Gumroad": ("Free Plan","Free to start with no monthly fee; Gumroad takes 10% + 50 cents per direct sale, plus card processing."),
+ "ProWritingAid": ("Free Plan","Free plan checks grammar and spelling on 500 words at a time, with each editing report twice a day. Premium is $10/month billed yearly ($120/year) or $399 once for a lifetime licence."),
 }
 def free_info(name):
     return FREE.get(name)

@@ -395,3 +395,15 @@ Price verification 2026-12-16 (Article 2, web search Dec 2026 vendor pricing rep
 Price verification 2026-12-16 (Article 3, web search Dec 2026 vendor pricing reports): Wise Agent $49/mo flat up to 5 members ($499/yr); Follow Up Boss Grow $58/user/mo billed annually ($69 monthly), calling add-on $33/$39, Pro $416/mo annual for 10 users; HubSpot free 2 users, Starter $20/seat list ($7 promo shown Dec 2026); Zoho CRM free 3 users, Standard $14 annual/$20 monthly; Pipedrive Lite $14 annual, Growth $39. Site prices match — no product change. Blog 27 posts, sitemap 135 URLs.
 
 Price verification 2026-12-16 (Article 4, web search Dec 2026 vendor pricing reports): Descript free 60 media min/mo + 100 one-time AI credits, Hobbyist $16 annual/$24 monthly (10 hrs), Creator $24/$35 (30 hrs, 4K); Riverside Pro $24 annual/$29 monthly, Grow $34/$39, trial-only on current pricing pages; CapCut free, Pro $19.99/mo, Standard $9.99 US App Store; Otter.ai free 300 min/mo (30/conversation), Pro $8.33 annual/$16.99 monthly; Loom free 25 videos/5 min, Business $15 annual/$18 monthly. Site prices match — no product change. Blog 28 posts, sitemap 135 URLs. All four 2026-12-16 articles published; remaining queue: prowritingaid vs grammarly, best newsletter platform.
+
+## 14. DAILY REFRESH 2026-12-17 — today's four article topics
+From §11 queue remainder + reserve queue (volumes/KD dated 2026-12-14 research, not re-invented). Blog 28 posts, 90 products, sitemap 135 URLs at day start.
+1. 8:50 AM — prowritingaid vs grammarly (480/mo, KD 0) — Article 1, published this run: /blog/prowritingaid-vs-grammarly
+2. 11:50 AM — best newsletter platform (720/mo, KD 15) — /blog/best-newsletter-platform
+3. 2:50 PM — otter ai alternatives (390/mo, KD 30) — /blog/otter-ai-alternatives
+4. 4:50 PM — kit vs mailchimp (90/mo, KD 0; convertkit vs mailchimp 210/mo, KD 2) — /blog/kit-vs-mailchimp
+Next queue after today: trello alternatives, jira alternatives, google workspace vs microsoft 365, salesforce alternatives (small-business long-tail angle).
+
+Price verification 2026-12-17 (Article 1, web search Dec 2026 vendor pricing reports checked Dec 4-14): ProWritingAid free 500-word checks, each report twice/day, 10 rephrases/day; Premium $10/mo billed yearly ($120/yr), $30 monthly, $399 lifetime; Premium Pro $12 yearly ($144), $36 monthly, $699 lifetime. Grammarly free spelling/grammar/tone + 100 AI prompts/mo; Pro $12/member/mo billed yearly ($144/yr), $60/quarter, $30 monthly, 2,000 AI prompts/member/mo. QuillBot Premium $8.33/mo billed annually (site price). Grammarly site price matches — no change. NEW product added: ProWritingAid (91 products). Blog 29 posts, sitemap 137 URLs.
+
+Competitor note 2026-12-17: grammar-checker SERPs lead with feature lists; differentiator used here is billing math (monthly $30 trap, lifetime break-even ~3 years 4 months, team seat pricing) matching site style.
