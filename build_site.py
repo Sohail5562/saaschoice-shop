@@ -710,6 +710,8 @@ sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://saaschoice.shop/sitemap.xml\n")
+# IndexNow key file (Bing/Yandex instant indexing; public key, not a secret)
+open(os.path.join(OUT,"5b77b340cea74507a9941be31ed755d6.txt"),"w").write("5b77b340cea74507a9941be31ed755d6")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
 Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
 
