@@ -690,13 +690,26 @@ saved_body="""<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> �
 open(os.path.join(OUT,"saved.html"),"w").write(page("Your Saved SaaS Tools","Your saved SaaS and AI tools on SaaSChoice.shop — compare them, try the free plans, and buy from official sellers.",saved_body,"saved.html",schema=[breadcrumb([("Home","/"),("Saved","/saved")])],robots="noindex,follow"))
 
 
+# custom 404 (user order 2026-12-17) — Vercel serves /404.html with 404 status
+notfound_body="""<main class="wrap"><section class="blog-hero" style="text-align:center;padding:56px 0 8px"><p style="font-size:72px;font-weight:800;color:var(--emerald);margin:0;line-height:1">404</p><h1>Page not found</h1><p class="sub">This page may have moved or the link may be old. The tools are still here — search by job, or start with a free plan.</p>
+<form action="/tool-finder" method="get" style="max-width:560px;margin:24px auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><input type="search" name="q" placeholder="Search software — try 'CRM', 'AI writing' or 'SEO'…" aria-label="Search tools" style="flex:1;min-width:240px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:16px"><button class="btn" type="submit" style="border:0;cursor:pointer">Find My Tool →</button></form>
+<p><a class="btn" href="/free-tools">85 Free Tools &amp; Trials →</a> <a class="btn ghost" href="/">Back to Homepage</a></p></section>
+<section class="prose"><h2>Popular guides</h2><ul>
+<li><a href="/blog/best-seo-tools-beginners"><strong>Best SEO Tools for Beginners</strong></a> — free and cheap picks to start</li>
+<li><a href="/blog/slack-vs-teams"><strong>Slack vs Microsoft Teams</strong></a> — prices and free plans compared</li>
+<li><a href="/blog/notion-vs-obsidian"><strong>Notion vs Obsidian</strong></a> — $10 vs free, which notes app wins</li>
+<li><a href="/blog/mailchimp-alternatives"><strong>Mailchimp Alternatives</strong></a> — cheaper email tools with free plans</li></ul>
+<h2>Browse by category</h2><p><a href="/category/ai-tools"><strong>AI Tools</strong></a> · <a href="/category/productivity"><strong>Productivity</strong></a> · <a href="/category/marketing-seo"><strong>Marketing &amp; SEO</strong></a> · <a href="/category/design"><strong>Design</strong></a> · <a href="/category/business-crm"><strong>Business &amp; CRM</strong></a> · <a href="/category/developer-tools"><strong>Developer Tools</strong></a></p>
+<p>Still stuck? Use the <a href="/tool-finder"><strong>Tool Finder quiz</strong></a> or read the <a href="/blog"><strong>blog</strong></a>.</p></section></main>"""
+open(os.path.join(OUT,"404.html"),"w").write(page("404 — Page Not Found","This page could not be found on SaaSChoice.shop. Search SaaS and AI tools, browse free plans and trials, or read our popular buying guides.",notfound_body,"404.html",robots="noindex,follow"))
+
 # sitemap + robots + README
 pages = ["","free-tools","compare","tool-finder","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
 _lm={"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15"}
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>{_lm.get(p,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
-open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nSitemap: https://saaschoice.shop/sitemap.xml\n")
+open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://saaschoice.shop/sitemap.xml\n")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
 Premium affiliate marketplace for SaaS, AI tools and digital products. Static site (HTML/CSS/JS), deployed on Vercel from GitHub.
 
