@@ -399,7 +399,7 @@ Price verification 2026-12-16 (Article 4, web search Dec 2026 vendor pricing rep
 ## 14. DAILY REFRESH 2026-12-17 — today's four article topics
 From §11 queue remainder + reserve queue (volumes/KD dated 2026-12-14 research, not re-invented). Blog 28 posts, 90 products, sitemap 135 URLs at day start.
 1. 8:50 AM — prowritingaid vs grammarly (480/mo, KD 0) — Article 1, published this run: /blog/prowritingaid-vs-grammarly
-2. 11:50 AM — best newsletter platform (720/mo, KD 15) — /blog/best-newsletter-platform
+2. 11:50 AM — best newsletter platform (720/mo, KD 15) — Article 2, published this run: /blog/best-newsletter-platform
 3. 2:50 PM — otter ai alternatives (390/mo, KD 30) — /blog/otter-ai-alternatives
 4. 4:50 PM — kit vs mailchimp (90/mo, KD 0; convertkit vs mailchimp 210/mo, KD 2) — /blog/kit-vs-mailchimp
 Next queue after today: trello alternatives, jira alternatives, google workspace vs microsoft 365, salesforce alternatives (small-business long-tail angle).
@@ -407,3 +407,5 @@ Next queue after today: trello alternatives, jira alternatives, google workspace
 Price verification 2026-12-17 (Article 1, web search Dec 2026 vendor pricing reports checked Dec 4-14): ProWritingAid free 500-word checks, each report twice/day, 10 rephrases/day; Premium $10/mo billed yearly ($120/yr), $30 monthly, $399 lifetime; Premium Pro $12 yearly ($144), $36 monthly, $699 lifetime. Grammarly free spelling/grammar/tone + 100 AI prompts/mo; Pro $12/member/mo billed yearly ($144/yr), $60/quarter, $30 monthly, 2,000 AI prompts/member/mo. QuillBot Premium $8.33/mo billed annually (site price). Grammarly site price matches — no change. NEW product added: ProWritingAid (91 products). Blog 29 posts, sitemap 137 URLs.
 
 Competitor note 2026-12-17: grammar-checker SERPs lead with feature lists; differentiator used here is billing math (monthly $30 trap, lifetime break-even ~3 years 4 months, team seat pricing) matching site style.
+
+Price verification 2026-12-17 (Article 2, web search Dec 2026 vendor pricing reports checked Dec 1-15): beehiiv free 2,500 subscribers, Lite $49/mo billed yearly at 1,000 ($59 monthly), 0% paid-subscription cut, plans renamed Oct 2026; Kit free 10,000 no automations, Creator $39/mo at 1,000 ($33 yearly), $139 at 10,000; MailerLite free 250/2,500 emails 3 automations, Comfort $12 at 500, $19 at 1,000, $89 at 10,000; Brevo free 300/day, Starter $9/5,000 emails; Systeme.io free 2,000, Startup $17 (affiliate link); Mailchimp free 250/500, Essentials $13 at 500; GetResponse free 500, Starter $19 at 1,000; ActiveCampaign Starter $15 yearly at 1,000, no free plan. NEW product added: beehiiv (92 products). Blog 30 posts, sitemap 139 URLs, commit 542513b.
