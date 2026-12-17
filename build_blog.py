@@ -1753,7 +1753,7 @@ def post_page(p):
     faqs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", p["body"], re.S)
     faq_items = [{"@type":"Question","name":re.sub(r"<[^>]+>","",q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r"<[^>]+>","",a).strip()}} for q,a in faqs if "?" in q]
     schema=[S.breadcrumb([("Home","/"),("Blog","/blog"),(p["title"],f"/blog/{p['slug']}")]),
-      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":("2026-12-16" if p["slug"] in COMMERCIAL else __import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d"))}]
+      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":("2026-12-17" if p["slug"] in COMMERCIAL else __import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d"))}]
     if faq_items: schema.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq_items})
     return S.page(p["title"], p["meta"], body, f"blog/{p['slug']}.html", schema=schema)
 
@@ -1769,8 +1769,8 @@ def main():
     # Regenerate sitemap with blog URLs (saved page is noindex and excluded)
     urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("blog", "0.9")] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
     import datetime as _dt
-    _blog_lm={f"blog/{p['slug']}":("2026-12-16" if p["slug"] in COMMERCIAL else _dt.datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")) for p in POSTS}
-    _lm={"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
+    _blog_lm={f"blog/{p['slug']}":("2026-12-17" if p["slug"] in COMMERCIAL else _dt.datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")) for p in POSTS}
+    _lm={"":"2026-12-17","free-tools":"2026-12-17","blog":"2026-12-17",**{f"category/{S.CAT_SLUG[c]}":"2026-12-17" for c in S.CATS},**{f"product/{x}":"2026-12-17" for x in ["apollo-io","copy-ai","invideo","hunter-io","lemlist","pictory","postman","sentry","beehiiv","fireflies-ai","prowritingaid"]},"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>{_lm.get(u,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)
