@@ -722,7 +722,7 @@ POSTS += [
 {
 "slug": "monday-vs-asana",
 "title": "Best Project Tools to Buy 2026: Monday & Asana",
-"meta": "Best project tools to buy (updated Dec 2026): Monday $9, Asana $10.99 per user/month, seat rules, automations and timelines — see which fits your team before you pay.",
+"meta": "Best project tools to buy (Dec 2026): Monday $9, Asana $10.99 per user/month, seat rules, automations and timelines — see which fits your team.",
 "category": "Productivity", "image": "/images/asana.svg", "read": "7 min read", "date": "13 December 2026", "date_short": "13 Dec 2026",
 "excerpt": "Monday.com is the visual builder, Asana is the structured planner. Here is what each really costs — and which one your team will actually use.",
 "body": """
@@ -1315,7 +1315,7 @@ POSTS += [
 {
 "slug": "calendly-alternatives",
 "title": "Calendly Alternatives 2026: Free & Cheaper",
-"meta": "The best Calendly alternatives in 2026: Cal.com free for one user, Setmore free for four, TidyCal $29 once, SavvyCal $10 and Acuity from $16 — real seat math compared.",
+"meta": "Best Calendly alternatives 2026: Cal.com free for one user, Setmore free for four, TidyCal $29 once, SavvyCal $10, Acuity from $16. Start free today.",
 "category": "Productivity", "image": "/images/calendly-alternatives.svg", "read": "7 min read", "date": "16 December 2026", "date_short": "16 Dec 2026",
 "excerpt": "Calendly's free plan stops at one event type and one calendar. These alternatives give solo users and small teams more booking links for less — one is free with no event-type cap.",
 "body": """
@@ -1726,7 +1726,7 @@ POSTS += [
 },
 {
 "slug": "best-free-seo-tools-beginners",
-"title": "Best Free SEO Tools for Beginners 2026: 8 Tools to Start Free",
+"title": "Best Free SEO Tools for Beginners 2026",
 "meta": "Best free SEO tools for beginners in 2026: Search Console and GA4 free, Ahrefs Free audits, Semrush 10 free reports, Screaming Frog 500 URLs — start free today.",
 "category": "Marketing & SEO", "image": "/images/best-free-seo-tools-beginners.svg", "read": "9 min read", "date": "17 December 2026", "date_short": "17 Dec 2026",
 "excerpt": "Start SEO free today: Search Console and GA4 for real data, Ahrefs Free for audits, Semrush free reports, Screaming Frog to 500 URLs, plus keyword, Bing and speed tools — with the paid upgrade price for each.",
@@ -1821,7 +1821,7 @@ POSTS += [
 },
 {
 "slug": "best-seo-tools-small-business",
-"title": "Best SEO Tools for Small Business 2026: 8 Affordable Picks to Buy",
+"title": "Best SEO Tools for Small Business 2026",
 "meta": "Best SEO tools for small business in 2026: Ahrefs from $29, Ubersuggest, SpyFu $39, Moz Pro $49, Surfer, SE Ranking and Semrush — start free, buy smart.",
 "category": "Marketing & SEO", "image": "/images/best-seo-tools-small-business.svg", "read": "10 min read", "date": "18 December 2026", "date_short": "18 Dec 2026",
 "excerpt": "Affordable SEO tools to buy for a small business: Ahrefs Starter at $29, Ubersuggest and SpyFu under $40, Moz Pro and Surfer at $49, plus SE Ranking and Semrush when you outgrow the budget picks — with free plans and real limits for each.",
@@ -1915,7 +1915,7 @@ POSTS += [
 },
 {
 "slug": "semrush-alternatives",
-"title": "Best Semrush Alternatives 2026: 7 Cheaper SEO Tools to Buy",
+"title": "Best Semrush Alternatives 2026: 7 Cheaper Tools",
 "meta": "Best Semrush alternatives in 2026: Ahrefs and Ubersuggest from $29, Mangools $37.70, SpyFu $39, Serpstat $50, Moz Pro $49 and SE Ranking — start free, save big.",
 "category": "Marketing & SEO", "image": "/images/semrush-alternatives.svg", "read": "9 min read", "date": "18 December 2026", "date_short": "18 Dec 2026",
 "excerpt": "Semrush starts at $139.95 a month. These seven cheaper SEO tools to buy cover keyword research, backlinks, rank tracking and audits from $29 a month, with free plans and trials so you can start free today.",
@@ -2001,7 +2001,7 @@ POSTS += [
 },
 {
 "slug": "trello-alternatives",
-"title": "Best Trello Alternatives 2026: 8 Free & Cheaper Project Tools to Buy",
+"title": "Best Trello Alternatives 2026: 8 Free Picks",
 "meta": "Best Trello alternatives in 2026: ClickUp free, Todoist $5, Asana $10.99, monday.com $9, Notion, Linear, Airtable and Basecamp — start free today.",
 "category": "Productivity", "image": "/images/trello-alternatives.svg", "read": "10 min read", "date": "18 December 2026", "date_short": "18 Dec 2026",
 "excerpt": "Trello is free for up to 10 collaborators, but timelines need Premium at $10 per user. These eight Trello alternatives to buy start free, from Todoist at $5 to ClickUp Core at $9, so you can start free today.",
@@ -2085,7 +2085,7 @@ POSTS += [
 },
 {
 "slug": "best-project-management-tools-small-teams",
-"title": "Best Project Management Tools for Small Teams 2026: 9 Picks With Free Plans",
+"title": "Best Project Management Tools for Small Teams",
 "meta": "Best project management tools for small teams in 2026: ClickUp free, Trello $5, Todoist $5, Asana $10.99, Notion $10 and more. Start free today.",
 "category": "Productivity", "image": "/images/best-project-management-tools-small-teams.svg", "read": "11 min read", "date": "18 December 2026", "date_short": "18 Dec 2026",
 "excerpt": "The best project management tools for small teams in 2026 start free and stay affordable: ClickUp seats the whole team at $0, Trello and Todoist start at $5, and Asana Starter at $10.99 adds timelines and unlimited automations. Start free today, then buy the plan your team actually needs.",
@@ -2177,7 +2177,7 @@ POSTS += [
 
 POSTS += [{
 "slug": "best-team-chat-tools-small-business",
-"title": "Best Team Chat Tools to Buy in 2026: 8 Apps With Free Plans",
+"title": "Best Team Chat Tools to Buy in 2026",
 "meta": "Best team chat tools to buy in 2026: Zoho Cliq $1.80, Pumble $2.49, Teams $4 and Slack $7.25 per user — 8 apps with free plans. Start free today.",
 "category": "Productivity", "image": "/images/best-team-chat-tools-small-business.svg", "read": "10 min read", "date": "19 December 2026", "date_short": "19 Dec 2026",
 "excerpt": "The best team chat tools to buy in 2026 start free: Zoho Cliq from $1.80, Pumble $2.49, Microsoft Teams $4 and Slack $7.25 per user a month billed yearly.",
@@ -2427,7 +2427,7 @@ POSTS += [{'body': '<p>The best email marketing software for small business in 2
          'to 10,000 subscribers. Start free today.',
  'read': '10 min read',
  'slug': 'best-email-marketing-software-small-business',
- 'title': 'Best Email Marketing Software to Buy in 2026: 8 Picks From $9'}]
+ 'title': 'Best Email Marketing Software: 8 Picks From $9'}]
 
 COMMERCIAL = {
  "slack-vs-teams": [("/product/slack","Slack price & free plan"),("/product/google-workspace","Google Workspace price"),("/category/productivity","all productivity tools"),("/free-tools","free tools & trials")],
@@ -2439,8 +2439,7 @@ COMMERCIAL = {
  "asana-alternatives": [("/product/asana","Asana price & free plan"),("/product/clickup","ClickUp price & free plan"),("/product/monday-com","Monday.com price"),("/compare","compare project tools")],
 }
 def post_page(p):
-    TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
-    others = ([q for q in POSTS if q["slug"] in TOP and q["slug"] != p["slug"]] + [q for q in POSTS if q["slug"] != p["slug"] and q["slug"] not in TOP and q.get("category")==p.get("category")])[:4]
+    others = ([q for q in reversed(POSTS) if q["slug"] != p["slug"] and q.get("category")==p.get("category")] + [q for q in reversed(POSTS) if q["slug"] != p["slug"] and q.get("category")!=p.get("category")])[:4]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
     # Featured image: wide banner artwork (600x300 SVG) shows full width so
     # every detail is readable; square logo artwork shows large but capped,
@@ -2493,7 +2492,7 @@ def main():
     urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("blog", "0.9")] + [(f"tools/{u[0]}", "0.8") for u in S.UTILITIES] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
     import datetime as _dt
     _blog_lm={f"blog/{p['slug']}":("2026-12-17" if p["slug"] in COMMERCIAL else _dt.datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")) for p in POSTS}
-    _lm={"":"2026-12-17","free-tools":"2026-12-19","blog":"2026-12-17",**{f"tools/{u[0]}":"2026-12-19" for u in S.UTILITIES},**{f"category/{S.CAT_SLUG[c]}":"2026-12-17" for c in S.CATS},**{f"product/{x}":"2026-12-17" for x in ["apollo-io","copy-ai","invideo","hunter-io","lemlist","pictory","postman","sentry","beehiiv","fireflies-ai","prowritingaid"]},"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
+    _lm={"":"2026-12-19","free-tools":"2026-12-19","blog":"2026-12-19",**{f"tools/{u[0]}":"2026-12-19" for u in S.UTILITIES},**{f"category/{S.CAT_SLUG[c]}":"2026-12-17" for c in S.CATS},**{f"product/{x}":"2026-12-19" for x in ["microsoft-teams","zoho-cliq","se-ranking","spyfu"]},**{f"product/{x}":"2026-12-17" for x in ["apollo-io","copy-ai","invideo","hunter-io","lemlist","pictory","postman","sentry","beehiiv","fireflies-ai","prowritingaid"]},"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>{_lm.get(u,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     # Word counts (body text only, tags stripped)

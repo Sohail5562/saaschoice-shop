@@ -116,7 +116,7 @@ WORD_COUNTER_BODY = CSS + """<main class="wrap"><nav class="breadcrumb"><a href=
 <div id="wc-kw"><p class="sub">Start typing and your most-used words will appear here with their density.</p></div>
 <h2>How to use this word counter</h2>
 <p>Paste the full draft, not just the introduction. Writers use the word count to hit a brief, the character count for meta titles and social posts, and the reading time to check whether a guide feels like a five-minute read or a twenty-minute one. The keyword list shows whether your main topic word appears naturally or whether one word is repeating so often the text will read as stuffed.</p>
-<p>Writing a lot of content? Compare the <a href="/blog/best-ai-writing-tools"><strong>best AI writing tools to buy</strong></a> and the <a href="/category/ai-tools"><strong>AI tools category</strong></a> — several have free plans you can start on today. When you share the finished article, tag the link with our free <a href="/tools/utm-builder"><strong>UTM link builder</strong></a> so you can see which post brought the readers.</p>
+<p>Writing a lot of content? Compare the <a href="/blog/best-ai-tools-small-business-2026"><strong>best AI tools for small business to buy</strong></a> and the <a href="/category/ai-tools"><strong>AI tools category</strong></a> — several have free plans you can start on today. When you share the finished article, tag the link with our free <a href="/tools/utm-builder"><strong>UTM link builder</strong></a> so you can see which post brought the readers.</p>
 <h2>Frequently asked questions</h2><div class="faq">__FAQS__</div>
 </section>__RELATED__</main>
 <script>
@@ -447,16 +447,16 @@ build();
 </script>"""
 
 PAGES = [
-    ("word-counter", "Free Word Counter — Words, Characters & Reading Time",
+    ("word-counter", "Free Word Counter — Words & Reading Time",
      "Free online word counter: words, characters, sentences, paragraphs, reading time and keyword density. No signup, text never leaves your browser.",
      WORD_COUNTER_BODY, WORD_COUNTER_FAQS),
-    ("subscription-checker", "Subscription Checker — Free Plan, Trial or Paid Only?",
+    ("subscription-checker", "Subscription Checker — Free Plan or Paid?",
      "Check if a SaaS tool has a free plan, free trial or is paid only, with starting prices and free limits. Search 100+ tools and start free today.",
      SUBSCRIPTION_BODY, SUBSCRIPTION_FAQS),
-    ("saas-cost-calculator", "SaaS Cost Calculator — Real Monthly & Yearly Team Cost",
+    ("saas-cost-calculator", "SaaS Cost Calculator — Monthly & Yearly Cost",
      "Free SaaS cost calculator: enter per-user price, seats and add-ons to see the real monthly, yearly and 3-year cost before you subscribe.",
      COST_BODY, COST_FAQS),
-    ("password-generator", "Strong Password Generator — Free, Random & Private",
+    ("password-generator", "Strong Password Generator — Free & Private",
      "Generate strong random passwords in your browser with length and character options. Free, private, nothing stored or sent anywhere.",
      PASSWORD_BODY, PASSWORD_FAQS),
     ("utm-builder", "UTM Link Builder — Free Campaign URL Generator",

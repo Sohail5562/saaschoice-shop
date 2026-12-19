@@ -635,15 +635,16 @@ for c in CATS:
     <div class="grid">{"".join(card(p,True,True) for p in items)}</div>
     <section class="prose"><h2>How to choose {c} software</h2><p>{CAT_HOW[c]}</p><p>Our ratings are our editors' judgment, labeled on every card. We don't publish invented user reviews or review counts.</p>
     <h2>Other categories</h2><ul>{other}</ul><p>Want to start at $0? See our <a href="/free-tools"><strong>free tools and trials</strong></a> page, or read practical buying guides on the <a href="/blog"><strong>SaaSChoice blog</strong></a>.</p></section></main>'''
-    open(os.path.join(OUT,"category",CAT_SLUG[c]+".html"),"w").write(page(f"Best {c} Software Compared",CAT_INTRO[c][:155],body,f"category/{CAT_SLUG[c]}.html",schema=[breadcrumb([("Home","/"),(c,f"/category/{CAT_SLUG[c]}")]),itemlist(f"Best {c} software",[(p[0],"/product/"+product_slug(p)) for p in items])]))
+    open(os.path.join(OUT,"category",CAT_SLUG[c]+".html"),"w").write(page(f"Best {c} Software Compared",(CAT_INTRO[c][:152].rsplit(" ",1)[0]+"…" if len(CAT_INTRO[c])>155 else CAT_INTRO[c]),body,f"category/{CAT_SLUG[c]}.html",schema=[breadcrumb([("Home","/"),(c,f"/category/{CAT_SLUG[c]}")]),itemlist(f"Best {c} software",[(p[0],"/product/"+product_slug(p)) for p in items])]))
 for p in PRODUCTS:
     name,cat,price,note,url,dom,mono,color,tag,desc,feats,img=p
     rating,bestfor,pros=EDITOR[name]
     alts=[q for q in PRODUCTS if q[1]==cat and q[0]!=name][:4]
     fl="".join(f"<li>{f}</li>" for f in feats.split("|")); pl="".join(f"<li>{x}</li>" for x in pros.split("|"))
     amt,cur=price_schema(p)
+    pn=price+((" " if note and note[0].isalpha() else "")+note)
     fi=free_info(name)
-    faqs=([(f"Is {name} free to try?", fi[1] + " Check the official site for current terms before you sign up.")] if fi else [])+[(f"How much does {name} cost?",f"{name} starts at {price}{note} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
+    faqs=([(f"Is {name} free to try?", fi[1] + " Check the official site for current terms before you sign up.")] if fi else [])+[(f"How much does {name} cost?",f"{name} starts at {pn} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
           (f"Who is {name} best for?",f"Our editors rate {name} {rating}/5 and recommend it for: {bestfor}."),
           (f"Where do I buy {name}?",f"Use the Buy Now button on this page to go to the official {name} website. SaaSChoice.shop does not process payments; your purchase and support are handled by the official seller.")]
     faq_html="".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in faqs)
@@ -663,9 +664,9 @@ for p in PRODUCTS:
     <p>Compare more options in <a href="/category/{CAT_SLUG[cat]}"><strong>{cat}</strong></a> or read our <a href="{CAT_GUIDE[cat][0]}"><strong>{CAT_GUIDE[cat][1]}</strong></a> guide.{PRODUCT_GUIDES.get(name,"")} See how we earn commission in our <a href="/affiliate-disclosure"><strong>Affiliate Disclosure</strong></a>.</p></section>
     <section><h2>{name} alternatives in {cat}</h2><div class="grid">{"".join(card(q,True,True) for q in alts)}</div></section></main>'''
     schema=[breadcrumb([("Home","/"),(cat,f"/category/{CAT_SLUG[cat]}"),(name,f"/product/{product_slug(p)}")]),
-      {"@context":"https://schema.org","@type":"SoftwareApplication","name":name,"description":desc,"applicationCategory":cat,"operatingSystem":"Web","image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url,"description":f"Starting price {price}{note}; confirm current price on the official seller site."}},
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":name,"description":desc,"applicationCategory":cat,"operatingSystem":"Web","image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url,"description":f"Starting price {pn}; confirm current price on the official seller site."}},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]
-    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
+    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {pn} — editor rating {rating}/5, pros, features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
 
 
 # --- free online utilities (2026-12-19): word counter, subscription checker, etc. ---
