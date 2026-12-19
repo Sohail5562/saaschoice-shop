@@ -117,6 +117,8 @@ PRODUCTS = [
  ('Postman','Developer Tools','$9','/month Solo billed annually; free plan','https://www.postman.com/','postman.com','Po','#ff6c37','API Platform','The standard workspace for designing, testing, documenting and monitoring APIs, alone or with your whole team.','API client & collections|Automated tests & monitors|Mock servers & docs|Team workspaces','/images/postman.svg'),
  ('Sentry','Developer Tools','$26','/month Team billed annually; free plan','https://sentry.io/','sentry.io','Se','#7c3aed','Error Tracking','Error and performance monitoring that shows exactly where your app broke, with stack traces, releases and alerts.','Error grouping & stack traces|Performance tracing|Release tracking|Alerts for new issues','/images/sentry.svg'),
  ('SE Ranking','Marketing & SEO','$129','/month Core; $103.20 billed yearly','https://seranking.com/','seranking.com','SE','#2563eb','SEO Suite','An all-in-one SEO suite with rank tracking, site audits, keyword and competitor research and backlink checks, built for small teams and agencies.','Rank tracking for 2,000 keywords on Core|10 projects on Core|Site audits & backlink checks|14-day free trial','/images/se-ranking.svg'),
+ ('Microsoft Teams','Productivity','$4','/user/month Essentials billed yearly; free plan','https://www.microsoft.com/en-us/microsoft-teams/group-chat-software','microsoft.com','MT','#5059c9','Team Chat','Team chat and meetings in one app, with channels, calls and Microsoft 365 file sharing for small businesses.','Chat, channels & meetings|Meetings up to 300 people on Essentials|Microsoft 365 integration|Free plan to start','/images/microsoft-teams.svg'),
+ ('Zoho Cliq','Productivity','$1.80','/user/month Professional billed yearly; free plan','https://www.zoho.com/cliq/','zoho.com','ZC','#e42527','Budget Chat','Low-cost team chat with channels, calls, tasks and Zoho app integrations, plus a flat price for up to 25 users.','Cheapest paid seat at $1.80|Standard $16.20 flat up to 25 users|Channels, calls & tasks|Free plan included','/images/zoho-cliq.svg'),
  ('SpyFu','Marketing & SEO','$39','/month Basic; $29 billed yearly','https://www.spyfu.com/','spyfu.com','Spy','#b45309','Competitor Research','See which keywords competitors rank for and bid on, with years of ad history, so a small business can copy what already works in its market.','Competitor keyword research|Google Ads history|Rank tracking included|Limited free searches','/images/spyfu.svg'),
 ]
 
@@ -224,6 +226,8 @@ EDITOR = {
  'Postman': (4.8, 'API developers & teams', 'Industry-standard API tool|Strong free plan|Tests, mocks and monitors together'),
  'Sentry': (4.7, 'Live apps & SaaS teams', 'Fast, clear error grouping|Free plan for solo developers|Works across languages'),
  'SE Ranking': (4.6, 'Small teams tracking many keywords', '2,000 tracked keywords on Core|Audits and backlinks included|14-day trial to test'),
+ 'Microsoft Teams': (4.6, 'Microsoft 365 teams', 'Low $4 Essentials seat|Chat and meetings together|Free plan to start'),
+ 'Zoho Cliq': (4.5, 'Tight budgets and Zoho users', 'Cheapest paid seat|Flat price up to 25 users|Free plan included'),
  'SpyFu': (4.5, 'Competitor keyword research', 'Years of ad history|Cheap Basic plan|Clear rival keyword lists'),
  "Thinkific": (4.5, "Courses and communities", "Unlimited courses|Community included|30-day trial"),
  "Gumroad": (4.6, "First digital product", "No monthly fee|Live in minutes|Tax handled for you"),
@@ -329,6 +333,8 @@ FREE = {
  'Postman': ('Free Plan','Free plan for one user with API client, collections and mock servers. Solo is $9/month billed annually; Team is $19/user/month billed annually.'),
  'Sentry': ('Free Plan','Developer plan is free for one user with 5,000 errors a month. Team is $26/month billed annually ($29 monthly).'),
  'SE Ranking': ('Free Trial','14-day free trial; Core is $129/month or $103.20/month billed yearly with 10 projects and 2,000 tracked keywords.'),
+ 'Microsoft Teams': ('Free Plan','Free plan with 60-minute group meetings. Essentials is $4/user/month billed yearly with meetings up to 300 people.'),
+ 'Zoho Cliq': ('Free Plan','Free plan with 10,000 searchable messages. Professional is $1.80/user/month billed yearly; Standard is $16.20/month flat for up to 25 users.'),
  'SpyFu': ('Free Plan','Limited free searches; Basic is $39/month or $29/month billed yearly.'),
 }
 def free_info(name):
