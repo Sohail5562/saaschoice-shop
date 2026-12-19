@@ -662,6 +662,10 @@ for p in PRODUCTS:
     open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {price}{note} — editor rating {rating}/5, pros, key features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
 
 
+# --- free online utilities (2026-12-19): word counter, subscription checker, etc. ---
+from utilities_pages import UTILITIES, utilities_section, build_utilities
+utilities_section_html = utilities_section()
+
 # --- free tools landing page ---
 free_products=[p for p in PRODUCTS if p[0] in FREE]
 free_plans=[p for p in free_products if FREE[p[0]][0]=="Free Plan"]
@@ -676,6 +680,7 @@ free_faq_html="".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in free_faqs)
 free_body=f'''<main class="wrap"><nav class="breadcrumb"><a href="/">Home</a> › <span>Free Tools</span></nav>
 <section class="blog-hero"><h1>Free Tools &amp; Free Trials — Try Before You Pay</h1>
 <p class="sub">Plenty of good software costs nothing to start. The catch is always the limit: seats, contacts, storage or days. This page lists every tool we track that has a real free plan or trial, with that limit written on the card.</p></section>
+{utilities_section_html}
 <section class="prose"><p>A <strong>free plan</strong> never expires. You sign up, use the tool within its limits, and pay only if you outgrow it. A <strong>free trial</strong> is different: you get the paid product for 3, 7, 14 or 30 days, and some trials ask for a card and bill you automatically. We checked these terms in December 2026 and label each tool honestly — no trial dressed up as free.</p>
 <p>Not sure where to begin? Most small teams start with a <a href="/category/business-crm"><strong>free CRM</strong></a> for follow-ups, a <a href="/category/productivity"><strong>productivity tool</strong></a> for projects, and a <a href="/category/design"><strong>design tool</strong></a> for social posts. Our <a href="/blog"><strong>blog guides</strong></a> compare the paid upgrades when free stops being enough.</p></section>
 <h2>Free plans — {len(free_plans)} tools you can use at $0</h2>
@@ -739,9 +744,12 @@ notfound_body="""<main class="wrap"><section class="blog-hero" style="text-align
 <p>Still stuck? Use the <a href="/tool-finder"><strong>Tool Finder quiz</strong></a> or read the <a href="/blog"><strong>blog</strong></a>.</p></section></main>"""
 open(os.path.join(OUT,"404.html"),"w").write(page("404 — Page Not Found","This page could not be found on SaaSChoice.shop. Search SaaS and AI tools, browse free plans and trials, or read our popular buying guides.",notfound_body,"404.html",robots="noindex,follow"))
 
+# free online utility pages: tools/<slug>.html
+build_utilities(OUT, page, breadcrumb)
+
 # sitemap + robots + README
-pages = ["","free-tools","compare","tool-finder","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
-_lm={"":"2026-12-17","free-tools":"2026-12-17","blog":"2026-12-17","about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15"}
+pages = ["","free-tools","compare","tool-finder","about","author","contact","privacy","terms","affiliate-disclosure"]+[f"tools/{u[0]}" for u in UTILITIES]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]
+_lm={"":"2026-12-17","free-tools":"2026-12-19","blog":"2026-12-17","about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**{f"tools/{u[0]}":"2026-12-19" for u in UTILITIES}}
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>{_lm.get(p,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.

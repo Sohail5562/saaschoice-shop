@@ -4,6 +4,7 @@
 ## Key pages
 - Homepage: https://saaschoice.shop/
 - Free tools & trials: https://saaschoice.shop/free-tools
+- Free online tools (no signup): word counter https://saaschoice.shop/tools/word-counter , subscription availability checker https://saaschoice.shop/tools/subscription-checker , SaaS cost calculator https://saaschoice.shop/tools/saas-cost-calculator , password generator https://saaschoice.shop/tools/password-generator , UTM link builder https://saaschoice.shop/tools/utm-builder
 - Compare tools: https://saaschoice.shop/compare
 - Tool Finder: https://saaschoice.shop/tool-finder
 - Blog guides: https://saaschoice.shop/blog

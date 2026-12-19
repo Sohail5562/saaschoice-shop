@@ -98,6 +98,11 @@
    "destination": "/author",
    "permanent": true,
    "source": "/author.html"
+  },
+  {
+   "destination": "/tools/:slug",
+   "permanent": true,
+   "source": "/tools/:slug.html"
   }
  ],
  "rewrites": [
@@ -160,6 +165,10 @@
   {
    "destination": "/author.html",
    "source": "/author"
+  },
+  {
+   "destination": "/tools/:slug.html",
+   "source": "/tools/:slug"
   }
  ],
  "headers": [
