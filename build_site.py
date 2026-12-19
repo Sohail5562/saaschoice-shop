@@ -19,7 +19,7 @@ PRODUCTS = [
  ("Jasper AI","AI Tools","$49","/month","https://www.jasper.ai/","jasper.ai","Ja","#7c3aed","AI Writing","AI writing assistant that creates marketing copy, blog posts and ads in your brand voice, with templates for every channel.","80+ copy templates|Brand voice memory|SEO mode & plagiarism check|Team collaboration","/images/jasper.svg"),
  ("Midjourney","AI Tools","$10","/month","https://www.midjourney.com/","midjourney.com","Mj","#111827","AI Images","Generate stunning, photorealistic images and artwork from simple text prompts — a favorite with designers who want a distinctive look, not stock-photo sameness.","Text-to-image generation|Upscale & vary images|Commercial use on paid plans|Active creator community","/images/midjourney.svg"),
  ("Notion","Productivity","$10","/user/month","https://www.notion.com/","notion.com","N","#111827","Best Seller","The all-in-one workspace for notes, docs, wikis and projects — now with Notion AI built in for teams of any size.","Docs, wikis & databases|Notion AI writing help|100+ templates|Real-time collaboration","/images/notion.svg"),
- ("Todoist","Productivity","$4","/user/month","https://todoist.com/","todoist.com","Td","#e44332","Simple & Fast","A clean, fast to-do app to organize tasks, projects and deadlines — trusted by over 30 million people worldwide.","Tasks, projects & labels|Recurring due dates|Calendar & Gmail sync|Karma productivity tracking","/images/todoist.svg"),
+ ("Todoist","Productivity","$5","/month Pro billed yearly","https://todoist.com/","todoist.com","Td","#e44332","Simple & Fast","A clean, fast to-do app to organize tasks, projects and deadlines — trusted by over 30 million people worldwide.","Tasks, projects & labels|Recurring due dates|Calendar & Gmail sync|Karma productivity tracking","/images/todoist.svg"),
  ("Slack","Productivity","$7.25","/user/month","https://slack.com/","slack.com","Sl","#4a154b","Team Chat","Team messaging that replaces email — channels, huddles, file sharing and 2,600+ app integrations in one place.","Channels & direct messages|Voice & video huddles|2,600+ integrations|Unlimited message history on Pro","/images/slack.svg"),
  ("Semrush","Marketing & SEO","$139.95","/month","https://www.semrush.com/","semrush.com","Se","#ff642d","Pro SEO","The all-in-one SEO and marketing toolkit: keyword research, site audits, competitor analysis and content marketing.","Keyword & competitor research|Site audit & rank tracking|Content marketing toolkit|55+ tools in one suite","/images/semrush.svg"),
  ("HubSpot","Business & CRM","Free","starter $20/mo","https://www.hubspot.com/","hubspot.com","Hu","#ff5c35","Free CRM","Free CRM plus marketing, sales and service hubs — grow your business with email, landing pages and automation.","Free CRM & contact management|Email marketing & automation|Landing pages & forms|Sales pipeline & reporting","/images/hubspot.svg"),
@@ -116,6 +116,8 @@ PRODUCTS = [
  ('Pictory','AI Tools','$25','/month Starter billed annually; free trial','https://pictory.ai/','pictory.ai','Pi','#db2777','AI Video','Turn scripts, articles and recordings into captioned videos with stock footage, AI voiceover and an AI video agent.','Script & article to video|Stock footage library|AI voiceover & captions|14-day free trial','/images/pictory.svg'),
  ('Postman','Developer Tools','$9','/month Solo billed annually; free plan','https://www.postman.com/','postman.com','Po','#ff6c37','API Platform','The standard workspace for designing, testing, documenting and monitoring APIs, alone or with your whole team.','API client & collections|Automated tests & monitors|Mock servers & docs|Team workspaces','/images/postman.svg'),
  ('Sentry','Developer Tools','$26','/month Team billed annually; free plan','https://sentry.io/','sentry.io','Se','#7c3aed','Error Tracking','Error and performance monitoring that shows exactly where your app broke, with stack traces, releases and alerts.','Error grouping & stack traces|Performance tracing|Release tracking|Alerts for new issues','/images/sentry.svg'),
+ ('SE Ranking','Marketing & SEO','$129','/month Core; $103.20 billed yearly','https://seranking.com/','seranking.com','SE','#2563eb','SEO Suite','An all-in-one SEO suite with rank tracking, site audits, keyword and competitor research and backlink checks, built for small teams and agencies.','Rank tracking for 2,000 keywords on Core|10 projects on Core|Site audits & backlink checks|14-day free trial','/images/se-ranking.svg'),
+ ('SpyFu','Marketing & SEO','$39','/month Basic; $29 billed yearly','https://www.spyfu.com/','spyfu.com','Spy','#b45309','Competitor Research','See which keywords competitors rank for and bid on, with years of ad history, so a small business can copy what already works in its market.','Competitor keyword research|Google Ads history|Rank tracking included|Limited free searches','/images/spyfu.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -221,6 +223,8 @@ EDITOR = {
  'Pictory': (4.5, 'Bloggers & faceless channels', 'Great for article-to-video|Captions done for you|No filming needed'),
  'Postman': (4.8, 'API developers & teams', 'Industry-standard API tool|Strong free plan|Tests, mocks and monitors together'),
  'Sentry': (4.7, 'Live apps & SaaS teams', 'Fast, clear error grouping|Free plan for solo developers|Works across languages'),
+ 'SE Ranking': (4.6, 'Small teams tracking many keywords', '2,000 tracked keywords on Core|Audits and backlinks included|14-day trial to test'),
+ 'SpyFu': (4.5, 'Competitor keyword research', 'Years of ad history|Cheap Basic plan|Clear rival keyword lists'),
  "Thinkific": (4.5, "Courses and communities", "Unlimited courses|Community included|30-day trial"),
  "Gumroad": (4.6, "First digital product", "No monthly fee|Live in minutes|Tax handled for you"),
 }
@@ -324,6 +328,8 @@ FREE = {
  'Pictory': ('Free Trial','14-day free trial with 300 credits, up to about 10 minutes of video. Starter is $25/month billed annually ($29 monthly).'),
  'Postman': ('Free Plan','Free plan for one user with API client, collections and mock servers. Solo is $9/month billed annually; Team is $19/user/month billed annually.'),
  'Sentry': ('Free Plan','Developer plan is free for one user with 5,000 errors a month. Team is $26/month billed annually ($29 monthly).'),
+ 'SE Ranking': ('Free Trial','14-day free trial; Core is $129/month or $103.20/month billed yearly with 10 projects and 2,000 tracked keywords.'),
+ 'SpyFu': ('Free Plan','Limited free searches; Basic is $39/month or $29/month billed yearly.'),
 }
 def free_info(name):
     return FREE.get(name)
