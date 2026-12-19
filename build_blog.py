@@ -2215,8 +2215,28 @@ def post_page(p):
     TOP = ["slack-vs-teams","trello-vs-asana","monday-vs-asana","clickup-vs-asana","notion-vs-obsidian"]
     others = ([q for q in POSTS if q["slug"] in TOP and q["slug"] != p["slug"]] + [q for q in POSTS if q["slug"] != p["slug"] and q["slug"] not in TOP and q.get("category")==p.get("category")])[:4]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
+    # Featured image: wide banner artwork (600x300 SVG) shows full width so
+    # every detail is readable; square logo artwork shows large but capped,
+    # so a logo never fills the whole column. Inline style guarantees the
+    # size even while an older cached stylesheet is still in a browser.
+    _vb = ""
+    try:
+        with open(os.path.join(OUT, p["image"].lstrip("/"))) as _f:
+            _m = re.search(r'viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"', _f.read(600))
+            if _m:
+                _vb = (float(_m.group(1)), float(_m.group(2)))
+    except OSError:
+        pass
+    if _vb and _vb[0] >= _vb[1] * 1.5:
+        hero_img = (f'<img class="post-featured-img" src="{p["image"]}" alt="{p["title"]} featured image" '
+                    f'width="1200" height="600" fetchpriority="high" decoding="async" '
+                    f'style="width:100%;height:auto;display:block;margin:0 auto 20px;border-radius:14px">')
+    else:
+        hero_img = (f'<img class="post-featured-logo" src="{p["image"]}" alt="{p["title"]} featured image" '
+                    f'width="220" height="220" fetchpriority="high" decoding="async" '
+                    f'style="width:min(220px,60%);height:auto;display:block;margin:0 auto 16px">')
     body = f'''<main class="wrap prose post-body">
-<img class="post-hero-img" src="{p["image"]}" alt="{p["title"]} featured image" width="96" height="96" fetchpriority="high" decoding="async">
+{hero_img}
 <p style="text-align:center"><span class="post-cat">{p["category"]}</span> • {p.get("date","10 December 2026")} • {p["read"]} • By SaaSChoice Editors</p>
 <h1>{p["title"]}</h1>
 <p><em>{p["excerpt"]}</em></p>
