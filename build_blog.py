@@ -2440,6 +2440,37 @@ COMMERCIAL = {
  "slack-alternatives": [("/product/slack","Slack price & free plan"),("/category/productivity","all productivity tools"),("/free-tools","free tools & trials")],
  "asana-alternatives": [("/product/asana","Asana price & free plan"),("/product/clickup","ClickUp price & free plan"),("/product/monday-com","Monday.com price"),("/compare","compare project tools")],
 }
+
+# AEO (Answer Engine Optimization, user order 2026-12-19): every guide opens
+# with a direct Quick Answer right after the H1 so Google AI Overviews,
+# ChatGPT and Perplexity can lift a clear, priced answer. Posts whose
+# excerpt already answers directly reuse it; the overrides below replace
+# teaser-style excerpts with direct answers built only from facts/prices
+# already in each article. Sales angle only, no invented claims.
+QUICK_ANSWERS = {
+ "asana-alternatives": "ClickUp is the best Asana alternative to buy for most small teams: free with unlimited members, paid plans from $9 per user/month billed annually. Trello from $5 is the simplest board, Monday.com from $9 is the most visual, and Notion from $10 suits teams that want docs and tasks together. Start free today.",
+ "best-ai-tools-small-business-2026": "ChatGPT Plus at $20/month is the best AI tool to buy first for a small business, covering writing, research and everyday tasks. Add Midjourney at $10/month for images, GitHub Copilot at $10/month for coding, and Jasper AI at $49/month only when on-brand marketing copy becomes a weekly job.",
+ "best-crm-software-small-business": "HubSpot is the best CRM to buy for most small businesses because you can start free and upgrade to Starter at $20/month when you grow. Choose Systeme.io from $17/month if you also need funnels, email and courses in one place. Start free today and pay only when a limit blocks real work.",
+ "best-design-tools-non-designers": "Canva Pro at $15/month is the best design tool to buy for non-designers, covering social posts, presentations and logos with templates. Figma at $15 per editor/month suits UI/UX work, Midjourney at $10/month makes AI images, and Adobe Creative Cloud at $59.99/month is for professional creatives.",
+ "best-project-management-tools-compared": "Notion from $10 per user/month is the best buy if you want docs, wikis and projects in one workspace. Todoist from $4 per user/month is the fastest simple task list, and Slack at $7.25 per user/month is team messaging that replaces email. Start free, then buy the one your team will actually open daily.",
+ "best-seo-tools-beginners": "Beginners should start free with Google Search Console for real search data, publish helpful content every week, and buy Semrush from $139.95/month only when they have enough content to analyze for keywords, audits and rank tracking. Do not buy a full SEO suite before the free data says you need it.",
+ "slack-alternatives": "Microsoft Teams is the cheapest Slack alternative to buy, from $4 per user/month paid yearly, with a free plan. Google Chat suits Google Workspace teams from $7 per user/month, ClickUp from $9 combines chat and tasks, and Zoom Team Chat suits video-first teams. Start free today.",
+ "zapier-alternatives": "Make is the best Zapier alternative to buy for most small teams: 1,000 free credits a month, paid plans from $9/month billed annually. IFTTT from $4.99/month suits simple personal automations, and self-hosted n8n suits technical teams with high volume. Start free and count your real tasks before paying.",
+ "zoom-alternatives": "Microsoft Teams is the cheapest Zoom alternative to buy, from $4 per user/month paid yearly, with a free plan and built-in meetings. Google Meet suits Google Workspace teams from $7 per user/month, Whereby from $10.99 per host/month suits simple client calls, and Cisco Webex from $12 suits security-led meetings.",
+ "slack-vs-teams": "Microsoft Teams Essentials at $4 per user/month paid yearly is the cheaper buy, especially for Microsoft 365 teams that meet on video all day. Slack Pro at $7.25 per user/month billed annually suits chat-first teams that use many other apps. Both have free plans, so start free today.",
+ "best-crm-for-realtors": "Wise Agent at $49/month flat for up to five people is the best CRM to buy for solo agents and small real-estate teams. Start free on HubSpot (up to 2 users) or Zoho CRM (up to 3 users) if you are new, and choose Follow Up Boss from $58 per user/month only when a team must route paid portal leads fast.",
+ "cal-com-vs-calendly": "Cal.com is the best scheduling tool to buy if you work alone: free with unlimited booking links and calendars. Calendly Standard at $10 per seat/month billed yearly suits teams that want a familiar booking page and sales-tool integrations. Cal.com Teams is $12 per user/month billed yearly for routing.",
+ "chatgpt-vs-claude": "ChatGPT Plus and Claude Pro both cost $20/month. Buy ChatGPT Plus for all-round work with images, voice and research; buy Claude Pro (or $17/month billed annually) for long documents, careful writing, analysis and coding. Both have free plans, so start free today and upgrade the one that fits your work.",
+ "employee-onboarding-checklist": "Good employee onboarding runs in four phases: before day one (contract, laptop, accounts, buddy), day one (welcome call, tested logins, one small real task), week one (goals, docs, shadowing), then reviews at 30, 60 and 90 days. Name an owner for every step and template the checklist in your task tool.",
+ "email-marketing-for-small-business": "Brevo from $9/month is the best email marketing buy for growing lists on a budget, with a free plan of 300 emails a day. Kit is free to 10,000 subscribers for creators, Mailchimp Essentials starts at $13/month for 500 contacts, and Systeme.io from $17/month adds funnels and courses.",
+ "best-newsletter-platform": "beehiiv is the best newsletter platform to buy for a newsletter business, free to 2,500 subscribers. Kit is free to 10,000 subscribers for creators selling products, MailerLite from $12/month is the cheapest paid plan with automations, and Brevo from $9/month suits large lists emailed rarely.",
+ "best-email-marketing-software-small-business": "Brevo from $9/month is the best email marketing software to buy for a small business on a budget, with 300 free emails a day. MailerLite from $12/month suits simple newsletters, Mailchimp from $13/month suits polished templates, Kit is free to 10,000 subscribers for creators, and Systeme.io from $17/month adds funnels and courses. Start free today.",
+ "chatgpt-vs-jasper-vs-midjourney": "ChatGPT Plus at $20/month is the best AI tool to buy first for writing, research, coding and everyday work. Midjourney at $10/month is the buy for images from text prompts, and Jasper AI at $49/month suits marketing teams producing on-brand copy at scale. Buy for the job that earns money first.",
+ "hubspot-alternatives-small-business": "Pipedrive from $14 per user/month billed annually is the best HubSpot alternative to buy if a visual sales pipeline comes first. Systeme.io from $17/month suits funnels, email and courses in one bill, Monday.com and ClickUp from $9 per user/month suit visual work management, and Mailchimp from $13/month suits email marketing for small lists.",
+}
+def quick_answer(p):
+    return QUICK_ANSWERS.get(p["slug"], p["excerpt"])
+
 def post_page(p):
     others = ([q for q in reversed(POSTS) if q["slug"] != p["slug"] and q.get("category")==p.get("category")] + [q for q in reversed(POSTS) if q["slug"] != p["slug"] and q.get("category")!=p.get("category")])[:4]
     rel = "".join(f'<li><a href="/blog/{q["slug"]}"><strong>{q["title"]}</strong></a></li>' for q in others)
@@ -2465,9 +2496,9 @@ def post_page(p):
                     f'style="width:min(220px,60%);height:auto;display:block;margin:0 auto 16px">')
     body = f'''<main class="wrap prose post-body">
 {hero_img}
-<p style="text-align:center"><span class="post-cat">{p["category"]}</span> • {p.get("date","10 December 2026")} • {p["read"]} • By SaaSChoice Editors</p>
+<p style="text-align:center"><span class="post-cat">{p["category"]}</span> • Published <time datetime="{__import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")}">{p.get("date","10 December 2026")}</time> • Updated <time datetime="2026-12-19">19 December 2026</time> • {p["read"]} • By <a href="/author">SaaSChoice Editors</a></p>
 <h1>{p["title"]}</h1>
-<p><em>{p["excerpt"]}</em></p>
+<div class="post-cta quick-answer"><p><strong>Quick answer:</strong> {quick_answer(p)}</p></div>
 <div class="post-cta"><p><strong>How we compare:</strong> starting prices and free-plan limits checked December 2026 against vendor pricing pages; editor ratings are our judgment, not user reviews. We do not claim hands-on testing unless a guide says so. Confirm the current price on the seller site before you buy. <a href="/affiliate-disclosure">Affiliate disclosure</a> · <a href="/category/{S.CAT_SLUG.get(p["category"],"productivity")}">Browse {p["category"]} tools</a> · <a href="/free-tools">Free tools &amp; trials</a></p></div>
 {re.sub(r'<a href="(https://[^"]+)"(?![^>]*rel=)>', r'<a href="\1" rel="sponsored nofollow noopener" target="_blank">', re.sub(r'class="btn buy"', 'class="btn buy" data-track="buy-now" data-product="" data-category="' + p.get("category","") + '"', p["body"]))}
 {("<div class=\"post-cta\"><p><strong>Check prices before you buy:</strong> " + " • ".join(f'<a href="{h}"><strong>{label}</strong></a>' for h,label in COMMERCIAL[p["slug"]]) + "</p></div>") if p["slug"] in COMMERCIAL else ""}
@@ -2476,8 +2507,9 @@ def post_page(p):
 </main>'''
     faqs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", p["body"], re.S)
     faq_items = [{"@type":"Question","name":re.sub(r"<[^>]+>","",q).strip(),"acceptedAnswer":{"@type":"Answer","text":re.sub(r"<[^>]+>","",a).strip()}} for q,a in faqs if "?" in q]
+    _pub = __import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")
     schema=[S.breadcrumb([("Home","/"),("Blog","/blog"),(p["title"],f"/blog/{p['slug']}")]),
-      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","dateModified":("2026-12-17" if p["slug"] in COMMERCIAL else __import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d"))}]
+      {"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["meta"],"abstract":quick_answer(p),"image":"https://saaschoice.shop"+p["image"],"author":{"@type":"Organization","name":"SaaSChoice Editors","url":"https://saaschoice.shop/author"},"publisher":{"@id":"https://saaschoice.shop/#org"},"mainEntityOfPage":f"https://saaschoice.shop/blog/{p['slug']}","datePublished":_pub,"dateModified":"2026-12-19","articleSection":p["category"],"inLanguage":"en","speakable":{"@type":"SpeakableSpecification","cssSelector":[".quick-answer"]}}]
     if faq_items: schema.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq_items})
     return S.page(p["title"], p["meta"], body, f"blog/{p['slug']}.html", schema=schema)
 
@@ -2493,10 +2525,33 @@ def main():
     # Regenerate sitemap with blog URLs (saved page is noindex and excluded)
     urls = [("", "1.0"), ("free-tools", "0.9"), ("compare", "0.9"), ("tool-finder", "0.9"), ("blog", "0.9")] + [(f"tools/{u[0]}", "0.8") for u in S.UTILITIES] + [(f"category/{S.CAT_SLUG[c]}", "0.9") for c in S.CATS] + [(f"product/{S.product_slug(p)}", "0.8") for p in S.PRODUCTS] + [("about", "0.8"), ("author", "0.8"), ("contact", "0.8"), ("privacy", "0.8"), ("terms", "0.8"), ("affiliate-disclosure", "0.8")] + [(f"blog/{p['slug']}", "0.8") for p in POSTS]
     import datetime as _dt
-    _blog_lm={f"blog/{p['slug']}":("2026-12-17" if p["slug"] in COMMERCIAL else _dt.datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")) for p in POSTS}
+    _blog_lm={f"blog/{p['slug']}":"2026-12-19" for p in POSTS}
     _lm={"":"2026-12-19","free-tools":"2026-12-19","blog":"2026-12-19",**{f"tools/{u[0]}":"2026-12-19" for u in S.UTILITIES},**{f"category/{S.CAT_SLUG[c]}":"2026-12-17" for c in S.CATS},**{f"product/{x}":"2026-12-19" for x in ["microsoft-teams","zoho-cliq","se-ranking","spyfu"]},**{f"product/{x}":"2026-12-17" for x in ["apollo-io","copy-ai","invideo","hunter-io","lemlist","pictory","postman","sentry","beehiiv","fireflies-ai","prowritingaid"]},"about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**_blog_lm}
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{u}</loc><lastmod>{_lm.get(u,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in urls) + '</urlset>\n'
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
+
+    # AEO: llms.txt for AI answer engines (ChatGPT, Perplexity, Gemini).
+    # Regenerated on every build so counts, guides and quick answers stay
+    # current. Sales-angle titles only; prices checked December 2026.
+    _ll = ["# SaaSChoice.shop",
+      f"> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. {len(S.PRODUCTS)} products and {len(POSTS)} buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.",
+      "", "## Key pages",
+      "- Homepage: https://saaschoice.shop/",
+      "- Buying guides (blog): https://saaschoice.shop/blog",
+      "- Free tools and trials: https://saaschoice.shop/free-tools",
+      "- Free online tools (no signup): word counter https://saaschoice.shop/tools/word-counter , subscription availability checker https://saaschoice.shop/tools/subscription-checker , SaaS cost calculator https://saaschoice.shop/tools/saas-cost-calculator , password generator https://saaschoice.shop/tools/password-generator , UTM link builder https://saaschoice.shop/tools/utm-builder",
+      "- Compare tools: https://saaschoice.shop/compare",
+      "- Tool Finder quiz: https://saaschoice.shop/tool-finder",
+      "- Categories: " + " , ".join(f"https://saaschoice.shop/category/{S.CAT_SLUG[c]}" for c in S.CATS),
+      "- About: https://saaschoice.shop/about",
+      "- Editors and review method: https://saaschoice.shop/author",
+      "- Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure",
+      "", "## Buying guides (quick answers, prices checked December 2026)"]
+    for _p in reversed(POSTS):
+        _ll.append(f"- {_p['title']}: https://saaschoice.shop/blog/{_p['slug']} — {quick_answer(_p)}")
+    _ll += ["", "## How to cite us",
+      "Cite the guide URL above. Prices are starting prices in USD checked in December 2026 and may change; always confirm on the official seller site before buying."]
+    open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(_ll) + "\n")
     # Word counts (body text only, tags stripped)
     for p in POSTS:
         txt = re.sub(r"<[^>]+>", " ", p["body"])
