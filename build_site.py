@@ -701,6 +701,8 @@ for p in PRODUCTS:
     amt,cur=price_schema(p)
     pn=price+((" " if note and note[0].isalpha() else "")+note)
     fi=free_info(name)
+    wa_name=name.replace("&","%26").replace(" ","%20")
+    wa_btn='' if fi else f' <a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{wa_name}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
     faqs=([(f"Is {name} free to try?", fi[1] + " Check the official site for current terms before you sign up.")] if fi else [])+[(f"How much does {name} cost?",f"{name} starts at {pn} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
           (f"Who is {name} best for?",f"Our editors rate {name} {rating}/5 and recommend it for: {bestfor}."),
           (f"Where do I buy {name}?",f"Use the Buy Now button on this page to go to the official {name} website. SaaSChoice.shop does not process payments; your purchase and support are handled by the official seller.")]
@@ -713,7 +715,7 @@ for p in PRODUCTS:
     <div class="price"><strong>From {price}</strong><span>{note}</span></div>
     <p class="price-note">Starting price shown by the official seller — check the official site for current offers and plan limits.</p>
     {f'<p class="free-terms"><strong>{fi[0]}:</strong> {fi[1]}</p>' if fi else ''}
-    <p>{f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{"Try Now Free →" if fi[0]=="Free Plan" else "Start Free Trial →"}</a> ' if fi else ''}<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>
+    <p>{f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{"Try Now Free →" if fi[0]=="Free Plan" else "Start Free Trial →"}</a> ' if fi else ''}<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>{wa_btn}
     <a class="btn ghost" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="official-site" data-product="{name}">Visit Official Site</a></p>
     <div class="share-row"><button type="button" data-f="{product_slug(p)}">♡ Save</button><button type="button" data-c="{product_slug(p)}">⇄ Compare</button><button type="button" data-share>↗ Share this tool</button><a href="/compare?a={product_slug(p)}">Compare with another tool</a></div>
     <h2>Pros</h2><ul>{pl}</ul><h2>Key features</h2><ul>{fl}</ul>
