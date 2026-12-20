@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 131 products and 41 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 131 products and 42 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best AI Writing Tools for Small Business: 8 Picks From Free: https://saaschoice.shop/blog/best-ai-writing-tools-small-business — ChatGPT Plus at $20 a month is the best AI writing tool to buy for most small businesses, covering emails, posts and product copy. Claude Pro is $17 a month billed yearly for long pages, Grammarly Pro is $12 a member billed yearly for editing, and QuillBot Premium is $8.33 billed annually for rewriting — start free today.
 - Best Jira Alternatives 2026: 8 Picks From Free: https://saaschoice.shop/blog/jira-alternatives — Linear at $10 per user a month billed yearly is the best Jira alternative to buy for product teams. Shortcut is free for up to 10 users, ClickUp is $9 and Trello is $5 — start free today.
 - Best CRM Under $20 Per User: 8 Picks From Free: https://saaschoice.shop/blog/best-crm-under-20-per-user — The best CRM under $20 per user in 2026 is HubSpot, free for up to 2 users. Zoho Bigin is $7 per user, Freshsales $9 and Pipedrive $14 — start free today.
 - Best CRM for Freelancers: 8 Picks From Free: https://saaschoice.shop/blog/best-crm-for-freelancers — The best CRM for freelancers in 2026 starts free: HubSpot free for 2 users, Zoho Bigin from $7, Freshsales $9 and Less Annoying CRM $15 flat.
