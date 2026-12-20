@@ -723,7 +723,7 @@ for p in PRODUCTS:
     schema=[breadcrumb([("Home","/"),(cat,f"/category/{CAT_SLUG[cat]}"),(name,f"/product/{product_slug(p)}")]),
       {"@context":"https://schema.org","@type":"SoftwareApplication","name":name,"description":desc,"applicationCategory":cat,"operatingSystem":"Web","image":"https://saaschoice.shop"+img,"url":f"https://saaschoice.shop/product/{product_slug(p)}","offers":{"@type":"Offer","price":amt,"priceCurrency":cur,"url":url,"description":f"Starting price {pn}; confirm current price on the official seller site."}},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]
-    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",f"{name} from {pn} — editor rating {rating}/5, pros, features, FAQs and alternatives. Buy from the official seller.",body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
+    open(os.path.join(OUT,"product",product_slug(p)+".html"),"w").write(page(f"{name}: Price & Alternatives",(lambda m: m if len(m)<=160 else m[:157].rsplit(" ",1)[0]+"…")(f"{name} from {pn} — rating {rating}/5, pros, features and alternatives. Buy from the official seller."),body,f"product/{product_slug(p)}.html",schema=schema,product_slug_attr=product_slug(p)))
 
 
 # --- free online utilities (2026-12-19): word counter, subscription checker, etc. ---
