@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 105 products and 39 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 106 products and 41 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,8 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Jira Alternatives 2026: 8 Picks From Free: https://saaschoice.shop/blog/jira-alternatives — Linear at $10 per user a month billed yearly is the best Jira alternative to buy for product teams. Shortcut is free for up to 10 users, ClickUp is $9 and Trello is $5 — start free today.
+- Best CRM Under $20 Per User: 8 Picks From Free: https://saaschoice.shop/blog/best-crm-under-20-per-user — The best CRM under $20 per user in 2026 is HubSpot, free for up to 2 users. Zoho Bigin is $7 per user, Freshsales $9 and Pipedrive $14 — start free today.
 - Best CRM for Freelancers: 8 Picks From Free: https://saaschoice.shop/blog/best-crm-for-freelancers — The best CRM for freelancers in 2026 starts free: HubSpot free for 2 users, Zoho Bigin from $7, Freshsales $9 and Less Annoying CRM $15 flat.
 - Best Email Marketing Software: 8 Picks From $9: https://saaschoice.shop/blog/best-email-marketing-software-small-business — Brevo from $9/month is the best email marketing software to buy for a small business on a budget, with 300 free emails a day. MailerLite from $12/month suits simple newsletters, Mailchimp from $13/month suits polished templates, Kit is free to 10,000 subscribers for creators, and Systeme.io from $17/month adds funnels and courses. Start free today.
 - Best Team Chat Tools to Buy in 2026: https://saaschoice.shop/blog/best-team-chat-tools-small-business — The best team chat tools to buy in 2026 start free: Zoho Cliq from $1.80, Pumble $2.49, Microsoft Teams $4 and Slack $7.25 per user a month billed yearly.

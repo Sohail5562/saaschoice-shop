@@ -120,6 +120,7 @@ PRODUCTS = [
  ('Microsoft Teams','Productivity','$4','/user/month Essentials billed yearly; free plan','https://www.microsoft.com/en-us/microsoft-teams/group-chat-software','microsoft.com','MT','#5059c9','Team Chat','Team chat and meetings in one app, with channels, calls and Microsoft 365 file sharing for small businesses.','Chat, channels & meetings|Meetings up to 300 people on Essentials|Microsoft 365 integration|Free plan to start','/images/microsoft-teams.svg'),
  ('Zoho Cliq','Productivity','$1.80','/user/month Professional billed yearly; free plan','https://www.zoho.com/cliq/','zoho.com','ZC','#e42527','Budget Chat','Low-cost team chat with channels, calls, tasks and Zoho app integrations, plus a flat price for up to 25 users.','Cheapest paid seat at $1.80|Standard $16.20 flat up to 25 users|Channels, calls & tasks|Free plan included','/images/zoho-cliq.svg'),
  ('SpyFu','Marketing & SEO','$39','/month Basic; $29 billed yearly','https://www.spyfu.com/','spyfu.com','Spy','#b45309','Competitor Research','See which keywords competitors rank for and bid on, with years of ad history, so a small business can copy what already works in its market.','Competitor keyword research|Google Ads history|Rank tracking included|Limited free searches','/images/spyfu.svg'),
+ ('Shortcut','Developer Tools','$8.50','/user/month Team billed yearly; free plan','https://www.shortcut.com/','shortcut.com','Sc','#2e6ff2','Issue Tracking','Project management built for software teams — stories, epics, iterations and roadmaps without heavy setup, free for up to 10 users.','Stories, epics & iterations|Free for up to 10 users|GitHub, Slack & Figma integrations|Roadmaps & reports','/images/shortcut.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -163,6 +164,7 @@ EDITOR = {
  "Miro": (4.6, "Workshops & planning", "Huge template library|Great for remote workshops|Free plan for 3 boards"),
  "Google Workspace": (4.8, "Small team email & docs", "Gmail on your own domain|Docs and Drive everyone knows|Fair $7 starting price"),
  "Pipedrive": (4.6, "Sales teams & pipelines", "Visual pipeline anyone understands|Strong activity reminders|Fair entry price"),
+ "Shortcut": (4.6, "Small software teams", "Free for up to 10 users|Stories and iterations|Simple setup, GitHub links"),
  "Linear": (4.7, "Product & engineering teams", "Very fast to use|Clean cycles and roadmaps|Great GitHub integration"),
  "Vercel": (4.7, "Deploying web apps", "Preview every change|Fast global hosting|Simple Git workflow"),
  "Make": (4.6, "Visual automation on a budget", "Much cheaper per run than Zapier|Visual scenario builder|Generous free plan"),
@@ -273,6 +275,7 @@ FREE = {
  "Miro": ("Free Plan","Free plan with 3 editable boards and unlimited team members."),
  "Google Workspace": ("Free Trial","14-day free trial; card required and billing starts unless you cancel."),
  "Pipedrive": ("Free Trial","14-day free trial, no credit card required."),
+ "Shortcut": ("Free Plan","Free plan for up to 10 users, 1 team and 1 workflow, with 5 GB storage."),
  "Linear": ("Free Plan","Free plan with unlimited members, 2 teams and 250 issues."),
  "Vercel": ("Free Plan","Free Hobby plan for personal, non-commercial projects; commercial use needs Pro."),
  "Make": ("Free Plan","Free plan with 1,000 credits a month."),
