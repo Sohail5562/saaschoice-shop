@@ -451,7 +451,7 @@ def card(p, show_terms=True, compact=False):
     free_terms = f'<p class="free-terms">{fi[1]}</p>' if fi and show_terms else ""
     try_label = "Try Now Free →" if fi and fi[0]=="Free Plan" else "Start Free Trial →"
     primary = (f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{try_label}</a>' if fi else f'<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>')
-    wa_card = "" if fi else f'<a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{name.replace("&","%26").replace(" ","%20")}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
+    wa_card = f'<a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{name.replace("&","%26").replace(" ","%20")}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
     return f'''<article class="card" data-cat="{cat}">
       <div class="product-img"><img src="{img}" alt="{name} logo" width="112" height="112" loading="lazy" decoding="async">{free_badge}</div>
       <h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p>
@@ -704,7 +704,7 @@ for p in PRODUCTS:
     pn=price+((" " if note and note[0].isalpha() else "")+note)
     fi=free_info(name)
     wa_name=name.replace("&","%26").replace(" ","%20")
-    wa_btn='' if fi else f' <a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{wa_name}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
+    wa_btn=f' <a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{wa_name}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
     faqs=([(f"Is {name} free to try?", fi[1] + " Check the official site for current terms before you sign up.")] if fi else [])+[(f"How much does {name} cost?",f"{name} starts at {pn} on the official site at the time of writing. Always confirm the current price and plan limits before buying."),
           (f"Who is {name} best for?",f"Our editors rate {name} {rating}/5 and recommend it for: {bestfor}."),
           (f"Where do I buy {name}?",f"Use the Buy Now button on this page to go to the official {name} website. SaaSChoice.shop does not process payments; your purchase and support are handled by the official seller.")]
