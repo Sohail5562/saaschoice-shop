@@ -2496,9 +2496,9 @@ def post_page(p):
             _m = re.search(r'viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"', _f.read(600))
             if _m:
                 _vb = (float(_m.group(1)), float(_m.group(2)))
-    except OSError:
+    except (OSError, UnicodeDecodeError):
         pass
-    if _vb and _vb[0] >= _vb[1] * 1.5:
+    if p["image"].endswith((".webp",".png",".jpg",".jpeg")) or (_vb and _vb[0] >= _vb[1] * 1.5):
         hero_img = (f'<img class="post-featured-img" src="{p["image"]}" alt="{p["title"]} featured image" '
                     f'width="1200" height="600" fetchpriority="high" decoding="async" '
                     f'style="width:100%;height:auto;display:block;margin:0 auto 20px;border-radius:14px">')

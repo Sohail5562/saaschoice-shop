@@ -41,3 +41,9 @@ Maqsad: Google AI Overview, ChatGPT, Perplexity aur dusre AI jawabon me hamari g
 - llms.txt har build par auto-update hota hai (build_blog.py) — nayi guide ka quick answer us me khud shamil ho jata hai.
 - robots.txt me AI bots allowed hain (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended waghera) — in ko block kabhi nahi karna.
 - Jhooti baat nahi: editor rating judgment hai, user reviews nahi; hands-on testing ka claim sirf jab asal test kiya ho.
+
+## Writing quality + picture (user correction 2026-12-21)
+- Writing quality lazmi behtar: natural human US English, chhote saaf jumle, grammar/spelling proofread publish se pehle, AI filler phrases nahi ("in today's fast-paced world", "delve", "unlock the power"), har tool ke liye asal misal/use-case, price math wazeh, ek hi baat repeat nahi.
+- Featured picture advanced presentation-style: colorful background, related illustration/dashboard, bara parhne wala title text, price/free hook, SaaSChoice badge. Simple list-wali plain SVG picture nahi chalegi. Picture har article ki alag, topic se related, 1200x600 full-width.
+- Publish se pehle picture aur writing dono check karo; user ko design pass karwana ho to pehle dikhao.
+- User 2026-12-21: picture isi advanced style ki ho lekin har article ke liye TOTAL DIFFERENT image banao — same template/design repeat nahi, topic ke hisab se alag scene, rang aur layout.
