@@ -103,6 +103,11 @@
    "destination": "/tools/:slug",
    "permanent": true,
    "source": "/tools/:slug.html"
+  },
+  {
+   "destination": "/cookie-policy",
+   "permanent": true,
+   "source": "/cookie-policy.html"
   }
  ],
  "rewrites": [
@@ -169,6 +174,10 @@
   {
    "destination": "/tools/:slug.html",
    "source": "/tools/:slug"
+  },
+  {
+   "destination": "/cookie-policy.html",
+   "source": "/cookie-policy"
   }
  ],
  "headers": [
