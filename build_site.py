@@ -451,6 +451,7 @@ def card(p, show_terms=True, compact=False):
     free_terms = f'<p class="free-terms">{fi[1]}</p>' if fi and show_terms else ""
     try_label = "Try Now Free →" if fi and fi[0]=="Free Plan" else "Start Free Trial →"
     primary = (f'<a class="btn buy try" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="try-now" data-product="{name}">{try_label}</a>' if fi else f'<a class="btn buy" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="buy-now" data-product="{name}">Buy Now →</a>')
+    wa_card = "" if fi else f'<a class="btn buy" style="background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.35)" href="https://wa.me/923266419642?text=Hi%2C%20I%20want%20to%20buy%20{name.replace("&","%26").replace(" ","%20")}%20from%20SaaSChoice.shop" target="_blank" rel="noopener" data-track="whatsapp-click" data-product="{name}">Chat on WhatsApp →</a>'
     return f'''<article class="card" data-cat="{cat}">
       <div class="product-img"><img src="{img}" alt="{name} logo" width="112" height="112" loading="lazy" decoding="async">{free_badge}</div>
       <h3><a href="/product/{product_slug(p)}">{name}</a></h3><p class="cat">{cat}</p>
@@ -462,6 +463,7 @@ def card(p, show_terms=True, compact=False):
       <div class="price"><strong>From {price}</strong><span>{note}</span></div>
       {free_terms}
       {primary}
+      {wa_card}
       <div class=ca><button data-f={product_slug(p)}>♡</button><button data-c={product_slug(p)}>⇄</button></div>
       <a class="btn ghost" href="/product/{product_slug(p)}">View Details</a>
       {"" if fi else f'<a class="btn ghost" href="{url}" target="_blank" rel="sponsored nofollow noopener" data-track="official-site" data-product="{name}">Visit Official Site</a>'}
