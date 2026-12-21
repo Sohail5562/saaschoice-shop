@@ -2506,6 +2506,8 @@ def post_page(p):
         hero_img = (f'<img class="post-featured-logo" src="{p["image"]}" alt="{p["title"]} featured image" '
                     f'width="220" height="220" fetchpriority="high" decoding="async" '
                     f'style="width:min(220px,60%);height:auto;display:block;margin:0 auto 16px">')
+    _cat_products = sorted([x for x in S.PRODUCTS if x[1] == p["category"]], key=lambda x: 0 if not S.free_info(x[0]) else 1)[:6]
+    shop_tools = ("<div class=\"related\"><h2>Shop " + p["category"] + " tools to buy</h2><ul>" + "".join(f'<li><a href="/product/{S.product_slug(x)}"><strong>{x[0]} — from {x[2]}</strong></a></li>' for x in _cat_products) + "</ul></div>") if _cat_products else ""
     body = f'''<main class="wrap prose post-body">
 {hero_img}
 <p style="text-align:center"><span class="post-cat">{p["category"]}</span> • Published <time datetime="{__import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")}">{p.get("date","10 December 2026")}</time> • Updated <time datetime="{__import__("datetime").datetime.strptime(p.get("updated","19 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")}">{p.get("updated","19 December 2026")}</time> • {p["read"]} • By <a href="/author">SaaSChoice Editors</a></p>
@@ -2515,6 +2517,7 @@ def post_page(p):
 {re.sub(r'<a href="(https://[^"]+)"(?![^>]*rel=)>', r'<a href="\1" rel="sponsored nofollow noopener" target="_blank">', re.sub(r'class="btn buy"', 'class="btn buy" data-track="buy-now" data-product="" data-category="' + p.get("category","") + '"', p["body"]))}
 {("<div class=\"post-cta\"><p><strong>Check prices before you buy:</strong> " + " • ".join(f'<a href="{h}"><strong>{label}</strong></a>' for h,label in COMMERCIAL[p["slug"]]) + "</p></div>") if p["slug"] in COMMERCIAL else ""}
 <div class="share-row"><button type="button" data-share>↗ Share this guide</button><a href="/tool-finder">Find a tool for your budget</a><a href="/compare">Compare tools ⇄</a><a href="/free-tools">Free tools &amp; trials</a></div>
+{shop_tools}
 <div class="related"><h2>Related posts</h2><ul>{rel}</ul><p><a href="/blog"><strong>← Back to the blog</strong></a></p></div>
 </main>'''
     faqs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", p["body"], re.S)
