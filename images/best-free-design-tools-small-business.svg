@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset=".55" stop-color="#c2410c"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#bg)"/>
+<circle cx="105" cy="80" r="150" fill="#ffffff" opacity=".14"/><circle cx="1120" cy="540" r="190" fill="#7c2d12" opacity=".35"/>
+<g transform="rotate(-6 880 300)"><rect x="700" y="90" width="360" height="420" rx="26" fill="#ffffff"/>
+<rect x="735" y="125" width="290" height="150" rx="16" fill="#00c4cc"/><circle cx="810" cy="190" r="34" fill="#fde68a"/><path d="M735 275 L845 195 L925 255 L985 215 L1025 245 L1025 275 Z" fill="#0f766e"/>
+<rect x="735" y="300" width="210" height="26" rx="13" fill="#101828"/><rect x="735" y="342" width="290" height="16" rx="8" fill="#d0d5dd"/><rect x="735" y="368" width="250" height="16" rx="8" fill="#d0d5dd"/>
+<rect x="735" y="408" width="150" height="52" rx="26" fill="#f97316"/><text x="810" y="442" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">START FREE</text></g>
+<g transform="rotate(9 640 470)"><rect x="520" y="380" width="240" height="170" rx="20" fill="#1e1b4b"/><text x="640" y="450" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">LOGO</text><circle cx="640" cy="500" r="26" fill="#f59e0b"/></g>
+<rect x="70" y="70" width="205" height="46" rx="23" fill="#ffffff"/><text x="172" y="101" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#c2410c" text-anchor="middle">SaaSChoice</text>
+<text x="70" y="215" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff">Best Free Design</text>
+<text x="70" y="288" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff">Tools 2026</text>
+<text x="70" y="345" font-family="Arial,sans-serif" font-size="30" fill="#ffedd5">8 picks for small business — start at $0</text>
+<g font-family="Arial,sans-serif" font-size="26" font-weight="700">
+<rect x="70" y="395" width="270" height="58" rx="29" fill="#ffffff"/><text x="205" y="433" fill="#9a3412" text-anchor="middle">Canva · Free</text>
+<rect x="360" y="395" width="300" height="58" rx="29" fill="#101828"/><text x="510" y="433" fill="#ffffff" text-anchor="middle">Adobe Express $9.99</text></g>
+<text x="70" y="525" font-family="Arial,sans-serif" font-size="26" fill="#ffffff">VistaCreate $10 for 10 seats · Pixlr Plus $1.99</text>
+</svg>
