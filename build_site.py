@@ -162,6 +162,9 @@ PRODUCTS = [
  ('Fillout','Marketing & SEO','$15','/month Starter billed yearly; free plan','https://www.fillout.com/pricing','fillout.com','Fi','#2563eb','Form Builder','Form builder with unlimited seats and 1,000 free responses a month — Starter raises the cap to 2,000 responses for growing teams.','1,000 free responses a month|Unlimited seats, even free|Payments & scheduling forms|Starter: 2,000 responses','/images/fillout.svg'),
  ('Jotform','Marketing & SEO','$34','/month Bronze billed annually; free plan','https://www.jotform.com/pricing','jotform.com','Jo','#ff6100','Form Builder','Form builder with a huge template library for bookings, registrations and payments — free Starter covers 5 forms and 100 submissions a month.','Large template library|Payments & e-signatures|Free: 5 forms, 100 submissions/mo|Bronze: 25 forms, 1,000 submissions','/images/jotform.svg'),
  ('Google Forms','Marketing & SEO','Free','with a Google account; Workspace from $7/user/month','https://www.google.com/forms/about/','google.com','GF','#673ab7','Free Forms','Free form builder with any Google account — answers flow into Google Sheets, ideal for RSVPs, quizzes and simple surveys.','Free with a Google account|Answers saved to Google Sheets|Easy sharing & collaboration|No built-in payment checkout','/images/google-forms.svg'),
+ ('Publer','Marketing & SEO','$5','/month Professional for 1 account; free plan','https://publer.com/plans','publer.com','Pu','#7c3aed','Social Scheduling','Social media scheduler priced per account — free for 3 accounts, Professional from $5 a month with bulk scheduling and RSS automation.','Free plan: 3 accounts|Pay per account, from $5|Bulk scheduling & RSS feeds|First comments and threads','/images/publer.svg'),
+ ('Metricool','Marketing & SEO','$20','/month Starter billed yearly; free plan','https://metricool.com/pricing/','metricool.com','Me','#0ea5e9','Social Analytics','Social media scheduler and analytics tool priced by brand — free for 1 brand and 20 posts a month, Starter covers up to 5 brands.','Free: 1 brand, 20 posts/month|Starter: up to 5 brands|Analytics & competitor tracking|Link-in-bio pages included','/images/metricool.svg'),
+ ('Later','Marketing & SEO','$18.75','/month Starter billed yearly; 14-day trial','https://later.com/pricing/','later.com','La','#db2777','Visual Scheduling','Visual social media scheduler for Instagram and TikTok creators — drag-and-drop calendar, Link in Bio page and best-time suggestions.','Visual drag-and-drop calendar|Link in Bio on every plan|Starter: 1 social set, 30 posts/profile|14-day free trial','/images/later.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -314,6 +317,9 @@ EDITOR = {
  'Fillout': (4.6, 'Teams and client intake forms', '1,000 free responses monthly|Unlimited seats|Payments included'),
  'Jotform': (4.6, 'Registrations, bookings and payments', 'Huge template library|Payment options built in|Clear free limits'),
  'Google Forms': (4.5, 'Simple surveys and internal forms', 'Completely free|Easy sharing|Sheets connection'),
+ 'Publer': (4.5, 'Solo creators posting to many networks cheaply', 'Lowest paid step here|Free plan for 3 accounts|Bulk scheduling included'),
+ 'Metricool': (4.6, 'Freelancers reporting on a few client brands', '5 brands on Starter|Strong analytics for the price|Real free plan'),
+ 'Later': (4.5, 'Instagram and TikTok creators who plan visually', 'Visual calendar|Link in Bio included|Clear per-set pricing'),
 }
 
 # Free plan / free trial terms, checked December 2026 against vendor pricing pages and
@@ -435,6 +441,9 @@ FREE = {
  'Fillout': ('Free Plan', 'Free plan with 1,000 responses a month, unlimited forms and unlimited seats. Starter is $15/month billed yearly for 2,000 responses.'),
  'Jotform': ('Free Plan', 'Starter is free for 5 forms and 100 submissions a month. Bronze is $34/month billed annually for 25 forms and 1,000 submissions.'),
  'Google Forms': ('Free Plan', 'Free with a personal Google account, answers saved to Google Sheets. Google Workspace Starter is $7/user/month on a one-year commitment and adds business email and admin controls.'),
+ 'Publer': ('Free Plan', 'Free plan covers 3 social accounts (not X) with 10 scheduled posts per account at a time. Professional starts at $5/month for 1 account, $4 billed yearly.'),
+ 'Metricool': ('Free Plan', 'Free plan covers 1 brand and 20 scheduled posts a month with 30 days of analytics. Starter is $20/month billed yearly ($25 monthly) for up to 5 brands.'),
+ 'Later': ('Free Trial', '14-day free trial on every plan; no free plan listed. Starter is $18.75/month billed yearly ($25 monthly) for 1 social set and 30 posts per profile.'),
 }
 def free_info(name):
     return FREE.get(name)
