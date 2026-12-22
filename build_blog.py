@@ -3,7 +3,7 @@
 This imports build_site.py (which regenerates the main site), then writes
 blog.html and blog/<slug>.html for every post in POSTS, and regenerates
 sitemap.xml to include all blog URLs. See BLOG-README.md to add a post.
-Systeme.io links use the active affiliate link; other Buy Now links go to the official seller site until programmes approve us."""
+LINK RULE (user 2026-12-22): blog Buy/Try/tool links open the SaaSChoice product page first; the product page Buy button then goes to the official seller/affiliate link. Direct affiliate links in articles are rewritten to the product page so readers stay on SaaSChoice first."""
 import os, re
 OUT = os.path.dirname(os.path.abspath(__file__))
 import build_site as S
@@ -2490,6 +2490,84 @@ QUICK_ANSWERS = {
  "chatgpt-vs-jasper-vs-midjourney": "ChatGPT Plus at $20/month is the best AI tool to buy first for writing, research, coding and everyday work. Midjourney at $10/month is the buy for images from text prompts, and Jasper AI at $49/month suits marketing teams producing on-brand copy at scale. Buy for the job that earns money first.",
  "hubspot-alternatives-small-business": "Pipedrive from $14 per user/month billed annually is the best HubSpot alternative to buy if a visual sales pipeline comes first. Systeme.io from $17/month suits funnels, email and courses in one bill, Monday.com and ClickUp from $9 per user/month suit visual work management, and Mailchimp from $13/month suits email marketing for small lists.",
 }
+
+# LINK RULE (user order 2026-12-22): blog article tool/Buy/Try links must
+# open the SaaSChoice product page first (traffic stays on our site); the
+# product page's final Buy button goes to the official seller / affiliate
+# link (Systeme.io, ClickFunnels, Tally affiliate routes live there).
+# Tools not listed on the site link to the relevant SaaSChoice category.
+# Exceptions that stay external: free official reference tools with no
+# product page (Search Console, Analytics, Bing Webmaster, PageSpeed),
+# social profile links and WhatsApp buttons (generated outside the body).
+_KEEP_EXTERNAL = {"search.google.com", "analytics.google.com",
+                  "www.bing.com", "pagespeed.web.dev", "wa.me"}
+_CATEGORY_FALLBACK = {
+    "neilpatel.com": "marketing-seo", "screamingfrog.co.uk": "marketing-seo",
+    "mangools.com": "marketing-seo", "serpstat.com": "marketing-seo",
+    "capsulecrm.com": "business-crm", "wiseagent.com": "business-crm",
+    "followupboss.com": "business-crm", "waveapps.com": "business-crm",
+    "webex.com": "productivity", "whereby.com": "productivity",
+    "riverside.fm": "productivity", "fathom.video": "productivity",
+    "tactiq.io": "productivity", "notta.ai": "productivity",
+    "tldv.io": "productivity", "sembly.ai": "productivity",
+    "pumble.com": "productivity", "chanty.com": "productivity",
+    "flock.com": "productivity", "zulip.com": "productivity",
+    "setmore.com": "productivity", "tidycal.com": "productivity",
+    "bardeen.ai": "developer-tools", "integrately.com": "developer-tools",
+    "kittl.com": "design", "visme.co": "design",
+    "pixlr.com": "design", "photopea.com": "design",
+}
+def _domain(url):
+    m = re.match(r"https?://([^/]+)", url)
+    d = m.group(1).lower() if m else ""
+    return d[4:] if d.startswith("www.") else d
+_PRODUCT_BY_DOMAIN = {}
+for _p in S.PRODUCTS:
+    _PRODUCT_BY_DOMAIN.setdefault(_domain(_p[4]), []).append(_p)
+def _internal_target(url):
+    d = _domain(url)
+    if d in _KEEP_EXTERNAL or "saaschoice.shop" in d:
+        return None
+    if d == "tally.so":  # product URL is the referral domain
+        return "/product/tally"
+    if d == "zoho.com" and "/bigin" in url:
+        return "/product/zoho-crm"
+    cands = _PRODUCT_BY_DOMAIN.get(d)
+    if cands:
+        if len(cands) == 1:
+            return "/product/" + S.product_slug(cands[0])
+        # Same-domain products (Adobe, Microsoft, Zoho): match by path.
+        for _p in cands:
+            path = re.sub(r"https?://[^/]+", "", _p[4]).rstrip("/")
+            if path and path in url:
+                return "/product/" + S.product_slug(_p)
+        for key, slug in (("express", "adobe-express"),
+                          ("creativecloud", "adobe-creative-cloud"),
+                          ("microsoft-teams", "microsoft-teams"),
+                          ("microsoft-365", "microsoft-365"),
+                          ("/crm", "zoho-crm"), ("/cliq", "zoho-cliq")):
+            if key in url:
+                return "/product/" + slug
+        return "/product/" + S.product_slug(cands[0])
+    if d in _CATEGORY_FALLBACK:
+        return "/category/" + _CATEGORY_FALLBACK[d]
+    return None
+def internalize_links(body):
+    def _fix(m):
+        tag, url = m.group(0), m.group(1)
+        target = _internal_target(url)
+        if not target:
+            return tag
+        tag = tag.replace('href="' + url + '"', 'href="' + target + '"')
+        tag = re.sub(r'\s+target="_blank"', "", tag)
+        tag = re.sub(r'\s+rel="sponsored nofollow noopener"', "", tag)
+        return tag
+    body = re.sub(r'<a\b[^>]*href="(https?://[^"]+)"[^>]*>', _fix, body)
+    body = body.replace(
+        "Check the current price and free plan on the official site before you buy.",
+        "See the price, free plan and Buy link on SaaSChoice before you buy.")
+    return body
+
 def quick_answer(p):
     return QUICK_ANSWERS.get(p["slug"], p["excerpt"])
 
@@ -2524,7 +2602,7 @@ def post_page(p):
 <h1>{p["title"]}</h1>
 <div class="post-cta quick-answer"><p><strong>Quick answer:</strong> {quick_answer(p)}</p></div>
 <div class="post-cta"><p><strong>How we compare:</strong> starting prices and free-plan limits checked December 2026 against vendor pricing pages; editor ratings are our judgment, not user reviews. We do not claim hands-on testing unless a guide says so. Confirm the current price on the seller site before you buy. <a href="/affiliate-disclosure">Affiliate disclosure</a> · <a href="/category/{S.CAT_SLUG.get(p["category"],"productivity")}">Browse {p["category"]} tools</a> · <a href="/free-tools">Free tools &amp; trials</a></p></div>
-{re.sub(r'<a href="(https://[^"]+)"(?![^>]*rel=)>', r'<a href="\1" rel="sponsored nofollow noopener" target="_blank">', re.sub(r'class="btn buy"', 'class="btn buy" data-track="buy-now" data-product="" data-category="' + p.get("category","") + '"', p["body"]))}
+{re.sub(r'<a href="(https://[^"]+)"(?![^>]*rel=)>', r'<a href="\1" rel="sponsored nofollow noopener" target="_blank">', re.sub(r'class="btn buy"', 'class="btn buy" data-track="buy-now" data-product="" data-category="' + p.get("category","") + '"', internalize_links(p["body"])))}
 {("<div class=\"post-cta\"><p><strong>Check prices before you buy:</strong> " + " • ".join(f'<a href="{h}"><strong>{label}</strong></a>' for h,label in COMMERCIAL[p["slug"]]) + "</p></div>") if p["slug"] in COMMERCIAL else ""}
 <div class="share-row"><button type="button" data-share>↗ Share this guide</button><a href="/tool-finder">Find a tool for your budget</a><a href="/compare">Compare tools ⇄</a><a href="/free-tools">Free tools &amp; trials</a></div>
 {shop_tools}
