@@ -165,6 +165,11 @@ PRODUCTS = [
  ('Publer','Marketing & SEO','$5','/month Professional for 1 account; free plan','https://publer.com/plans','publer.com','Pu','#7c3aed','Social Scheduling','Social media scheduler priced per account — free for 3 accounts, Professional from $5 a month with bulk scheduling and RSS automation.','Free plan: 3 accounts|Pay per account, from $5|Bulk scheduling & RSS feeds|First comments and threads','/images/publer.svg'),
  ('Metricool','Marketing & SEO','$20','/month Starter billed yearly; free plan','https://metricool.com/pricing/','metricool.com','Me','#0ea5e9','Social Analytics','Social media scheduler and analytics tool priced by brand — free for 1 brand and 20 posts a month, Starter covers up to 5 brands.','Free: 1 brand, 20 posts/month|Starter: up to 5 brands|Analytics & competitor tracking|Link-in-bio pages included','/images/metricool.svg'),
  ('Later','Marketing & SEO','$18.75','/month Starter billed yearly; 14-day trial','https://later.com/pricing/','later.com','La','#db2777','Visual Scheduling','Visual social media scheduler for Instagram and TikTok creators — drag-and-drop calendar, Link in Bio page and best-time suggestions.','Visual drag-and-drop calendar|Link in Bio on every plan|Starter: 1 social set, 30 posts/profile|14-day free trial','/images/later.svg'),
+ ('Surfshark','Productivity','$2.09','/month Starter 27-month plan ($56.43 upfront); unlimited devices','https://surfshark.com/','surfshark.com','Su','#0ea5a4','VPN','VPN with unlimited device connections — Starter from $2.09 a month on the long plan, so one account covers every phone, laptop and TV at home.','Unlimited devices|Starter $2.09/mo long plan|30-day money-back guarantee|CleanWeb ad blocker','/images/surfshark.svg'),
+ ('Proton VPN','Productivity','$3.49','/month Plus 2-year plan ($83.76 upfront); free plan','https://protonvpn.com/','protonvpn.com','Pr','#6d4aff','VPN','Privacy-first VPN with a real free plan — unlimited data on 1 device free, Plus from $3.49 a month on the 2-year plan for 10 devices.','Free plan, unlimited data|Plus $3.49/mo 2-year plan|10 devices on Plus|30-day money-back guarantee','/images/proton-vpn.svg'),
+ ('Private Internet Access','Productivity','$2.03','/month 39-month plan ($79 upfront); unlimited devices','https://www.privateinternetaccess.com/','privateinternetaccess.com','PI','#1f9d55','VPN','Low-cost VPN with unlimited devices and a flat renewal — $79 covers 39 months, then renews at $79 every 3 years.','Unlimited devices|$79 for 39 months|Renews $79 every 3 years|30-day money-back guarantee','/images/private-internet-access.svg'),
+ ('CyberGhost','Productivity','$2.19','/month 26-month plan ($56.94 upfront); 7 devices','https://www.cyberghostvpn.com/','cyberghostvpn.com','CG','#f59e0b','VPN','Beginner-friendly VPN with labelled streaming servers and a 45-day money-back guarantee on long plans, covering 7 devices.','45-day money-back guarantee|7 devices|Streaming servers labelled|$56.94 for 26 months','/images/cyberghost.svg'),
+ ('IPVanish','Productivity','$2.39','/month Essential 2-year plan ($57.36 upfront); unlimited devices','https://www.ipvanish.com/','ipvanish.com','IP','#2563eb','VPN','VPN with unlimited device connections and a simple app — Essential from $2.39 a month on the 2-year plan, renewing at $99.99 a year.','Unlimited devices|Essential $2.39/mo 2-year|30-day money-back guarantee|Simple apps for every device','/images/ipvanish.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -320,6 +325,11 @@ EDITOR = {
  'Publer': (4.5, 'Solo creators posting to many networks cheaply', 'Lowest paid step here|Free plan for 3 accounts|Bulk scheduling included'),
  'Metricool': (4.6, 'Freelancers reporting on a few client brands', '5 brands on Starter|Strong analytics for the price|Real free plan'),
  'Later': (4.5, 'Instagram and TikTok creators who plan visually', 'Visual calendar|Link in Bio included|Clear per-set pricing'),
+ 'Surfshark': (4.6, 'Families who want every device covered', 'Unlimited devices|Lowest first bill here|30-day guarantee'),
+ 'Proton VPN': (4.6, 'Starting free, then privacy-first paid plan', 'Real free plan|Clear renewal price|10 devices on Plus'),
+ 'Private Internet Access': (4.5, 'Lowest long-term cost with flat renewal', 'Flat $79 renewal|Unlimited devices|Long 39-month term'),
+ 'CyberGhost': (4.5, 'Beginners who want the longest refund window', '45-day guarantee|Easy streaming servers|Low first bill'),
+ 'IPVanish': (4.4, 'Unlimited devices with a simple app', 'Unlimited devices|Simple setup|30-day guarantee'),
 }
 
 # Free plan / free trial terms, checked December 2026 against vendor pricing pages and
@@ -444,6 +454,11 @@ FREE = {
  'Publer': ('Free Plan', 'Free plan covers 3 social accounts (not X) with 10 scheduled posts per account at a time. Professional starts at $5/month for 1 account, $4 billed yearly.'),
  'Metricool': ('Free Plan', 'Free plan covers 1 brand and 20 scheduled posts a month with 30 days of analytics. Starter is $20/month billed yearly ($25 monthly) for up to 5 brands.'),
  'Later': ('Free Trial', '14-day free trial on every plan; no free plan listed. Starter is $18.75/month billed yearly ($25 monthly) for 1 social set and 30 posts per profile.'),
+ 'Surfshark': ('Money-back', 'No free plan; 30-day money-back guarantee. Starter is $2.09/month on the 27-month plan ($56.43 upfront) with unlimited devices.'),
+ 'Proton VPN': ('Free Plan', 'Free plan with unlimited data on 1 device in a limited set of countries. Plus is $3.49/month on the 2-year plan ($83.76 upfront), renewing at $83.88 a year.'),
+ 'Private Internet Access': ('Money-back', 'No free plan; 30-day money-back guarantee. The long plan is $79 for 39 months (about $2.03/month), renewing at $79 every 3 years.'),
+ 'CyberGhost': ('Money-back', 'No free plan; 45-day money-back guarantee on long plans. The 26-month plan is $56.94 upfront (about $2.19/month) for 7 devices.'),
+ 'IPVanish': ('Money-back', 'No free plan; 30-day money-back guarantee. Essential is $2.39/month on the 2-year plan ($57.36 upfront), renewing at $99.99 a year.'),
 }
 def free_info(name):
     return FREE.get(name)
