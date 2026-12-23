@@ -171,6 +171,7 @@ PRODUCTS = [
  ('Private Internet Access','Productivity','$2.03','/month 39-month plan ($79 upfront); unlimited devices','https://www.privateinternetaccess.com/','privateinternetaccess.com','PI','#1f9d55','VPN','Low-cost VPN with unlimited devices and a flat renewal — $79 covers 39 months, then renews at $79 every 3 years.','Unlimited devices|$79 for 39 months|Renews $79 every 3 years|30-day money-back guarantee','/images/private-internet-access.svg'),
  ('CyberGhost','Productivity','$2.19','/month 26-month plan ($56.94 upfront); 7 devices','https://www.cyberghostvpn.com/','cyberghostvpn.com','CG','#f59e0b','VPN','Beginner-friendly VPN with labelled streaming servers and a 45-day money-back guarantee on long plans, covering 7 devices.','45-day money-back guarantee|7 devices|Streaming servers labelled|$56.94 for 26 months','/images/cyberghost.svg'),
  ('IPVanish','Productivity','$2.39','/month Essential 2-year plan ($57.36 upfront); unlimited devices','https://www.ipvanish.com/','ipvanish.com','IP','#2563eb','VPN','VPN with unlimited device connections and a simple app — Essential from $2.39 a month on the 2-year plan, renewing at $99.99 a year.','Unlimited devices|Essential $2.39/mo 2-year|30-day money-back guarantee|Simple apps for every device','/images/ipvanish.svg'),
+ ('Crisp','Business & CRM','Free','for 2 seats; Mini $45/workspace/month for 4 seats','https://crisp.chat/pricing/','crisp.chat','Cr','#1972f5','Live Chat','Live chat and shared inbox billed per workspace, not per agent — free for 2 seats, Mini covers 4 seats for one flat $45 a month.','Free plan for 2 seats|Flat workspace pricing, not per agent|Mini: 4 seats for $45/month|Essentials: 10 seats for $95/month','/images/crisp.svg'),
 ]
 
 # Editorial ratings — SaaSChoice editors' own judgement, labelled "Editor's rating" on every card.
@@ -332,6 +333,7 @@ EDITOR = {
  'Private Internet Access': (4.5, 'Lowest long-term cost with flat renewal', 'Flat $79 renewal|Unlimited devices|Long 39-month term'),
  'CyberGhost': (4.5, 'Beginners who want the longest refund window', '45-day guarantee|Easy streaming servers|Low first bill'),
  'IPVanish': (4.4, 'Unlimited devices with a simple app', 'Unlimited devices|Simple setup|30-day guarantee'),
+ 'Crisp': (4.5, 'Small teams wanting flat-price live chat', 'Free for 2 seats|Flat workspace price|No per-agent surprise'),
 }
 
 # Free plan / free trial terms, checked December 2026 against vendor pricing pages and
@@ -462,6 +464,7 @@ FREE = {
  'Private Internet Access': ('Money-back', 'No free plan; 30-day money-back guarantee. The long plan is $79 for 39 months (about $2.03/month), renewing at $79 every 3 years.'),
  'CyberGhost': ('Money-back', 'No free plan; 45-day money-back guarantee on long plans. The 26-month plan is $56.94 upfront (about $2.19/month) for 7 devices.'),
  'IPVanish': ('Money-back', 'No free plan; 30-day money-back guarantee. Essential is $2.39/month on the 2-year plan ($57.36 upfront), renewing at $99.99 a year.'),
+ 'Crisp': ('Free Plan', 'Free plan with a website chat widget and 2 seats. Mini is $45/workspace/month for 4 seats and Essentials is $95/workspace/month for 10 seats.'),
 }
 def free_info(name):
     return FREE.get(name)
