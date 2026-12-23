@@ -108,6 +108,11 @@
    "destination": "/cookie-policy",
    "permanent": true,
    "source": "/cookie-policy.html"
+  },
+  {
+   "destination": "/sitemap",
+   "permanent": true,
+   "source": "/sitemap.html"
   }
  ],
  "rewrites": [
@@ -178,6 +183,10 @@
   {
    "destination": "/cookie-policy.html",
    "source": "/cookie-policy"
+  },
+  {
+   "destination": "/sitemap.html",
+   "source": "/sitemap"
   }
  ],
  "headers": [
@@ -320,5 +329,6 @@
     }
    ]
   }
- ]
+ ],
+ "trailingSlash": false
 }

@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /saved
+Disallow: /compare
 Disallow: /compare?*
 
 User-agent: GPTBot

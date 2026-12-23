@@ -551,7 +551,7 @@ def footer():
     <p>We compare SaaS and AI tools on price and features, then link you straight to the seller.</p></div>
     <div><h4>Shop</h4><a href="/category/ai-tools">AI Tools</a><a href="/category/productivity">Productivity</a><a href="/category/marketing-seo">Marketing &amp; SEO</a><a href="/category/design">Design</a><a href="/category/business-crm">Business &amp; CRM</a><a href="/category/developer-tools">Developer Tools</a><a href="/free-tools">Free Tools &amp; Trials</a><a href="/compare">Compare Tools</a><a href="/tool-finder">Tool Finder Quiz</a><a href="/saved">Saved Tools ♥</a><a href="/#featured">Featured</a><a href="/#popular">Popular</a><a href="/#products">All Products</a></div>
     <div><h4>Company</h4><a href="/blog">Blog</a><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="/author">Our Editors</a><h4>Follow SaaSChoice</h4><a href="https://www.facebook.com/profile.php?id=61597139684280" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/saas.choice/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@SaaSChoiceShop" target="_blank" rel="noopener">YouTube</a><a href="https://www.pinterest.com/SaaSChoiceShop/" target="_blank" rel="noopener">Pinterest</a><a href="https://www.threads.com/@saaschoice.shop" target="_blank" rel="noopener">Threads</a><a href="https://www.quora.com/profile/SaaS-Choice" target="_blank" rel="noopener">Quora</a><a href="https://www.linkedin.com/in/saaschoice-online-558845455/" target="_blank" rel="noopener">LinkedIn</a></div>
-    <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/cookie-policy">Cookie Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap.xml">Sitemap</a></div>
+    <div><h4>Legal</h4><a href="/privacy">Privacy Policy</a><a href="/cookie-policy">Cookie Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="/sitemap">Sitemap</a></div>
     </div><div class="copy">© 2026 SaaSChoice.shop — All rights reserved. Prices are starting prices shown by the official sellers and may change. As an affiliate partner, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</div></footer>'''
 
 def page(title, desc, body, active="", schema=None, product_slug_attr="", robots="index,follow,max-image-preview:large"):
@@ -906,15 +906,38 @@ build_utilities(OUT, page, breadcrumb)
 # build_blog.py regenerates the same full set with fresher lastmod dates.
 _blog_dir = os.path.join(OUT, "blog")
 _blog_pages = ["blog"] + [f"blog/{f[:-5]}" for f in sorted(os.listdir(_blog_dir)) if f.endswith(".html")] if os.path.isdir(_blog_dir) else []
-pages = ["","free-tools","compare","tool-finder","about","author","contact","privacy","cookie-policy","terms","affiliate-disclosure"]+[f"tools/{u[0]}" for u in UTILITIES]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]+_blog_pages
-_lm={"":"2026-12-20","free-tools":"2026-12-19","blog":"2026-12-17","about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","cookie-policy":"2026-12-21","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**{f"tools/{u[0]}":"2026-12-19" for u in UTILITIES},**{f"product/{x}":"2026-12-20" for x in ['instantly', 'socialbee', 'smartlead', 'sendible', 'kagi', 'scite', 'winston-ai', 'less-annoying-crm', 'copper', 'livechat', 'acuity-scheduling', 'nutshell', 'motion', 'sunsama', 'superhuman', 'expressvpn', 'envato-elements', 'sketch', 'balsamiq', 'storyblocks', 'epidemic-sound', 'jetbrains-all-products-pack', 'planetscale', 'cloudways', 'digitalocean']}}
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>{_lm.get(p,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{"1.0" if p=="" else "0.8"}</priority></url>\n' for p in pages) + '</urlset>\n'
+pages = ["","free-tools","tool-finder","sitemap","about","author","contact","privacy","cookie-policy","terms","affiliate-disclosure"]+[f"tools/{u[0]}" for u in UTILITIES]+[f"category/{CAT_SLUG[c]}" for c in CATS]+[f"product/{product_slug(p)}" for p in PRODUCTS]+_blog_pages
+_lm={"sitemap":"2026-12-23","":"2026-12-20","free-tools":"2026-12-19","blog":"2026-12-17","about":"2026-12-15","author":"2026-12-15","contact":"2026-12-15","privacy":"2026-12-15","cookie-policy":"2026-12-21","terms":"2026-12-15","affiliate-disclosure":"2026-12-15",**{f"tools/{u[0]}":"2026-12-19" for u in UTILITIES},**{f"product/{x}":"2026-12-20" for x in ['instantly', 'socialbee', 'smartlead', 'sendible', 'kagi', 'scite', 'winston-ai', 'less-annoying-crm', 'copper', 'livechat', 'acuity-scheduling', 'nutshell', 'motion', 'sunsama', 'superhuman', 'expressvpn', 'envato-elements', 'sketch', 'balsamiq', 'storyblocks', 'epidemic-sound', 'jetbrains-all-products-pack', 'planetscale', 'cloudways', 'digitalocean']}}
+# HTML sitemap page (crawl help 2026-12-23): one indexable page linking every
+# category, product, blog guide and main page. Same theme, footer-linked.
+def _blog_title(fn):
+    try:
+        _h=open(os.path.join(_blog_dir,fn),errors="ignore").read(4000)
+        _m=re.search(r"<title>(.*?) \| SaaSChoice",_h)
+        return _m.group(1) if _m else fn[:-5].replace("-"," ").title()
+    except OSError:
+        return fn[:-5].replace("-"," ").title()
+_sm_main=[("Home","/"),("Free Tools & Trials","/free-tools"),("Tool Finder Quiz","/tool-finder"),("Blog — Buying Guides","/blog"),("About Us","/about"),("Our Editors","/author"),("Contact Us","/contact"),("Privacy Policy","/privacy"),("Cookie Policy","/cookie-policy"),("Terms & Conditions","/terms"),("Affiliate Disclosure","/affiliate-disclosure")]
+_sm_body="<h1>Sitemap</h1><p>Every page on SaaSChoice.shop in one place — categories, all "+str(len(PRODUCTS))+" tool listings, buying guides and free online tools.</p>"
+_sm_body+="<h2>Main pages</h2><ul>"+"".join(f'<li><a href="{h}"><strong>{t}</strong></a></li>' for t,h in _sm_main)+"</ul>"
+_sm_body+="<h2>Categories</h2><ul>"+"".join(f'<li><a href="/category/{CAT_SLUG[c]}"><strong>{c} tools to buy</strong></a></li>' for c in CATS)+"</ul>"
+for _c in CATS:
+    _sm_body+=f"<h2>{_c}</h2><ul>"+"".join(f'<li><a href="/product/{product_slug(p)}"><strong>{p[0]}</strong></a> — from {p[2]}</li>' for p in PRODUCTS if p[1]==_c)+"</ul>"
+_sm_body+="<h2>Buying guides</h2><ul>"+"".join(f'<li><a href="/blog/{f[:-5]}"><strong>{_blog_title(f)}</strong></a></li>' for f in sorted(os.listdir(_blog_dir)) if f.endswith(".html"))+"</ul>" if os.path.isdir(_blog_dir) else ""
+_sm_body+="<h2>Free online tools</h2><ul>"+"".join(f'<li><a href="/tools/{u[0]}"><strong>{u[2]}</strong></a></li>' for u in UTILITIES)+"</ul>"
+open(os.path.join(OUT,"sitemap.html"),"w").write(simple("Sitemap — All Pages, Tools & Guides","Full sitemap of SaaSChoice.shop: every category, SaaS and AI tool listing, buying guide and free online tool in one place.",_sm_body,"sitemap.html",schema=[breadcrumb([("Home","/"),("Sitemap","/sitemap")])]))
+def _prio(p):
+    if p=="": return "1.0"
+    if p in ("blog","free-tools") or p.startswith("category/"): return "0.9"
+    if p in ("about","author","contact","privacy","cookie-policy","terms","affiliate-disclosure","sitemap"): return "0.4"
+    return "0.8"
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>https://saaschoice.shop/{p}</loc><lastmod>{_lm.get(p,"2026-12-16")}</lastmod><changefreq>weekly</changefreq><priority>{_prio(p)}</priority></url>\n' for p in pages) + '</urlset>\n'
 open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # LIVE ON GOOGLE (user instruction 2026-12-10): allow all bots, advertise sitemap.
 # AEO (2026-12-19): explicitly allow AI answer-engine crawlers so guides can
 # be cited in Google AI Overviews, ChatGPT, Perplexity, Claude and Gemini.
 _ai_bots = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","Bingbot","DuckAssistBot","Meta-ExternalAgent","Amazonbot","cohere-ai","YouBot","CCBot"]
-open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nDisallow: /compare?*\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in _ai_bots) + "Sitemap: https://saaschoice.shop/sitemap.xml\n")
+open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nDisallow: /saved\nDisallow: /compare\nDisallow: /compare?*\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in _ai_bots) + "Sitemap: https://saaschoice.shop/sitemap.xml\n")
 # IndexNow key file (Bing/Yandex instant indexing; public key, not a secret)
 open(os.path.join(OUT,"5b77b340cea74507a9941be31ed755d6.txt"),"w").write("5b77b340cea74507a9941be31ed755d6")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
