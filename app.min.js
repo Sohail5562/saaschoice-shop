@@ -74,14 +74,15 @@ function applyFilters(){var g=$('#products-grid');if(g&&(curCat!=='All'||curQ))g
  else{el.classList.add('hide');el.style.display='none'}});
  var nr=$('#no-results');if(nr)nr.style.display=n?'none':'block';
  var rc=$('#result-count');if(rc)rc.textContent=n+' tool'+(n===1?'':'s')+' shown'}
-window.filterCat=function(c){curCat=c;$$('.chip').forEach(function(b){b.classList.toggle('on',b.dataset.c===c)});applyFilters();
+window.filterCat=function(c){curCat=c;store('sc_cat',c);$$('.chip').forEach(function(b){b.classList.toggle('on',b.dataset.c===c);b.setAttribute('aria-pressed',b.dataset.c===c)});applyFilters();
  var s=$('#products');if(s)s.scrollIntoView({behavior:RM?'auto':'smooth'})};
-window.doSearch=function(){var i=$('#search');curQ=i?i.value.trim().toLowerCase():'';hideSug();applyFilters();
+window.doSearch=function(){var i=$('#search');curQ=i?i.value.trim().toLowerCase():'';store('sc_q',curQ);hideSug();applyFilters();
  var s=$('#products');if(s)s.scrollIntoView({behavior:RM?'auto':'smooth'})};
 window.quickSearch=function(q){var i=$('#search');if(i)i.value=q;doSearch()};
 var search=$('#search'),sug=$('#suggest');
 function hideSug(){if(sug)sug.classList.remove('show')}
-if(search){search.addEventListener('input',function(){curQ=search.value.trim().toLowerCase();applyFilters();
+if(search){var savedQ=store('sc_q'),savedCat=store('sc_cat');if(savedCat&&savedCat!=='All'){curCat=savedCat;$$('.chip').forEach(function(b){b.classList.toggle('on',b.dataset.c===savedCat);b.setAttribute('aria-pressed',b.dataset.c===savedCat)})}if(savedQ){search.value=savedQ;curQ=savedQ}
+ search.addEventListener('input',function(){curQ=search.value.trim().toLowerCase();store('sc_q',curQ);applyFilters();
   if(!sug||curQ.length<2){hideSug();return}
   products().then(function(all){var hits=all.filter(function(p){return(p.name+' '+p.cat+' '+p.bestfor).toLowerCase().indexOf(curQ)>-1}).slice(0,6);
    sug.innerHTML=hits.length?hits.map(function(p){return '<a href="/product/'+p.slug+'"><img src="'+esc(p.img)+'" alt="'+esc(p.name)+' logo" width="34" height="34" loading="lazy"><span><strong>'+esc(p.name)+'</strong><small>'+esc(p.cat)+' • from '+esc(p.price)+esc(p.note)+(p.free?' • '+esc(p.free):'')+'</small></span></a>'}).join(''):'<p class="sug-none">No match — press Search to filter the full list.</p>';
