@@ -2642,7 +2642,9 @@ def main():
     os.makedirs(os.path.join(OUT, "blog"), exist_ok=True)
     cards = ""
     for p in POSTS:
-        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="{p["image"]}" alt="{p["title"]} featured image" width="300" height="150" loading="lazy" decoding="async"><div><span class="post-cat">{p["category"]}</span><h3><strong>{p["title"]}</strong></h3><p>{p["excerpt"]}</p><span class="post-meta">{p.get("date_short","10 Dec 2026")} • {p["read"]} • SaaSChoice Editors</span></div></a>'''
+        _thumb = f"/images/thumbs/{p['slug']}.svg"
+        _card_img = _thumb if os.path.exists(os.path.join(OUT, _thumb.lstrip("/"))) else p["image"]
+        cards += f'''<a class="post-card" href="/blog/{p["slug"]}"><img src="{_card_img}" alt="{p["title"]} featured image" width="300" height="150" loading="lazy" decoding="async"><div><span class="post-cat">{p["category"]}</span><h3><strong>{p["title"]}</strong></h3><p>{p["excerpt"]}</p><span class="post-meta">{p.get("date_short","10 Dec 2026")} • {p["read"]} • SaaSChoice Editors</span></div></a>'''
     index_body = f'''<main class="wrap"><section class="blog-hero"><h1>The SaaSChoice Blog</h1><p class="sub">Practical guides to help you choose the right software — honest prices, real use cases, no fake reviews.</p><p class="sub">Most read: <a href="/blog/slack-vs-teams"><strong>Best team chat tools</strong></a> • <a href="/blog/trello-vs-asana"><strong>Best board tools</strong></a> • <a href="/blog/clickup-vs-asana"><strong>Best project tools</strong></a> • <a href="/blog/monday-vs-asana"><strong>Monday and Asana picks</strong></a></p></section><div class="blog-grid">{cards}</div></main>'''
     open(os.path.join(OUT, "blog.html"), "w").write(S.page("SaaS & AI Buying Guides & Pricing", "SaaS and AI tool buying guides for small teams: best tools to buy, prices, free plans and honest advice before you pay.", index_body, "blog.html", schema=[S.breadcrumb([("Home","/"),("Blog","/blog")]),S.itemlist("SaaSChoice blog posts",[(p["title"],"/blog/"+p["slug"]) for p in POSTS])]))
     for p in POSTS:
