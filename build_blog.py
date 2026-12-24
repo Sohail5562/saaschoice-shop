@@ -2616,8 +2616,11 @@ def post_page(p):
         hero_img = (f'<img class="post-featured-logo" src="{p["image"]}" alt="{p["title"]} featured image" '
                     f'width="220" height="220" fetchpriority="high" decoding="async" '
                     f'style="width:min(220px,60%);height:auto;display:block;margin:0 auto 16px">')
-    _cat_products = sorted([x for x in S.PRODUCTS if x[1] == p["category"]], key=lambda x: 0 if not S.free_info(x[0]) else 1)[:6]
-    shop_tools = ("<div class=\"related\"><h2>Shop " + p["category"] + " tools to buy</h2><ul>" + "".join(f'<li><a href="/product/{S.product_slug(x)}"><strong>{x[0]} — from {x[2]}</strong></a></li>' for x in _cat_products) + "</ul></div>") if _cat_products else ""
+    _cat_all = sorted([x for x in S.PRODUCTS if x[1] == p["category"]], key=lambda x: 0 if not S.free_info(x[0]) else 1)
+    _same_cat = [q["slug"] for q in POSTS if q.get("category") == p["category"]]
+    _off = (_same_cat.index(p["slug"]) * 6) % max(1, len(_cat_all)) if p["slug"] in _same_cat else 0
+    _cat_products = (_cat_all[_off:] + _cat_all[:_off])[:6]
+    shop_tools = ("<div class=\"related\"><h2>Shop " + (p["category"] if p["category"].endswith("Tools") else p["category"] + " tools") + " to buy</h2><ul>" + "".join(f'<li><a href="/product/{S.product_slug(x)}"><strong>{x[0]} — from {x[2]}</strong></a></li>' for x in _cat_products) + "</ul></div>") if _cat_products else ""
     body = f'''<main class="wrap prose post-body">
 {hero_img}
 <p style="text-align:center"><span class="post-cat">{p["category"]}</span> • Published <time datetime="{__import__("datetime").datetime.strptime(p.get("date","10 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")}">{p.get("date","10 December 2026")}</time> • Updated <time datetime="{__import__("datetime").datetime.strptime(p.get("updated","19 December 2026"),"%d %B %Y").strftime("%Y-%m-%d")}">{p.get("updated","19 December 2026")}</time> • {p["read"]} • By <a href="/author">SaaSChoice Editors</a></p>
