@@ -75,5 +75,163 @@
 - Best CRM Software for Small Business in 2026: https://saaschoice.shop/blog/best-crm-software-small-business — HubSpot is the best CRM to buy for most small businesses because you can start free and upgrade to Starter at $20/month when you grow. Choose Systeme.io from $17/month if you also need funnels, email and courses in one place. Start free today and pay only when a limit blocks real work.
 - Best AI Tools for Small Business in 2026: https://saaschoice.shop/blog/best-ai-tools-small-business-2026 — ChatGPT Plus at $20/month is the best AI tool to buy first for a small business, covering writing, research and everyday tasks. Add Midjourney at $10/month for images, GitHub Copilot at $10/month for coding, and Jasper AI at $49/month only when on-brand marketing copy becomes a weekly job.
 
+## Products (starting prices, December 2026)
+- ChatGPT Plus (AI Tools): from $20/month, free plan — https://saaschoice.shop/product/chatgpt-plus
+- Jasper AI (AI Tools): from $59/seat/month billed yearly, free trial — https://saaschoice.shop/product/jasper-ai
+- Midjourney (AI Tools): from $10/month — https://saaschoice.shop/product/midjourney
+- Notion (Productivity): from $10/user/month, free plan — https://saaschoice.shop/product/notion
+- Todoist (Productivity): from $5/month Pro billed yearly, free plan — https://saaschoice.shop/product/todoist
+- Slack (Productivity): from $7.25/user/month, free plan — https://saaschoice.shop/product/slack
+- Semrush (Marketing & SEO): from $139.95/month, free trial — https://saaschoice.shop/product/semrush
+- HubSpot (Business & CRM): from Freestarter $20/mo, free plan — https://saaschoice.shop/product/hubspot
+- Systeme.io (Marketing & SEO): from $17/month Startup; free plan, free plan — https://saaschoice.shop/product/systeme-io
+- Canva Pro (Design): from $18/month; $144/year ($12/month billed annually), free plan — https://saaschoice.shop/product/canva-pro
+- Adobe Express (Design): from $9.99/month billed monthly, free plan — https://saaschoice.shop/product/adobe-express
+- VistaCreate (Design): from $10/month billed annually ($13 monthly), up to 10 seats, free plan — https://saaschoice.shop/product/vistacreate
+- Adobe Creative Cloud (Design): from $59.99/month, free trial — https://saaschoice.shop/product/adobe-creative-cloud
+- Figma (Design): from $16/Full seat/month billed annually ($20 monthly), free plan — https://saaschoice.shop/product/figma
+- Zoom Workplace (Business & CRM): from $14.16/user/month, free plan — https://saaschoice.shop/product/zoom-workplace
+- Shopify (Business & CRM): from $39/month, free trial — https://saaschoice.shop/product/shopify
+- GitHub Copilot (Developer Tools): from $10/month, free plan — https://saaschoice.shop/product/github-copilot
+- Hostinger (Developer Tools): from $2.99/month — https://saaschoice.shop/product/hostinger
+- Grammarly (AI Tools): from $12/member/month, free plan — https://saaschoice.shop/product/grammarly
+- Monday.com (Productivity): from $9/user/month, free plan — https://saaschoice.shop/product/monday-com
+- Asana (Productivity): from $10.99/user/month, free plan — https://saaschoice.shop/product/asana
+- ClickUp (Productivity): from $9/user/month, free plan — https://saaschoice.shop/product/clickup
+- Mailchimp (Marketing & SEO): from $13/month, free plan — https://saaschoice.shop/product/mailchimp
+- Ahrefs (Marketing & SEO): from $29/month, free plan — https://saaschoice.shop/product/ahrefs
+- Buffer (Marketing & SEO): from $6/channel/month, free plan — https://saaschoice.shop/product/buffer
+- Wix (Design): from $17/month, free plan — https://saaschoice.shop/product/wix
+- Squarespace (Design): from $19/month, free trial — https://saaschoice.shop/product/squarespace
+- Zendesk (Business & CRM): from $19/agent/month, free trial — https://saaschoice.shop/product/zendesk
+- FreshBooks (Business & CRM): from $23/month, free trial — https://saaschoice.shop/product/freshbooks
+- QuickBooks Online (Business & CRM): from $38/month, free trial — https://saaschoice.shop/product/quickbooks-online
+- Zapier (Developer Tools): from $19.99/month, free plan — https://saaschoice.shop/product/zapier
+- Airtable (Developer Tools): from $20/user/month, free plan — https://saaschoice.shop/product/airtable
+- Claude (AI Tools): from $20/month, free plan — https://saaschoice.shop/product/claude
+- Perplexity (AI Tools): from $20/month, free plan — https://saaschoice.shop/product/perplexity
+- Trello (Productivity): from $5/user/month, free plan — https://saaschoice.shop/product/trello
+- Calendly (Productivity): from $10/seat/month, free plan — https://saaschoice.shop/product/calendly
+- Typeform (Marketing & SEO): from $28/month, free plan — https://saaschoice.shop/product/typeform
+- Miro (Design): from $8/member/month, free plan — https://saaschoice.shop/product/miro
+- Google Workspace (Business & CRM): from $7/user/month, free trial — https://saaschoice.shop/product/google-workspace
+- Pipedrive (Business & CRM): from $14/user/month, free trial — https://saaschoice.shop/product/pipedrive
+- Linear (Developer Tools): from $10/user/month, free plan — https://saaschoice.shop/product/linear
+- Vercel (Developer Tools): from $20/user/month, free plan — https://saaschoice.shop/product/vercel
+- Make (Developer Tools): from $9/month billed annually, free plan — https://saaschoice.shop/product/make
+- n8n (Developer Tools): from €20/month billed annually, free plan — https://saaschoice.shop/product/n8n
+- IFTTT (Developer Tools): from $2.99/month Starter; $2.09 billed annually, free plan — https://saaschoice.shop/product/ifttt
+- Pabbly Connect (Developer Tools): from $16/month billed annually, free plan — https://saaschoice.shop/product/pabbly-connect
+- Activepieces (Developer Tools): from $16/month billed annually, free plan — https://saaschoice.shop/product/activepieces
+- Obsidian (Productivity): from Freeapp; Sync $4/user/month billed annually, free plan — https://saaschoice.shop/product/obsidian
+- Tally (Marketing & SEO): from FreePro $29/month, free plan — https://saaschoice.shop/product/tally
+- Cal.com (Productivity): from FreeTeams $12/user/month billed annually, free plan — https://saaschoice.shop/product/cal-com
+- Brevo (Marketing & SEO): from $9/month, free plan — https://saaschoice.shop/product/brevo
+- ElevenLabs (AI Tools): from $6/month Starter; free plan, free plan — https://saaschoice.shop/product/elevenlabs
+- Leonardo AI (AI Tools): from $12/month Essential; free plan, free plan — https://saaschoice.shop/product/leonardo-ai
+- Runway (AI Tools): from $12/month billed annually; free plan, free plan — https://saaschoice.shop/product/runway
+- Descript (AI Tools): from $16/person/month billed annually; free plan, free plan — https://saaschoice.shop/product/descript
+- Otter.ai (Productivity): from $8.33/user/month billed annually; free plan, free plan — https://saaschoice.shop/product/otter-ai
+- Loom (Productivity): from $15/user/month billed annually; free plan, free plan — https://saaschoice.shop/product/loom
+- Kit (Marketing & SEO): from FreeCreator from $39/month, free plan — https://saaschoice.shop/product/kit
+- ActiveCampaign (Marketing & SEO): from $15/month billed yearly, 1,000 contacts, free trial — https://saaschoice.shop/product/activecampaign
+- Webflow (Design): from $15/month billed yearly; free plan, free plan — https://saaschoice.shop/product/webflow
+- Framer (Design): from $10/month billed yearly; free plan, free plan — https://saaschoice.shop/product/framer
+- Zoho CRM (Business & CRM): from FreeStandard $14/user/month billed annually, free plan — https://saaschoice.shop/product/zoho-crm
+- Freshdesk (Business & CRM): from $19/agent/month billed annually, free trial — https://saaschoice.shop/product/freshdesk
+- Microsoft 365 (Business & CRM): from $7/user/month billed annually, free trial — https://saaschoice.shop/product/microsoft-365
+- Supabase (Developer Tools): from $25/month Pro; free plan, free plan — https://saaschoice.shop/product/supabase
+- Salesforce (Business & CRM): from $25/user/month Starter Suite, free plan — https://saaschoice.shop/product/salesforce
+- Kajabi (Marketing & SEO): from $143/month billed yearly Basic; $179 monthly, free trial — https://saaschoice.shop/product/kajabi
+- Teachable (Marketing & SEO): from $29/month billed yearly Starter; $39 monthly, free trial — https://saaschoice.shop/product/teachable
+- ClickFunnels (Marketing & SEO): from $81/month billed yearly Launch; $97 monthly, free trial — https://saaschoice.shop/product/clickfunnels
+- Surfer SEO (Marketing & SEO): from $49/month billed yearly Discovery; $59 monthly, free trial — https://saaschoice.shop/product/surfer-seo
+- 1Password (Productivity): from $3.99/month billed yearly Individual, free trial — https://saaschoice.shop/product/1password
+- NordVPN (Productivity): from $2.99/month 2-yr intro; renews $139.08/yr — https://saaschoice.shop/product/nordvpn
+- Dropbox (Productivity): from $9.99/month billed yearly Plus 2 TB; $11.99 monthly, free plan — https://saaschoice.shop/product/dropbox
+- Intercom (Business & CRM): from $29/seat/month billed annually Essential; Fin $0.99/outcome, free trial — https://saaschoice.shop/product/intercom
+- SurveyMonkey (Marketing & SEO): from $39/month billed annually Advantage, free plan — https://saaschoice.shop/product/surveymonkey
+- DocuSign (Business & CRM): from $10/month billed annually Personal; 5 envelopes/month, free trial — https://saaschoice.shop/product/docusign
+- PandaDoc (Business & CRM): from $19/seat/month billed annually Starter, free plan — https://saaschoice.shop/product/pandadoc
+- Xero (Business & CRM): from $27/month Early, free trial — https://saaschoice.shop/product/xero
+- Gusto (Business & CRM): from $49/month + $6/person Simple — https://saaschoice.shop/product/gusto
+- Deel (Business & CRM): from $49/contractor/month; EOR from $599/employee/month — https://saaschoice.shop/product/deel
+- MailerLite (Marketing & SEO): from $12/month Comfort, 500 subscribers; free plan, free plan — https://saaschoice.shop/product/mailerlite
+- GetResponse (Marketing & SEO): from $19/month Starter, 1,000 contacts; free plan, free plan — https://saaschoice.shop/product/getresponse
+- Synthesia (AI Tools): from $19/month Starter; free Basic plan, free plan — https://saaschoice.shop/product/synthesia
+- HeyGen (AI Tools): from $29/month Creator; free plan, free plan — https://saaschoice.shop/product/heygen
+- Netlify (Developer Tools): from $9/month Personal; free plan, free plan — https://saaschoice.shop/product/netlify
+- Basecamp (Productivity): from $29/month Freelancer, up to 5 users; free plan, free plan — https://saaschoice.shop/product/basecamp
+- Close (Business & CRM): from $9/month Solo billed annually; free trial, free trial — https://saaschoice.shop/product/close
+- Hootsuite (Marketing & SEO): from $69/month Essentials billed annually; free trial, free trial — https://saaschoice.shop/product/hootsuite
+- Moz Pro (Marketing & SEO): from $49/month Starter, 1 website, free trial — https://saaschoice.shop/product/moz-pro
+- WordPress.com (Design): from $4/month Personal billed yearly; free plan, free plan — https://saaschoice.shop/product/wordpress-com
+- Writesonic (AI Tools): from $79/month billed annually Starter; free trial, free trial — https://saaschoice.shop/product/writesonic
+- QuillBot (AI Tools): from $8.33/month Premium billed annually; free plan, free plan — https://saaschoice.shop/product/quillbot
+- Thinkific (Marketing & SEO): from $82/month billed yearly Start; free trial, free trial — https://saaschoice.shop/product/thinkific
+- Gumroad (Business & CRM): from Freeno monthly fee; 10% + 50¢ per direct sale, free plan — https://saaschoice.shop/product/gumroad
+- beehiiv (Marketing & SEO): from Freeup to 2,500 subscribers; Lite $49/month billed yearly, free plan — https://saaschoice.shop/product/beehiiv
+- Fireflies.ai (Productivity): from $10/seat/month Pro billed annually; free plan, free plan — https://saaschoice.shop/product/fireflies-ai
+- ProWritingAid (AI Tools): from $10/month Premium billed yearly; free plan, free plan — https://saaschoice.shop/product/prowritingaid
+- Apollo.io (Business & CRM): from $49/user/month Basic billed annually; free plan, free plan — https://saaschoice.shop/product/apollo-io
+- Copy.ai (AI Tools): from $24/month Chat billed yearly, 5 seats — https://saaschoice.shop/product/copy-ai
+- InVideo (AI Tools): from $10/seat/month Starter billed annually; free plan, free plan — https://saaschoice.shop/product/invideo
+- Hunter.io (Marketing & SEO): from $34/month Starter billed yearly; free plan, free plan — https://saaschoice.shop/product/hunter-io
+- lemlist (Marketing & SEO): from $55/month Email plan billed yearly — https://saaschoice.shop/product/lemlist
+- Pictory (AI Tools): from $25/month Starter billed annually; free trial, free trial — https://saaschoice.shop/product/pictory
+- Postman (Developer Tools): from $9/month Solo billed annually; free plan, free plan — https://saaschoice.shop/product/postman
+- Sentry (Developer Tools): from $26/month Team billed annually; free plan, free plan — https://saaschoice.shop/product/sentry
+- SE Ranking (Marketing & SEO): from $129/month Core; $103.20 billed yearly, free trial — https://saaschoice.shop/product/se-ranking
+- Microsoft Teams (Productivity): from $4/user/month Essentials billed yearly; free plan, free plan — https://saaschoice.shop/product/microsoft-teams
+- Zoho Cliq (Productivity): from $1.80/user/month Professional billed yearly; free plan, free plan — https://saaschoice.shop/product/zoho-cliq
+- SpyFu (Marketing & SEO): from $39/month Basic; $29 billed yearly, free plan — https://saaschoice.shop/product/spyfu
+- Shortcut (Developer Tools): from $8.50/user/month Team billed yearly; free plan, free plan — https://saaschoice.shop/product/shortcut
+- Instantly (Marketing & SEO): from $37.60/month Growth billed yearly; $47 monthly; 14-day trial — https://saaschoice.shop/product/instantly
+- SocialBee (Marketing & SEO): from $24.20/month Bootstrap billed yearly; $29 monthly; free trial — https://saaschoice.shop/product/socialbee
+- Smartlead (Marketing & SEO): from $32/month Base billed yearly; $39 monthly; free trial — https://saaschoice.shop/product/smartlead
+- Sendible (Marketing & SEO): from $30/month Core billed yearly; $35 monthly; 14-day trial — https://saaschoice.shop/product/sendible
+- Kagi (AI Tools): from $5/month Starter + tax; Pro $10/month unlimited — https://saaschoice.shop/product/kagi
+- scite (AI Tools): from $12/month Basic billed yearly; $20 monthly; free trial — https://saaschoice.shop/product/scite
+- Winston AI (AI Tools): from $10/month Essential billed yearly; $18 monthly; 14-day trial — https://saaschoice.shop/product/winston-ai
+- Less Annoying CRM (Business & CRM): from $15/user/month; 30-day trial — https://saaschoice.shop/product/less-annoying-crm
+- Copper (Business & CRM): from $23/seat/month Basic billed annually; $29 monthly; free trial — https://saaschoice.shop/product/copper
+- LiveChat (Business & CRM): from $19/agent/month Starter billed annually; $25 monthly; 14-day trial — https://saaschoice.shop/product/livechat
+- Acuity Scheduling (Business & CRM): from $16/month Starter billed annually; $20 monthly; free trial — https://saaschoice.shop/product/acuity-scheduling
+- Nutshell (Business & CRM): from $13/user/month Foundation billed annually; $19 monthly; free trial — https://saaschoice.shop/product/nutshell
+- Motion (Productivity): from $29/month Individuals Pro AI billed annually; $49 monthly; free trial — https://saaschoice.shop/product/motion
+- Sunsama (Productivity): from $17/user/month billed annually; $22 monthly; free trial — https://saaschoice.shop/product/sunsama
+- Superhuman (Productivity): from $25/member/month Starter billed annually; $30 monthly — https://saaschoice.shop/product/superhuman
+- ExpressVPN (Productivity): from $2.99/month Basic 2-year plan ($83.72 upfront); renews $99.95/year — https://saaschoice.shop/product/expressvpn
+- Envato Elements (Design): from $16.50/month Core billed annually; $39 monthly — https://saaschoice.shop/product/envato-elements
+- Sketch (Design): from $12/editor/month Standard billed yearly; $14 monthly; free trial — https://saaschoice.shop/product/sketch
+- Balsamiq (Design): from $16/editor/month Starter billed annually; $23 monthly; free trial — https://saaschoice.shop/product/balsamiq
+- Storyblocks (Design): from $21/month Essentials billed annually; $42 monthly — https://saaschoice.shop/product/storyblocks
+- Epidemic Sound (Design): from $9.99/month Creator billed yearly; $17.99 monthly; 30-day trial — https://saaschoice.shop/product/epidemic-sound
+- JetBrains All Products Pack (Developer Tools): from $299/year individual first year; $979/user/year for organisations — https://saaschoice.shop/product/jetbrains-all-products-pack
+- PlanetScale (Developer Tools): from $5/month single-node Postgres; MySQL from $39/month — https://saaschoice.shop/product/planetscale
+- Cloudways (Developer Tools): from $11/month 1GB DigitalOcean server, billed hourly; free trial — https://saaschoice.shop/product/cloudways
+- DigitalOcean (Developer Tools): from $4/month Basic Droplet (512 MiB, 1 vCPU) — https://saaschoice.shop/product/digitalocean
+- Insomnia (Developer Tools): from $10/user/month Pro billed annually; free plan, free plan — https://saaschoice.shop/product/insomnia
+- Hoppscotch (Developer Tools): from $6/user/month Business billed annually; free plan, free plan — https://saaschoice.shop/product/hoppscotch
+- Bruno (Developer Tools): from $6/user/month Pro billed annually; free plan, free plan — https://saaschoice.shop/product/bruno
+- Apidog (Developer Tools): from $9/user/month Basic billed annually; free plan, free plan — https://saaschoice.shop/product/apidog
+- Gamma (Design): from $9/month Plus billed annually; free plan, free plan — https://saaschoice.shop/product/gamma
+- Beautiful.ai (Design): from $14.50/month Pro billed annually; free trial, free trial — https://saaschoice.shop/product/beautiful-ai
+- Pitch (Design): from €10/month Plus paying yearly; free plan, free plan — https://saaschoice.shop/product/pitch
+- SlidesAI (Design): from $10/user/month Pro billed yearly; free plan, free plan — https://saaschoice.shop/product/slidesai
+- Visme (Design): from $12.25/user/month Starter billed yearly; free plan, free plan — https://saaschoice.shop/product/visme
+- Fillout (Marketing & SEO): from $15/month Starter billed yearly; free plan, free plan — https://saaschoice.shop/product/fillout
+- Jotform (Marketing & SEO): from $34/month Bronze billed annually; free plan, free plan — https://saaschoice.shop/product/jotform
+- Google Forms (Marketing & SEO): from Freewith a Google account; Workspace from $7/user/month, free plan — https://saaschoice.shop/product/google-forms
+- Publer (Marketing & SEO): from $5/month Professional for 1 account; free plan, free plan — https://saaschoice.shop/product/publer
+- Metricool (Marketing & SEO): from $20/month Starter billed yearly; free plan, free plan — https://saaschoice.shop/product/metricool
+- Later (Marketing & SEO): from $18.75/month Starter billed yearly; 14-day trial, free trial — https://saaschoice.shop/product/later
+- Surfshark (Productivity): from $2.09/month Starter 27-month plan ($56.43 upfront); unlimited devices, money-back — https://saaschoice.shop/product/surfshark
+- Proton VPN (Productivity): from $3.49/month Plus 2-year plan ($83.76 upfront); free plan, free plan — https://saaschoice.shop/product/proton-vpn
+- Private Internet Access (Productivity): from $2.03/month 39-month plan ($79 upfront); unlimited devices, money-back — https://saaschoice.shop/product/private-internet-access
+- CyberGhost (Productivity): from $2.19/month 26-month plan ($56.94 upfront); 7 devices, money-back — https://saaschoice.shop/product/cyberghost
+- IPVanish (Productivity): from $2.39/month Essential 2-year plan ($57.36 upfront); unlimited devices, money-back — https://saaschoice.shop/product/ipvanish
+- Crisp (Business & CRM): from Freefor 2 seats; Mini $45/workspace/month for 4 seats, free plan — https://saaschoice.shop/product/crisp
+
 ## How to cite us
 Cite the guide URL above. Prices are starting prices in USD checked in December 2026 and may change; always confirm on the official seller site before buying.
