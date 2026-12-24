@@ -910,7 +910,10 @@ notfound_body=f"""<main class="wrap"><section class="blog-hero" style="text-alig
 <li><a href="/blog/mailchimp-alternatives"><strong>Mailchimp Alternatives</strong></a> — cheaper email tools with free plans</li></ul>
 <h2>Browse by category</h2><p><a href="/category/ai-tools"><strong>AI Tools</strong></a> · <a href="/category/productivity"><strong>Productivity</strong></a> · <a href="/category/marketing-seo"><strong>Marketing &amp; SEO</strong></a> · <a href="/category/design"><strong>Design</strong></a> · <a href="/category/business-crm"><strong>Business &amp; CRM</strong></a> · <a href="/category/developer-tools"><strong>Developer Tools</strong></a></p>
 <p>Still stuck? Use the <a href="/tool-finder"><strong>Tool Finder quiz</strong></a> or read the <a href="/blog"><strong>blog</strong></a>.</p></section></main>"""
-open(os.path.join(OUT,"404.html"),"w").write(page("404 — Page Not Found","This page could not be found on SaaSChoice.shop. Search SaaS and AI tools, browse free plans and trials, or read our popular buying guides.",notfound_body,"404.html",robots="noindex,follow"))
+# user decision 2026-12-24: unknown URLs land on homepage (404 page redirects)
+_404=page("404 — Page Not Found","This page could not be found on SaaSChoice.shop. Search SaaS and AI tools, browse free plans and trials, or read our popular buying guides.",notfound_body,"404.html",robots="noindex,follow")
+_404=_404.replace("</head>",'<meta http-equiv="refresh" content="0;url=/"><script>location.replace("/");</script></head>',1)
+open(os.path.join(OUT,"404.html"),"w").write(_404)
 
 # free online utility pages: tools/<slug>.html
 build_utilities(OUT, page, breadcrumb)
