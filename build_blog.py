@@ -2527,6 +2527,10 @@ QUICK_ANSWERS.update(REWRITTEN_QUICK_ANSWERS)
 # Source: growth_top3_2026_12_24.py
 from growth_top3_2026_12_24 import apply as _apply_growth_top3
 _apply_growth_top3(POSTS)
+# Growth batch 2: free-tools push, methodology, hubs, video watch links.
+# Source: growth_batch2_2026_12_24.py
+from growth_batch2_2026_12_24 import apply as _apply_growth_batch2
+_apply_growth_batch2(POSTS)
 
 # LINK RULE (user order 2026-12-22): blog article tool/Buy/Try links must
 # open the SaaSChoice product page first (traffic stays on our site); the
