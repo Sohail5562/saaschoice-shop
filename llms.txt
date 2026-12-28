@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 200 products and 73 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 204 products and 74 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Screen Recording Tools to Buy in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-screen-recording-tools — Loom free is the best screen recording tool to start with, ScreenPal at $4 yearly is the cheapest buy, and Tella wins polished demos — start free today.
 - Best Live Chat Tools to Buy in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-live-chat-tools — tawk.to free is the best live chat tool to start with, HubSpot free suits CRM teams, and LiveChat at $19 wins sales chat — start free today.
 - Best Video Conferencing Tools to Buy in 2026: 6 Picks From $4: https://saaschoice.shop/blog/best-video-conferencing-tools — Microsoft Teams Essentials at $4 is the cheapest video conferencing buy, Google Meet from $7 suits Workspace teams, and Zoom Pro at $14.16 wins client calls — start free today.
 - Best Grammar Checker Tools to Buy in 2026: 6 Picks From $5.83: https://saaschoice.shop/blog/best-grammar-checker-tools — Grammarly Pro at $12 is the best grammar checker to buy first, LanguageTool at $5.83 a month yearly is cheapest, and ProWritingAid suits long documents — start free today.
@@ -256,6 +257,10 @@
 - Keeper (Productivity): from $42.99/year Unlimited ($3.58/month billed yearly), free plan — https://saaschoice.shop/product/keeper
 - Dashlane (Productivity): from $5.42/month Premium billed annually ($64.99/year), free plan — https://saaschoice.shop/product/dashlane
 - Render (Developer Tools): from $7/month Starter web service (0.5 CPU, 512 MB); free tier, free plan — https://saaschoice.shop/product/render
+- Vidyard (Business & CRM): from $0free 5 recordings/month; Starter $59/seat/month billed annually, free plan — https://saaschoice.shop/product/vidyard
+- Tella (Productivity): from $16/user/month Pro billed yearly; 7-day free trial, no free plan, free trial — https://saaschoice.shop/product/tella
+- ScreenPal (Productivity): from $0free 15-minute recordings; Solo Deluxe $4/month billed yearly, free plan — https://saaschoice.shop/product/screenpal
+- Screencastify (Productivity): from $0free 10 videos; Starter $7/user/month billed annually, free plan — https://saaschoice.shop/product/screencastify
 - Tidio (Business & CRM): from $0free 50 conversations/month; Starter $29/month for 100 human conversations, free plan — https://saaschoice.shop/product/tidio
 - tawk.to (Business & CRM): from $0free unlimited agents; branding removal $29/month billed yearly, free plan — https://saaschoice.shop/product/tawk-to
 - Discord (Productivity): from $0free voice and video; Nitro Basic $2.99/month, Nitro $9.99/month, free plan — https://saaschoice.shop/product/discord
