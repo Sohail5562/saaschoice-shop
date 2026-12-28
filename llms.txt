@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 201 products and 73 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 200 products and 73 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -159,7 +159,6 @@
 - Teachable (Marketing & SEO): from $29/month billed yearly Starter; $39 monthly, free trial — https://saaschoice.shop/product/teachable
 - ClickFunnels (Marketing & SEO): from $81/month billed yearly Launch; $97 monthly, free trial — https://saaschoice.shop/product/clickfunnels
 - Surfer SEO (Marketing & SEO): from $49/month billed yearly Discovery; $59 monthly, free trial — https://saaschoice.shop/product/surfer-seo
-- 1Password (Productivity): from $3.99/month billed yearly Individual, free plan — https://saaschoice.shop/product/1password
 - NordVPN (Productivity): from $2.99/month 2-yr intro; renews $139.08/yr — https://saaschoice.shop/product/nordvpn
 - Dropbox (Productivity): from $9.99/month billed yearly Plus 2 TB; $11.99 monthly, free plan — https://saaschoice.shop/product/dropbox
 - Intercom (Business & CRM): from $29/seat/month billed annually Essential; Fin $0.99/outcome, free trial — https://saaschoice.shop/product/intercom
