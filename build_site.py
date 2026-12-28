@@ -12,6 +12,13 @@ GA_SNIPPET = (
     "['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,loadGA,{once:true,passive:true})});"
     "addEventListener('load',function(){setTimeout(loadGA,8000)});})();</script>"
 )
+# AdSense verification (2026-12-28): meta tag + script in every page head via page();
+# build_blog.py imports this module and uses page(), so blog pages get it too.
+ADSENSE_PUB_ID = "ca-pub-1149292658267134"
+ADSENSE_SNIPPET = (
+    f'<meta name="google-adsense-account" content="{ADSENSE_PUB_ID}">'
+    f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_PUB_ID}" crossorigin="anonymous"></script>'
+)
 
 PRODUCTS = [
  # name, category, price, price_note, url, logo_domain, monogram, color, tag, desc, features
@@ -679,6 +686,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr="", robots
         schema_html = "".join('<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False, separators=(',', ':')) + '</script>' for o in objs)
     html = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {GA_SNIPPET}
+{ADSENSE_SNIPPET}
 <title>{full_title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
 <meta property="og:title" content="{full_title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}"><meta property="og:image" content="https://saaschoice.shop/images/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SaaSChoice.shop — Best SaaS &amp; AI Tools to Buy, Start Free">
@@ -1068,6 +1076,8 @@ open(os.path.join(OUT,"sitemap.xml"),"w").write(sm)
 # be cited in Google AI Overviews, ChatGPT, Perplexity, Claude and Gemini.
 _ai_bots = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","Bingbot","DuckAssistBot","Meta-ExternalAgent","Amazonbot","cohere-ai","YouBot","CCBot"]
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\nDisallow: /saved\nDisallow: /compare\nDisallow: /compare?*\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in _ai_bots) + "Sitemap: https://saaschoice.shop/sitemap.xml\n")
+# AdSense ads.txt (2026-12-28)
+open(os.path.join(OUT,"ads.txt"),"w").write("google.com, pub-1149292658267134, DIRECT, f08c47fec0942fa0\n")
 # IndexNow key file (Bing/Yandex instant indexing; public key, not a secret)
 open(os.path.join(OUT,"5b77b340cea74507a9941be31ed755d6.txt"),"w").write("5b77b340cea74507a9941be31ed755d6")
 open(os.path.join(OUT,"README.md"),"w").write("""# SaaSChoice.shop
