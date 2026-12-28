@@ -2697,6 +2697,12 @@ def post_page(p):
     return S.page(p["title"], p["meta"], body, f"blog/{p['slug']}.html", schema=schema)
 
 def main():
+    # Speed (2026-12-28): compress featured images + generate card thumbs
+    try:
+        import optimize_images
+        optimize_images.optimize_all(POSTS)
+    except Exception as _e:
+        print('image optimize skipped:', _e)
     os.makedirs(os.path.join(OUT, "blog"), exist_ok=True)
     cards = ""
     for p in POSTS:

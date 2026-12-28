@@ -4,7 +4,8 @@ import os, json, re
 OUT = os.path.dirname(os.path.abspath(__file__))
 GA_MEASUREMENT_ID = "G-JRH20YBNVS"
 GA_SNIPPET = (
-    '<link rel="dns-prefetch" href="https://www.googletagmanager.com">'
+    '<link rel="preconnect" href="https://www.googletagmanager.com">'
+    '<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>'
     '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
     f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');"
     "(function(){var done=false;function loadGA(){if(done)return;done=true;var s=document.createElement('script');s.async=true;"
