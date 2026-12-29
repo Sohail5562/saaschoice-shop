@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 220 products and 79 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 220 products and 80 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Survey Tools for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-survey-tools-small-business — Tally free is the best survey tool to start with, Fillout gives teams 1,000 free responses, and Jotform adds payments — start free today.
 - Best Proposal Software for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-proposal-software-small-business — PandaDoc free is the best proposal software to start with, Better Proposals adds deposits at $13, and Nusii covers 3 users flat for $49 — start free today.
 - Best Payroll Software for Small Business in 2026: 6 Picks From $29: https://saaschoice.shop/blog/best-payroll-software-small-business — Zoho Payroll at $29+$5 yearly is the cheapest buy in one state, OnPay wins multi-state at $49+$6, and Gusto adds benefits — start free today.
 - Best Landing Page Builders to Buy in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-landing-page-builders — Systeme.io free is the best landing page builder to start with, Framer wins design, and Carrd costs $19 a year — start free today.
