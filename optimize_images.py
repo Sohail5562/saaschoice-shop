@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Speed: recompress embedded raster images inside SVG wrappers (same URLs,
 same display size, no look change) and generate small blog-card thumbnails.
-Featured 1200x600 -> WebP q72; thumbs 600x300 -> WebP q65."""
+Featured 1200x600 -> WebP q72; thumbs 480x240 -> WebP q58."""
 import base64, io, os, re
 from PIL import Image
 
@@ -42,13 +42,13 @@ def optimize_featured(path):
     return 0
 
 def make_thumb(featured_path, thumb_path):
-    """Create/refresh a 600x300 thumb SVG from a featured embedded-raster SVG."""
+    """Create/refresh a 480x240 thumb SVG from a featured embedded-raster SVG."""
     if not os.path.exists(featured_path):
         return 0
     im = _decode(open(featured_path).read())
     if im is None:
         return 0
-    new = _encode_svg(im, 600, 300, 65)
+    new = _encode_svg(im, 480, 240, 58)
     if os.path.exists(thumb_path) and os.path.getsize(thumb_path) <= len(new):
         return 0
     os.makedirs(os.path.dirname(thumb_path), exist_ok=True)
