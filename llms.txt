@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 215 products and 78 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 220 products and 79 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Proposal Software for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-proposal-software-small-business — PandaDoc free is the best proposal software to start with, Better Proposals adds deposits at $13, and Nusii covers 3 users flat for $49 — start free today.
 - Best Payroll Software for Small Business in 2026: 6 Picks From $29: https://saaschoice.shop/blog/best-payroll-software-small-business — Zoho Payroll at $29+$5 yearly is the cheapest buy in one state, OnPay wins multi-state at $49+$6, and Gusto adds benefits — start free today.
 - Best Landing Page Builders to Buy in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-landing-page-builders — Systeme.io free is the best landing page builder to start with, Framer wins design, and Carrd costs $19 a year — start free today.
 - Best Appointment Scheduling Tools in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-appointment-scheduling-tools — Cal.com free is the best appointment scheduling tool to start with, Setmore covers a team of four free, and TidyCal costs $29 once — start free today.
@@ -261,6 +262,11 @@
 - Keeper (Productivity): from $42.99/year Unlimited ($3.58/month billed yearly), free plan — https://saaschoice.shop/product/keeper
 - Dashlane (Productivity): from $5.42/month Premium billed annually ($64.99/year), free plan — https://saaschoice.shop/product/dashlane
 - Render (Developer Tools): from $7/month Starter web service (0.5 CPU, 512 MB); free tier, free plan — https://saaschoice.shop/product/render
+- Prospero (Business & CRM): from $12/user/month billed yearly, free trial — https://saaschoice.shop/product/prospero
+- Nusii (Business & CRM): from $29/month Freelancer (1 user); Agency $49 for 3 users, free trial — https://saaschoice.shop/product/nusii
+- Qwilr (Business & CRM): from $35/user/month billed annually Starter; $49 monthly, free trial — https://saaschoice.shop/product/qwilr
+- Proposify (Business & CRM): from $39/user/month billed annually Build; Grow $65, free trial — https://saaschoice.shop/product/proposify
+- Better Proposals (Business & CRM): from $13/user/month billed annually Starter (1 user, 10 sends); Premium $21, free trial — https://saaschoice.shop/product/better-proposals
 - Patriot Payroll (Business & CRM): from $37/month + $5/worker full service; 30-day free trial, free trial — https://saaschoice.shop/product/patriot-payroll
 - Zoho Payroll (Business & CRM): from $29/month + $5/employee billed yearly, one state; $39 + $6 monthly, free trial — https://saaschoice.shop/product/zoho-payroll
 - Square Payroll (Business & CRM): from $35/month + $6/person; contractors only $6/person, no base fee, paid — https://saaschoice.shop/product/square-payroll
