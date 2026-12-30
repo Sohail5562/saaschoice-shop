@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 220 products and 80 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 224 products and 81 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Free Photoshop Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/free-photoshop-alternatives — Photopea free is the best Photoshop alternative to start today, GIMP and Krita cost $0 forever, and Pixlr Plus is $1.99 a month yearly.
 - Best Survey Tools for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-survey-tools-small-business — Tally free is the best survey tool to start with, Fillout gives teams 1,000 free responses, and Jotform adds payments — start free today.
 - Best Proposal Software for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-proposal-software-small-business — PandaDoc free is the best proposal software to start with, Better Proposals adds deposits at $13, and Nusii covers 3 users flat for $49 — start free today.
 - Best Payroll Software for Small Business in 2026: 6 Picks From $29: https://saaschoice.shop/blog/best-payroll-software-small-business — Zoho Payroll at $29+$5 yearly is the cheapest buy in one state, OnPay wins multi-state at $49+$6, and Gusto adds benefits — start free today.
@@ -263,6 +264,10 @@
 - Keeper (Productivity): from $42.99/year Unlimited ($3.58/month billed yearly), free plan — https://saaschoice.shop/product/keeper
 - Dashlane (Productivity): from $5.42/month Premium billed annually ($64.99/year), free plan — https://saaschoice.shop/product/dashlane
 - Render (Developer Tools): from $7/month Starter web service (0.5 CPU, 512 MB); free tier, free plan — https://saaschoice.shop/product/render
+- Pixlr (Design): from $0free with ads; Plus $1.99/month billed yearly ($2.49 monthly) removes ads, free plan — https://saaschoice.shop/product/pixlr
+- Krita (Design): from $0free and open source, no paid plan, free plan — https://saaschoice.shop/product/krita
+- GIMP (Design): from $0free and open source, no paid plan, free plan — https://saaschoice.shop/product/gimp
+- Photopea (Design): from $0free full editor in browser with ads; Premium $5/month or $50/year removes ads, free plan — https://saaschoice.shop/product/photopea
 - Prospero (Business & CRM): from $12/user/month billed yearly, free trial — https://saaschoice.shop/product/prospero
 - Nusii (Business & CRM): from $29/month Freelancer (1 user); Agency $49 for 3 users, free trial — https://saaschoice.shop/product/nusii
 - Qwilr (Business & CRM): from $35/user/month billed annually Starter; $49 monthly, free trial — https://saaschoice.shop/product/qwilr
