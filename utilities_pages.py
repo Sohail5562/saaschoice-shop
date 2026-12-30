@@ -451,7 +451,7 @@ PAGES = [
      "Free online word counter: words, characters, sentences, paragraphs, reading time and keyword density. No signup, text never leaves your browser.",
      WORD_COUNTER_BODY, WORD_COUNTER_FAQS),
     ("subscription-checker", "Subscription Checker — Free Plan or Paid?",
-     "Check if a SaaS tool has a free plan, free trial or is paid only, with starting prices and free limits. Search 100+ tools and start free today.",
+     "Check if a SaaS tool has a free plan, free trial or is paid only, with starting prices and free limits. Search our tool listings and start free today.",
      SUBSCRIPTION_BODY, SUBSCRIPTION_FAQS),
     ("saas-cost-calculator", "SaaS Cost Calculator — Monthly & Yearly Cost",
      "Free SaaS cost calculator: enter per-user price, seats and add-ons to see the real monthly, yearly and 3-year cost before you subscribe.",
