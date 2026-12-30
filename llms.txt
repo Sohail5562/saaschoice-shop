@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 227 products and 82 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 229 products and 83 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best ChatGPT Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/chatgpt-alternatives — Poe gives many AI models from $4.99 a month, Claude wins writing at $20, Gemini starts free, and Mistral Vibe Pro costs $14.99 before tax.
 - Best Alternatives to ChatGPT to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/alternatives-to-chatgpt — Claude Pro is the best alternative to ChatGPT to buy for writing, Gemini and Copilot start free, and DeepSeek costs $0 with no subscription.
 - Best Free Photoshop Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/free-photoshop-alternatives — Photopea free is the best Photoshop alternative to start today, GIMP and Krita cost $0 forever, and Pixlr Plus is $1.99 a month yearly.
 - Best Survey Tools for Small Business in 2026: 6 Picks From $0: https://saaschoice.shop/blog/best-survey-tools-small-business — Tally free is the best survey tool to start with, Fillout gives teams 1,000 free responses, and Jotform adds payments — start free today.
@@ -265,6 +266,8 @@
 - Keeper (Productivity): from $42.99/year Unlimited ($3.58/month billed yearly), free plan — https://saaschoice.shop/product/keeper
 - Dashlane (Productivity): from $5.42/month Premium billed annually ($64.99/year), free plan — https://saaschoice.shop/product/dashlane
 - Render (Developer Tools): from $7/month Starter web service (0.5 CPU, 512 MB); free tier, free plan — https://saaschoice.shop/product/render
+- Mistral Vibe (AI Tools): from $0free plan; Pro $14.99/month before tax, Team $24.99/user/month, free plan — https://saaschoice.shop/product/mistral-vibe
+- Poe (AI Tools): from $0free daily points; paid points plans from $4.99/month (10,000 points/day), 660,000 points/month $19.99/month, free plan — https://saaschoice.shop/product/poe
 - DeepSeek (AI Tools): from $0free chat app and web chat; no paid consumer plan, API pay-as-you-go, free plan — https://saaschoice.shop/product/deepseek
 - Microsoft Copilot (AI Tools): from $0free Copilot app; Microsoft 365 Personal $9.99/month, Premium $19.99/month, free plan — https://saaschoice.shop/product/microsoft-copilot
 - Google Gemini (AI Tools): from $0free with a Google account; Google AI Plus $4.99/month, AI Pro $19.99/month, free plan — https://saaschoice.shop/product/google-gemini
