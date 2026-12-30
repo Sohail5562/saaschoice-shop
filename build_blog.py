@@ -2573,6 +2573,9 @@ _apply_growth_top3(POSTS)
 # Source: growth_batch2_2026_12_24.py
 from growth_batch2_2026_12_24 import apply as _apply_growth_batch2
 _apply_growth_batch2(POSTS)
+# CTR/position fix 2026-12-30: internal links + weak title hooks.
+from ctr_internal_links_2026_12_30 import apply as _apply_ctr_links
+_apply_ctr_links(POSTS)
 
 # LINK RULE (user order 2026-12-22): blog article tool/Buy/Try links must
 # open the SaaSChoice product page first (traffic stays on our site); the
