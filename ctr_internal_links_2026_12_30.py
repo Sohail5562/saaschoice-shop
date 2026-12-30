@@ -46,3 +46,55 @@ def apply(posts):
                 added += 1
     print(f"CTR internal links added: {added}")
     return added
+
+# Phase 2 (evening 30 Dec 2026, ChatGPT plan): GSC top-opportunity pages.
+# Actual GSC 9-28 Dec: semrush-alternatives 4,185 imp, zapier 415,
+# seo-beginners 321, product/notion 118, slack-vs-teams 106,
+# employee-onboarding 70, asana-alternatives 70, best-crm-startups 60,
+# chatgpt-vs-claude 55 imp/1 click. Weak inbound: crm-startups 4,
+# onboarding 6, asana 12, semrush 13. Top queries are "semrush
+# competitors/alternative(s)" so title/meta carry that wording, sales angle.
+LINKS2 = {
+ "best-seo-tools-small-business": [("semrush-alternatives","best Semrush competitors to buy","Shortlist the <a href=\"/blog/semrush-alternatives\"><strong>best Semrush competitors to buy</strong></a> first — picks start at $29/month, free plans first.")],
+ "best-free-seo-tools-beginners": [("semrush-alternatives","Semrush alternatives from $29","When free limits bite, our <a href=\"/blog/semrush-alternatives\"><strong>Semrush alternatives from $29</strong></a> keep keyword research affordable.")],
+ "best-ai-seo-tools": [("semrush-alternatives","best Semrush alternatives to buy","Pair AI help with cheaper research data from our <a href=\"/blog/semrush-alternatives\"><strong>best Semrush alternatives to buy</strong></a>, starting free.")],
+ "best-crm-software-small-business": [("best-crm-for-startups","best CRM for startups, free first","Just launching? Our <a href=\"/blog/best-crm-for-startups\"><strong>best CRM for startups, free first</strong></a> list starts at $0.")],
+ "best-crm-under-20-per-user": [("best-crm-for-startups","best CRM for startups to buy","Founders should also check our <a href=\"/blog/best-crm-for-startups\"><strong>best CRM for startups to buy</strong></a> — 8 picks from free.")],
+ "best-crm-for-freelancers": [("best-crm-for-startups","CRM for startups from free","Growing into a team? See our <a href=\"/blog/best-crm-for-startups\"><strong>CRM for startups from free</strong></a> before paying per seat.")],
+ "best-hr-software-small-business": [("employee-onboarding-checklist","employee onboarding checklist","Use our free <a href=\"/blog/employee-onboarding-checklist\"><strong>employee onboarding checklist</strong></a> to set up day one, week one and 30-60-90 days.")],
+ "best-project-management-tools-small-teams": [("asana-alternatives","best Asana alternatives to buy","If Asana pricing stings, compare our <a href=\"/blog/asana-alternatives\"><strong>best Asana alternatives to buy</strong></a>, free plans first.")],
+ "monday-vs-asana": [("asana-alternatives","Asana alternatives, free and from $5","Want more choices? Our <a href=\"/blog/asana-alternatives\"><strong>Asana alternatives, free and from $5</strong></a> list prices every pick.")],
+ "trello-vs-asana": [("asana-alternatives","best Asana alternatives in 2026","See the full <a href=\"/blog/asana-alternatives\"><strong>best Asana alternatives in 2026</strong></a> list before you buy seats.")],
+ "alternatives-to-chatgpt": [("chatgpt-vs-claude","best AI chat tools to buy","Still deciding? Our <a href=\"/blog/chatgpt-vs-claude\"><strong>best AI chat tools to buy</strong></a> guide prices the $20 Pro plans side by side.")],
+ "chatgpt-alternatives": [("chatgpt-vs-claude","AI chat tools from free, Pro $20","Compare the headline plans in our <a href=\"/blog/chatgpt-vs-claude\"><strong>AI chat tools from free, Pro $20</strong></a> buying guide.")],
+ "notion-vs-obsidian": [("notion-alternatives","best Notion alternatives to buy","More options in our <a href=\"/blog/notion-alternatives\"><strong>best Notion alternatives to buy</strong></a> list, free plans first.")],
+ "best-productivity-tools-remote-teams": [("employee-onboarding-checklist","employee onboarding checklist for remote teams","Hiring remotely? Start with our <a href=\"/blog/employee-onboarding-checklist\"><strong>employee onboarding checklist for remote teams</strong></a>.")],
+}
+TITLE_OVERRIDES.update({
+ "semrush-alternatives": "Best Semrush Alternatives 2026: 7 Competitors From $29",
+ "employee-onboarding-checklist": "Employee Onboarding Checklist 2026: Free Tools to Buy",
+ "calendly-alternatives": "Best Calendly Alternatives 2026: Free, Paid From $10",
+ "zoom-alternatives": "Best Zoom Alternatives 2026: Free, Paid From $4",
+})
+META_OVERRIDES = {
+ "semrush-alternatives": "Best Semrush competitors and alternatives to buy in 2026 from $29/month: Ahrefs, Ubersuggest, Mangools, SpyFu, Moz Pro, Serpstat, SE Ranking. Start free.",
+ "zapier-alternatives": "Best Zapier alternative picks to buy in 2026: Make free then $9, IFTTT from $2.99, n8n self-hosted free. Start free and count real tasks first.",
+ "asana-alternatives": "Best Asana alternatives to buy in 2026, free plans first and paid from $5: ClickUp, Monday.com, Trello and Notion with real prices for small teams.",
+ "employee-onboarding-checklist": "Free employee onboarding checklist for small teams in 2026: day one, week one, 30-60-90 days, owners, and the best tools to buy, free plans first.",
+ "slack-vs-teams": "Best team chat tools to buy in 2026: Microsoft Teams $4, Slack $7.25 per user/month, free-plan limits, meetings and apps priced for small teams.",
+ "best-crm-for-startups": "Best CRM for startups to buy in 2026: HubSpot free for 2 users, Zoho free for 3, Pipedrive $14, Nutshell $13. 8 picks — start free today.",
+}
+_orig_apply = apply
+def apply(posts):
+    added = _orig_apply(posts)
+    for p in posts:
+        if p["slug"] in TITLE_OVERRIDES:
+            p["title"] = TITLE_OVERRIDES[p["slug"]]
+        if p["slug"] in META_OVERRIDES:
+            p["meta"] = META_OVERRIDES[p["slug"]]
+        for target, anchor, sentence in LINKS2.get(p["slug"], []):
+            if f"/blog/{target}" not in p["body"]:
+                p["body"] += f"\n<p>{sentence}</p>"
+                added += 1
+    print(f"CTR phase2 total links added: {added}")
+    return added
