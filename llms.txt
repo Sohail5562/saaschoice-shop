@@ -1,5 +1,5 @@
 # SaaSChoice.shop
-> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 230 products and 85 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
+> SaaS and AI tool buying guides and product listings for small businesses, freelancers and small teams. 234 products and 86 buying guides, compared on starting price, free plans/trials, features, pros, cons and best use. Editor ratings are editorial judgment, not user reviews. Prices checked December 2026; confirm the current price on the seller site before buying. Some Buy/Try links are affiliate links (see https://saaschoice.shop/affiliate-disclosure). We do not claim hands-on testing unless a guide says so.
 
 ## Key pages
 - Homepage: https://saaschoice.shop/
@@ -14,6 +14,7 @@
 - Affiliate disclosure: https://saaschoice.shop/affiliate-disclosure
 
 ## Buying guides (quick answers, prices checked December 2026)
+- Best Google Drive Alternatives to Buy in 2026: 5 Picks From $1.99: https://saaschoice.shop/blog/google-drive-alternatives — OneDrive gives 100 GB for $19.99 a year, pCloud sells 500 GB for $219 once for life, and Sync.com encrypts 2 TB for $96 a year. Start free today.
 - Best Canva Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/canva-alternatives — VistaCreate Pro covers 10 seats for $120 a year, Adobe Express Premium is $9.99 a month, and Affinity is a free pro desktop app. Start free today.
 - Best Photoshop Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/photoshop-alternatives — Affinity is now a free pro editor, Photopea opens PSD files free, Pixlr Plus is $1.99 a month yearly, and Canva Pro is $144 a year.
 - Best ChatGPT Alternatives to Buy in 2026: 5 Picks From $0: https://saaschoice.shop/blog/chatgpt-alternatives — Poe gives many AI models from $4.99 a month, Claude wins writing at $20, Gemini starts free, and Mistral Vibe Pro costs $14.99 before tax.
@@ -172,6 +173,10 @@
 - ClickFunnels (Marketing & SEO): from $81/month billed yearly Launch; $97 monthly, free trial — https://saaschoice.shop/product/clickfunnels
 - Surfer SEO (Marketing & SEO): from $49/month billed yearly Discovery; $59 monthly, free trial — https://saaschoice.shop/product/surfer-seo
 - NordVPN (Productivity): from $2.99/month 2-yr intro; renews $139.08/yr — https://saaschoice.shop/product/nordvpn
+- Microsoft OneDrive (Productivity): from $1.99/month Basic 100 GB; Personal 1 TB $9.99/month or $99.99/year, free plan — https://saaschoice.shop/product/microsoft-onedrive
+- pCloud (Productivity): from $4.99/month Premium 500 GB ($49.99/year or $219 lifetime), free plan — https://saaschoice.shop/product/pcloud
+- Sync.com (Productivity): from $8/month billed yearly Solo Basic 2 TB ($96/year; $10 monthly), free plan — https://saaschoice.shop/product/sync-com
+- Proton Drive (Productivity): from $3.99/month billed yearly Drive Plus 200 GB ($47.88/year; $4.99 monthly), free plan — https://saaschoice.shop/product/proton-drive
 - Dropbox (Productivity): from $9.99/month billed yearly Plus 2 TB; $11.99 monthly, free plan — https://saaschoice.shop/product/dropbox
 - Intercom (Business & CRM): from $29/seat/month billed annually Essential; Fin $0.99/outcome, free trial — https://saaschoice.shop/product/intercom
 - SurveyMonkey (Marketing & SEO): from $39/month billed annually Advantage, free plan — https://saaschoice.shop/product/surveymonkey
