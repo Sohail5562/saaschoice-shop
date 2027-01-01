@@ -256,7 +256,7 @@ COST_BODY = CSS + """<main class="wrap"><nav class="breadcrumb"><a href="/">Home
 <p class="sub" id="cost-note" aria-live="polite"></p>
 <h2>How to use this calculator</h2>
 <p>Copy the per-user price from the vendor's pricing page, enter how many people truly need a paid seat, and add the extras vendors charge for separately — automation runs, contact tiers, storage. The yearly total is the number to compare between tools, because a cheaper per-user price with expensive add-ons often costs more than a flat-rate rival.</p>
-<p>Before paying, check whether the tool has a free plan or trial with our <a href="/tools/subscription-checker"><strong>subscription availability checker</strong></a>, compare finalists side by side in the <a href="/compare"><strong>comparison tool</strong></a>, and browse <a href="/free-tools"><strong>free tools and trials</strong></a> you can start at $0 today.</p>
+<p>Before paying, check whether the tool has a free plan or trial with our <a href="/tools/subscription-checker"><strong>subscription availability checker</strong></a>, compare finalists side by side in the <a href="/compare"><strong>comparison tool</strong></a>, and browse <a href="/free-tools"><strong>free tools and trials</strong></a> you can start at $0 today. Pricing an SEO suite? Compare <a href="/blog/semrush-alternatives"><strong>Semrush alternatives by real monthly cost</strong></a> first.</p>
 <h2>Frequently asked questions</h2><div class="faq">__FAQS__</div>
 </section>__RELATED__</main>
 <script>
