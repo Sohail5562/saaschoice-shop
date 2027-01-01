@@ -3,6 +3,26 @@
  "cleanUrls": false,
  "redirects": [
   {
+   "source": "/blog/best-ai-video-generator-tools",
+   "destination": "/blog/best-ai-video-tools",
+   "permanent": true
+  },
+  {
+   "source": "/blog/best-ai-video-generator-tools.html",
+   "destination": "/blog/best-ai-video-tools",
+   "permanent": true
+  },
+  {
+   "source": "/blog/best-ai-writing-tools",
+   "destination": "/blog/best-ai-writing-tools-small-business",
+   "permanent": true
+  },
+  {
+   "source": "/blog/best-ai-writing-tools.html",
+   "destination": "/blog/best-ai-writing-tools-small-business",
+   "permanent": true
+  },
+  {
    "source": "/(.*)/",
    "has": [
     {
