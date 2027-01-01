@@ -15,6 +15,7 @@ GA_SNIPPET = (
 # AdSense verification (2026-12-28): meta tag + script in every page head via page();
 # build_blog.py imports this module and uses page(), so blog pages get it too.
 ADSENSE_PUB_ID = "ca-pub-1149292658267134"
+VERCEL_SNIPPET = '<script defer src="/_vercel/insights/script.js"></script><script defer src="/_vercel/speed-insights/script.js"></script>'
 ADSENSE_SNIPPET = (
     f'<meta name="google-adsense-account" content="{ADSENSE_PUB_ID}">'
     f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_PUB_ID}" crossorigin="anonymous"></script>'
@@ -751,6 +752,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr="", robots
     html = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {GA_SNIPPET}
 {ADSENSE_SNIPPET}
+{VERCEL_SNIPPET}
 <title>{full_title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://saaschoice.shop{canonical}">
 <meta property="og:title" content="{full_title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:site_name" content="SaaSChoice.shop"><meta property="og:url" content="https://saaschoice.shop{canonical}"><meta property="og:image" content="https://saaschoice.shop/images/og-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SaaSChoice.shop — Best SaaS &amp; AI Tools to Buy, Start Free">
@@ -764,7 +766,7 @@ def page(title, desc, body, active="", schema=None, product_slug_attr="", robots
 {schema_html}</head><body{body_attr}><div id="read-wrap"><div id="read-bar"></div></div>{nav(active)}{body}{footer()}
 <div id="cmp-tray" role="status"><span id="cmp-tray-n">0 selected</span><a href="/compare">Compare now →</a><button onclick="localStorage.removeItem('sc_cmp');location.reload()" aria-label="Clear comparison">✕</button></div>
 <button id="to-top" aria-label="Back to top">↑</button><div id="toast" role="status" aria-live="polite"></div>
-<script src="/app.min.js?v=20261224a" defer></script></body></html>'''
+<script src="/app.min.js?v=20270101a" defer></script></body></html>'''
     html=re.sub(r'<img class="post-inline-img"([^>]*?)>',r'<img class="post-inline-img" width="88" height="88" decoding="async"\1>',html)
     html=re.sub(r'(<img[^>]*loading="lazy")(?![^>]*decoding)',r'\1 decoding="async"',html)
     return re.sub(r'>\s+<','><',html).strip()
