@@ -391,3 +391,19 @@ h2::before{animation:growBar 1.4s ease both;transform-origin:left}
 /* speed 2026-12-20: offscreen related/FAQ/footer skip rendering until scrolled near */
 .related,.faq{content-visibility:auto;contain-intrinsic-size:auto 600px}
 footer{content-visibility:auto;contain-intrinsic-size:auto 700px}
+
+/* homepage sequence/theme fix 2027-01-01 */
+section[id]{scroll-margin-top:96px}
+.chips{position:relative;z-index:1}
+.chip{color:var(--navy)!important;background:#fff;opacity:1;visibility:visible}
+.chip.on{color:#fff!important}
+#products .extra-card{display:none}
+.load-more-wrap{text-align:center;padding:8px 24px 36px}
+.card{height:100%}
+.grid{align-items:stretch}
+.card .btn.ghost{margin-top:auto}
+.product-img{min-height:168px}
+.logo-fallback{width:92px;height:92px;border-radius:18px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800;margin:auto}
+.guide-block{padding-top:36px;padding-bottom:36px}
+.wa-site{background:#128c4a}
+@media(max-width:768px){section[id]{scroll-margin-top:84px}.product-img{min-height:148px}}
